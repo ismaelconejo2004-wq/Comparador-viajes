@@ -16,7 +16,7 @@ La web (carpeta `docs/`) además prepara tu búsqueda en Skyscanner, Google Flig
 | [Secret Flying](https://www.secretflying.com) | en | tarifas de error y vuelos baratos |
 | [Travel-Dealz](https://travel-dealz.com) | en | vuelos y hoteles |
 
-Todas se leen por su feed RSS público. **Booking, Trivago, Airbnb, Vrbo, Expedia, Hotels.com, Agoda, Hostelworld y Google Hoteles** no publican sus ofertas en abierto (sus precios dependen de tus fechas y bloquean la lectura automática), así que la web las usa de otra forma: en cada destino de la comparativa, y en «Tu búsqueda en cada web», abre esas webs con el destino, las fechas y las personas ya puestos, para comparar el alojamiento en un clic. Si una no responde, se marca como «sin respuesta hoy» y el resto sigue funcionando. Para añadir otra web, añade una entrada en [`scraper/fuentes.js`](scraper/fuentes.js).
+Todas se leen por su feed RSS público. **Booking, Airbnb, Vrbo, Expedia, Hotels.com y Google Hoteles** no publican sus ofertas en abierto (sus precios dependen de tus fechas y bloquean la lectura automática), así que la web las usa de otra forma: en cada destino de la comparativa, y en «Tu búsqueda en cada web», abre esas webs con el destino, las fechas y las personas ya puestos, para comparar el alojamiento en un clic. Si una no responde, se marca como «sin respuesta hoy» y el resto sigue funcionando. Para añadir otra web, añade una entrada en [`scraper/fuentes.js`](scraper/fuentes.js).
 
 ## Cómo funciona
 

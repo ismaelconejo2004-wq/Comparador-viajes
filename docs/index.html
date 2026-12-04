@@ -203,7 +203,7 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
   <div class="tops" id="tops"></div>
   <div class="subh" id="comparativa"><h3>Comparativa por destino</h3>
    <div class="opts"><label><input type="checkbox" id="cMulti" checked> Solo destinos con ofertas de varias webs</label><label>Noches para estimar vuelo + hotel <input type="number" id="cN" min="1" max="30" value="3"></label></div></div>
-  <p class="note" style="margin-top:0">Para cada destino, la oferta más barata de cada tipo entre todas las webs. Vuelo: ida y vuelta por persona. Hotel: noche en habitación doble. Vuelo + hotel: precio por persona del paquete. Abre un destino para ver todas sus ofertas ordenadas por precio y buscarlo con tus fechas en Booking, Trivago, Airbnb y otras webs de alojamiento.</p>
+  <p class="note" style="margin-top:0">Para cada destino, la oferta más barata de cada tipo entre todas las webs. Vuelo: ida y vuelta por persona. Hotel: noche en habitación doble. Vuelo + hotel: precio por persona del paquete. Abre un destino para ver todas sus ofertas ordenadas por precio y buscarlo con tus fechas en Booking, Airbnb y otras webs de alojamiento.</p>
   <div class="cmp" id="cmp"></div>
   <button class="ghost more" id="cMore" hidden>Ver más destinos</button>
 
@@ -311,7 +311,7 @@ function sites(s){
  const F=s.from,T=s.to,city=s.any?"":s.toN,q=enc(city);
  const fl=[
   ["Skyscanner","El más completo en low-cost",s.any?`https://www.skyscanner.es/transporte/vuelos-desde/${F.toLowerCase()}/${s.flex?"":`?outboundDate=${s.d1}&inboundDate=${s.d2}`}`:T?`https://www.skyscanner.es/transporte/vuelos/${F.toLowerCase()}/${T.toLowerCase()}/${s.flex?yymmdd(s.d1).slice(0,4):yymmdd(s.d1)}/${s.flex?yymmdd(s.d2).slice(0,4):yymmdd(s.d2)}/?adultsv2=${s.ad}&sortby=price`:"https://www.skyscanner.es/"],
-  ["Google Flights","Calendario y gráfico de precios",`https://www.google.com/travel/flights?hl=es&curr=EUR&q=${enc(`vuelos de ${s.fromN} a ${s.any?"cualquier lugar":city} ida ${s.d1} vuelta ${s.d2} ${s.ad} adultos`)}`],
+  ["Google Flights","Calendario y gráfico de precios",`https://www.google.com/travel/flights?hl=es&curr=EUR&q=${enc(`Flights to ${s.any?"anywhere":city} from ${F} on ${s.d1} through ${s.d2}`)}`],
   ["Kayak","Alertas de precio",s.any?`https://www.kayak.es/explore/${F}-anywhere/${s.d1.replace(/-/g,"")},${s.d2.replace(/-/g,"")}`:`https://www.kayak.es/flights/${F}-${T||q}/${s.d1}${s.flex?"-flexible-3days":""}/${s.d2}${s.flex?"-flexible-3days":""}/${s.ad}adults?sort=price_a`],
   ["Momondo","Mezcla aerolíneas en ida y vuelta",`https://www.momondo.es/flight-search/${F}-${T||"anywhere"}/${s.d1}/${s.d2}/${s.ad}adults?sort=price_a`],
  ];
@@ -331,11 +331,9 @@ function hotelSites(s,city){
  const q=enc(city);
  return[
   ["Booking","Ordenado por precio",`https://www.booking.com/searchresults.es.html?ss=${q}&checkin=${s.d1}&checkout=${s.d2}&group_adults=${s.ad}&no_rooms=${s.rm}&group_children=0&order=price`],
-  ["Trivago","Compara cientos de webs",`https://www.trivago.es/es/srl?search=${q}`],
   ["Google Hoteles","Precios de muchas webs juntas",`https://www.google.com/travel/search?hl=es&curr=EUR&q=${enc(`hoteles en ${city} del ${s.d1} al ${s.d2} para ${s.ad} adultos`)}`],
   ["Expedia","Precio de socio con cuenta",`https://www.expedia.es/Hotel-Search?destination=${q}&startDate=${s.d1}&endDate=${s.d2}&adults=${s.ad}&rooms=${s.rm}&sort=PRICE_LOW_TO_HIGH`],
   ["Hotels.com","Noches gratis con su programa",`https://es.hotels.com/Hotel-Search?destination=${q}&startDate=${s.d1}&endDate=${s.d2}&adults=${s.ad}&rooms=${s.rm}&sort=PRICE_LOW_TO_HIGH`],
-  ["Agoda","Fuerte en Asia",`https://www.agoda.com/es-es/search?textToSearch=${q}&checkIn=${s.d1}&checkOut=${s.d2}&los=${s.nights}&rooms=${s.rm}&adults=${s.ad}`],
   ["Kayak Hoteles","Compara varias agencias",`https://www.kayak.es/hotels/${q}/${s.d1}/${s.d2}/${s.ad}adults/${s.rm}rooms?sort=price_a`],
  ];
 }
@@ -345,14 +343,13 @@ function aptSites(s,city){
   ["Airbnb","Casas y habitaciones de particulares",`https://www.airbnb.es/s/${q}/homes?checkin=${s.d1}&checkout=${s.d2}&adults=${s.ad}`],
   ["Vrbo","Casas enteras para grupos y familias",`https://www.vrbo.com/es-es/search?destination=${q}&startDate=${s.d1}&endDate=${s.d2}&adults=${s.ad}`],
   ["Booking apartamentos","Solo apartamentos, por precio",`https://www.booking.com/searchresults.es.html?ss=${q}&checkin=${s.d1}&checkout=${s.d2}&group_adults=${s.ad}&no_rooms=${s.rm}&group_children=0&order=price&nflt=ht_id%3D201`],
-  ["Hostelworld","Albergues y hostales baratos",`https://www.hostelworld.com/es/pwa/s?q=${q}&from=${s.d1}&to=${s.d2}&guests=${s.ad}`],
  ];
 }
 // Enlaces para comparar un destino concreto (lo usa la comparativa).
 function compareLinks(s,dest){
  const hit=DEST.find(d=>d[1].toLowerCase()===dest.toLowerCase());
  const fl=[
-  ["Google Flights",`https://www.google.com/travel/flights?hl=es&curr=EUR&q=${enc(`vuelos de ${s.fromN} a ${dest} ida ${s.d1} vuelta ${s.d2} ${s.ad} adultos`)}`],
+  ["Google Flights",`https://www.google.com/travel/flights?hl=es&curr=EUR&q=${enc(`Flights to ${dest} from ${s.from} on ${s.d1} through ${s.d2}`)}`],
   ["Skyscanner",hit?`https://www.skyscanner.es/transporte/vuelos/${s.from.toLowerCase()}/${hit[0].toLowerCase()}/${yymmdd(s.d1)}/${yymmdd(s.d2)}/?adultsv2=${s.ad}&sortby=price`:`https://www.skyscanner.es/transporte/vuelos-desde/${s.from.toLowerCase()}/`],
   ["Kayak",`https://www.kayak.es/flights/${s.from}-${hit?hit[0]:enc(dest)}/${s.d1}/${s.d2}/${s.ad}adults?sort=price_a`],
  ];
