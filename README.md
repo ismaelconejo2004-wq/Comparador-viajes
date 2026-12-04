@@ -1,0 +1,49 @@
+# Comparador de viajes
+
+Lee las ofertas de **vuelos, hoteles y vuelo + hotel** que publican varias webs de chollos de viaje, extrae de cada una el precio, el destino, la ciudad de salida y el tipo, y las **compara por destino**: para cada sitio ves qué web tiene el vuelo, el hotel o el paquete más barato, y una estimación de si sale mejor el paquete o reservar vuelo y hotel por separado.
+
+La web (carpeta `docs/`) además prepara tu búsqueda en Skyscanner, Google Flights, Kayak, Booking, etc., y tiene un tablero para apuntar precios a mano y ver dónde ahorras más.
+
+## Webs que lee
+
+| Web | Idioma | Qué publica |
+| --- | --- | --- |
+| [ViajerosPiratas](https://www.viajerospiratas.es) | es | vuelos, hoteles y escapadas desde España |
+| [Fly4free](https://www.fly4free.com) | en | vuelos y hoteles baratos desde Europa |
+| [HolidayPirates](https://www.holidaypirates.com) | en | paquetes y hoteles (precios en £, se pasan a €) |
+| [Secret Flying](https://www.secretflying.com) | en | tarifas de error y vuelos baratos |
+| [Travel-Dealz](https://travel-dealz.com) | en | vuelos y hoteles |
+
+Todas se leen por su feed RSS público. Si una no responde, se marca como «sin respuesta hoy» y el resto sigue funcionando. Para añadir otra web, añade una entrada en [`scraper/fuentes.js`](scraper/fuentes.js).
+
+## Cómo funciona
+
+```
+scraper/fuentes.js   lista de webs (feeds RSS/Atom)
+scraper/rss.js       lector de RSS y Atom sin dependencias
+scraper/extraer.js   precio (€, £, $, "desde 648€", "£1k"...), tipo y unidad del precio
+scraper/destinos.js  diccionario de destinos (es/en) y separación salida → destino
+docs/comparar.js     comparación por destino (la usan el lector y la web)
+scraper/index.js     junta todo y escribe docs/data/ofertas.json
+docs/index.html      la web
+```
+
+Los precios en libras se convierten con el cambio diario del Banco Central Europeo.
+
+## Uso
+
+Necesitas Node.js 20 o superior. No hay dependencias que instalar.
+
+```bash
+npm run ofertas          # descarga las webs y actualiza docs/data/ofertas.json
+npm run ofertas:offline  # lo mismo con los feeds de ejemplo de test/fixtures
+npm test                 # tests
+npm run web              # sirve la web en http://localhost:3000
+```
+
+## Actualización automática y publicación
+
+- La tarea [`.github/workflows/ofertas.yml`](.github/workflows/ofertas.yml) lee las webs tres veces al día y guarda los datos nuevos en `docs/data/ofertas.json`. Funciona en cuanto el código está en la rama `main` (también se puede lanzar a mano desde la pestaña *Actions*).
+- Para tener la web publicada: *Settings → Pages → Deploy from a branch → `main` / `docs`*.
+
+Los precios y la disponibilidad los fija cada web y cambian a menudo: comprueba siempre la oferta original antes de pagar.

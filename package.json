@@ -1,0 +1,14 @@
+{
+  "name": "comparador-viajes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lee ofertas de vuelos y hoteles de varias webs de chollos y las compara por destino.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "ofertas": "node scraper/index.js",
+    "ofertas:offline": "node scraper/index.js --offline test/fixtures",
+    "test": "node --test test/*.test.js",
+    "web": "npx --yes serve docs"
+  }
+}

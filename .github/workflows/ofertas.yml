@@ -1,0 +1,40 @@
+name: Actualizar ofertas
+
+on:
+  schedule:
+    - cron: "17 5,13,19 * * *" # tres veces al día (UTC)
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["scraper/**", "docs/comparar.js", ".github/workflows/ofertas.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ofertas
+  cancel-in-progress: false
+
+jobs:
+  ofertas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Tests
+        run: npm test
+      - name: Leer las webs de ofertas
+        run: npm run ofertas
+      - name: Guardar los datos nuevos
+        run: |
+          if git diff --quiet -- docs/data; then
+            echo "Sin cambios en las ofertas."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data
+          git commit -m "Ofertas actualizadas $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git push

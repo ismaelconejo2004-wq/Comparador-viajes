@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comparador de viajes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: alegre, directo, de cazador de chollos; útil antes que decorativo.
+   IDEA: una tarjeta de embarque que se rellena sola mientras buscas.
+   PICTURE: la tarjeta de embarque grande con el arco de vuelo, viva con tu búsqueda.
+   COLOUR and TYPE: azul cielo intenso dominante, blanco, coral como acento; Outfit 800 + Inter.
+   LAYOUT: banda azul con buscador y tarjeta; luego comparadores, tablero de ofertas y trucos. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1220);--ink:light-dark(#0b1a33,#e9f0ff);--mut:light-dark(#4a5a75,#9fb0cc);--sky:#0a5cff;--sky2:light-dark(#e8f0ff,#13203a);--coral:#ff5a3c;--card:light-dark(#fff,#111b30);--line:light-dark(#d8e2f2,#24324f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;font-weight:800;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,5vw,52px)}h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:8px}h3{font-size:20px}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.hero{background:var(--sky);color:#fff}
+.hero p.lead{color:#dce8ff;max-width:60ch;margin:10px 0 24px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,3vw,44px);align-items:start}
+form.search{background:#fff;color:#0b1a33;border-radius:18px;padding:20px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;box-shadow:0 20px 50px #0024704d}
+label{font-size:13px;font-weight:600;display:grid;gap:5px;color:#3b4b68}
+input,select{font:16px Inter,sans-serif;min-height:44px;padding:8px 12px;border:1.5px solid #c9d6ec;border-radius:10px;background:#f6f9ff;color:#0b1a33;width:100%}
+input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.full{grid-column:1/-1}.chk{display:flex;gap:10px;align-items:center;font-size:14px}.chk input{width:22px;min-height:22px}
+button,.btn{font:600 16px Inter,sans-serif;min-height:44px;padding:10px 18px;border-radius:10px;border:0;cursor:pointer;background:var(--coral);color:#fff;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+button.ghost{background:transparent;color:var(--sky);border:1.5px solid currentColor}
+.swap{background:#eef3ff;color:var(--sky);padding:0 12px}
+/* boarding pass */
+.pass{background:#fff;color:#0b1a33;border-radius:22px;display:grid;grid-template-columns:minmax(0,1fr) 120px;box-shadow:0 30px 60px #00184d66;overflow:hidden;position:relative}
+.pass .main{padding:22px 24px}.pass .stub{background:var(--coral);color:#fff;padding:22px 14px;border-left:3px dashed #fff;display:grid;align-content:space-between;text-align:center}
+.pass .k{font-size:13px;color:#6a7a96}.pass .stub .k{color:#ffe1da}
+.codes{display:flex;justify-content:space-between;align-items:end;gap:10px;margin-top:6px}
+.code{font:800 clamp(40px,6vw,64px)/1 Outfit,sans-serif;letter-spacing:.02em}
+.city{font-size:14px;color:#3b4b68;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.arc{width:100%;height:110px;display:block}
+.meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;border-top:1.5px dashed #d0dbee;padding-top:14px;margin-top:6px}
+.meta b{display:block;font:800 18px Outfit,sans-serif;white-space:nowrap}
+.bars{height:46px;background:repeating-linear-gradient(90deg,#fff 0 2px,transparent 2px 4px,#fff 4px 5px,transparent 5px 9px);opacity:.9;border-radius:4px}
+.stub .big{font:800 30px/1 Outfit,sans-serif}
+/* sites */
+.sec-intro{color:var(--mut);max-width:70ch;margin:0 0 22px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.col h3{display:flex;align-items:center;gap:10px;margin-bottom:12px}.dot{width:12px;height:12px;border-radius:50%;background:var(--sky);flex:none}
+.col:nth-child(2) .dot{background:var(--coral)}.col:nth-child(3) .dot{background:#00a37a}
+.site{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;margin-bottom:10px;background:var(--card);color:var(--ink);text-decoration:none;min-height:56px;transition:border-color .15s,transform .15s}
+.site:hover{border-color:var(--sky);transform:translateY(-2px)}
+.site small{display:block;color:var(--mut);font-size:13px}.site .go{color:var(--sky);font-weight:600;white-space:nowrap}
+.openall{margin-top:4px}
+.note{font-size:13px;color:var(--mut);margin-top:14px}
+/* board */
+.alt{background:var(--sky2)}
+.board{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:28px;align-items:start}
+.addf{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:18px;display:grid;gap:12px}
+.addf label{color:var(--mut)}.addf input,.addf select{background:light-dark(#f6f9ff,#0b1220);color:var(--ink);border-color:var(--line)}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden}
+th,td{padding:12px;text-align:left;border-bottom:1px solid var(--line);font-size:15px}
+th{font-size:13px;color:var(--mut);font-weight:600}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+tr.best td{background:light-dark(#fff1ed,#3a1a14)}
+.tag{background:var(--coral);color:#fff;font-size:12px;font-weight:600;padding:2px 8px;border-radius:99px;white-space:nowrap}
+td button{background:none;color:var(--mut);min-height:36px;padding:4px 10px;font-size:14px;border:1px solid var(--line)}
+.empty{padding:28px;text-align:center;color:var(--mut);border:2px dashed var(--line);border-radius:14px}
+.save{font:800 clamp(28px,4vw,40px)/1 Outfit,sans-serif;color:var(--coral)}
+/* ideas & tips */
+.ideas{display:flex;flex-wrap:wrap;gap:10px}
+.idea{background:var(--card);color:var(--ink);border:1.5px solid var(--line);min-height:44px;font-weight:600}
+.idea:hover{border-color:var(--coral)}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:28px}
+.tip{border-top:4px solid var(--sky);padding-top:12px}.tip p{margin:6px 0 0;color:var(--mut)}
+footer{font-size:13px;color:var(--mut)}
+/* ofertas de hoy */
+.news-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;margin-bottom:8px}
+.upd{font-size:13px;color:var(--mut)}
+.filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0 10px}
+.filters label{color:var(--mut)}.filters input,.filters select{background:light-dark(#f6f9ff,#0b1220);color:var(--ink);border-color:var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{background:var(--card);color:var(--ink);border:1.5px solid var(--line);min-height:40px;padding:6px 14px;border-radius:99px;font-size:14px}
+.chip[aria-pressed=true]{background:var(--sky);border-color:var(--sky);color:#fff}
+.deals{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px}
+.deal{display:grid;grid-template-rows:auto 1fr auto;gap:10px;padding:16px;border:1.5px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);text-decoration:none;transition:border-color .15s,transform .15s}
+.deal:hover{border-color:var(--coral);transform:translateY(-2px)}
+.deal .top{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--mut)}
+.deal h3{font:600 17px/1.35 Inter,sans-serif}
+.deal .bot{display:flex;justify-content:space-between;align-items:end;gap:10px;flex-wrap:wrap}
+.price{font:800 28px/1 Outfit,sans-serif;color:var(--coral);white-space:nowrap}.price small{font:600 13px Inter,sans-serif;color:var(--mut)}
+.kind{font-size:12px;font-weight:600;padding:2px 9px;border-radius:99px;background:var(--sky2);color:var(--sky);white-space:nowrap}
+.cities{font-size:13px;color:var(--mut)}
+.more{margin-top:18px}
+.subh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px;margin:28px 0 12px}
+.subh h3{font-size:24px}
+.cmp{display:grid;gap:12px}
+.dest{border:1.5px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden}
+.dest.mine{border-color:var(--coral);box-shadow:0 0 0 2px var(--coral)}
+.dest summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1.1fr) repeat(3,minmax(0,1fr)) auto;gap:14px;align-items:center;padding:14px 16px}
+.dest summary::-webkit-details-marker{display:none}
+.dest summary:focus-visible{outline:3px solid var(--coral);outline-offset:-3px}
+.dname b{font:800 20px/1.1 Outfit,sans-serif;display:block}.dname small{color:var(--mut);font-size:13px}
+.bp{display:grid;gap:2px;font-size:13px;color:var(--mut)}
+.bp .p{font:800 22px/1 Outfit,sans-serif;color:var(--ink);white-space:nowrap}
+.bp.win .p{color:var(--coral)}
+.bp .none{font-size:14px}
+.arrow{color:var(--sky);font-weight:600;white-space:nowrap;font-size:14px}
+.dest[open] .arrow{transform:rotate(180deg)}
+.dest .body{padding:0 16px 16px}
+.est{font-size:14px;margin:0 0 10px;padding:10px 12px;border-radius:10px;background:var(--sky2)}
+.rank td a{color:var(--sky);font-weight:600}
+.opts{display:flex;gap:16px;flex-wrap:wrap;align-items:center;font-size:14px;color:var(--mut)}
+.opts label{display:flex;gap:8px;align-items:center;color:var(--mut);font-size:14px}.opts input[type=checkbox]{width:20px;min-height:20px}.opts input[type=number]{width:80px;min-height:36px;padding:4px 8px;background:light-dark(#f6f9ff,#0b1220);color:var(--ink);border-color:var(--line)}
+footer a,.note a{color:var(--sky)}
+@media(max-width:800px){.dest summary{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr)}.dname{grid-column:1/-1}.arrow{display:none}}
+@media(max-width:900px){.filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.grid,.board{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){form.search{grid-template-columns:minmax(0,1fr)}.pass{grid-template-columns:minmax(0,1fr)}.pass .stub{border-left:0;border-top:3px dashed #fff;grid-auto-flow:column;align-items:center}.bars{display:none}
+table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@keyframes fly{from{offset-distance:0%}to{offset-distance:100%}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band hero">
+ <div class="wrap grid">
+  <div>
+   <h1>Ofertas de vuelos y hoteles de varias webs, leídas cada día y comparadas por destino</h1>
+   <p class="lead">Cada día se leen las ofertas que publican varias webs de chollos de viaje, se saca de cada una el precio, el destino y si es vuelo, hotel o vuelo + hotel, y se comparan: para cada destino ves qué web lo tiene más barato. Si ya sabes a dónde vas, abre además la misma búsqueda en los grandes comparadores.</p>
+   <form class="search" id="f">
+    <label>Desde<select id="from"></select></label>
+    <label>Hacia<input id="to" list="dests" placeholder="Ciudad o «Cualquier lugar»" autocomplete="off"></label>
+    <datalist id="dests"></datalist>
+    <label>Ida<input type="date" id="d1"></label>
+    <label>Vuelta<input type="date" id="d2"></label>
+    <label>Adultos<select id="ad"></select></label>
+    <label>Habitaciones<select id="rm"></select></label>
+    <label class="chk full"><input type="checkbox" id="flex"> Fechas flexibles (abre vistas de calendario y «mes más barato» cuando la web lo permite)</label>
+    <button class="full" type="submit">Ver ofertas y comparar precios ↓</button>
+   </form>
+  </div>
+  <div>
+   <div class="pass" aria-live="polite">
+    <div class="main">
+     <div class="k">Tarjeta de embarque · tu búsqueda</div>
+     <div class="codes"><div><div class="code" id="pFrom">MAD</div><div class="city" id="pFromC">Madrid</div></div>
+      <div style="text-align:right"><div class="code" id="pTo">???</div><div class="city" id="pToC">Elige destino</div></div></div>
+     <svg class="arc" viewBox="0 0 400 110" preserveAspectRatio="none" aria-hidden="true">
+      <path id="route" d="M20 95 Q200 -20 380 95" fill="none" stroke="#0a5cff" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+      <circle cx="20" cy="95" r="6" fill="#0a5cff"/><circle cx="380" cy="95" r="6" fill="#ff5a3c"/>
+      <g style="offset-path:path('M20 95 Q200 -20 380 95');animation:fly 6s ease-in-out infinite alternate"><path d="M-12 0 L12 0 M2 0 L-6 -10 M2 0 L-6 10 M-10 0 L-14 -5 M-10 0 L-14 5" stroke="#0b1a33" stroke-width="3.2" stroke-linecap="round"/></g>
+     </svg>
+     <div class="meta">
+      <div><span class="k">Ida</span><b id="pD1">—</b></div>
+      <div><span class="k">Vuelta</span><b id="pD2">—</b></div>
+      <div><span class="k">Noches</span><b id="pN">—</b></div>
+     </div>
+    </div>
+    <div class="stub">
+     <div><div class="k">Pasajeros</div><div class="big" id="pAd">2</div></div>
+     <div><div class="k">Hab.</div><div class="big" id="pRm">1</div></div>
+     <div class="bars"></div>
+    </div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<main>
+<section class="band" id="hoy">
+ <div class="wrap">
+  <div class="news-head"><h2>Ofertas de hoy, comparadas</h2><span class="upd" id="upd">Cargando ofertas…</span></div>
+  <p class="sec-intro">Ofertas de vuelos, hoteles y escapadas publicadas en los últimos días por varias webs. Los precios en libras se pasan a euros con el cambio del día. Filtra por tu ciudad de salida y tu presupuesto: los filtros valen para la comparativa y para la lista.</p>
+  <div class="filters">
+   <label>Saliendo desde<select id="fCity"></select></label>
+   <label>Precio máximo (€)<input type="number" id="fMax" min="0" step="10" placeholder="Sin límite" inputmode="numeric"></label>
+   <label>Buscar destino o palabra<input id="fQ" placeholder="Roma, Canarias, crucero…"></label>
+   <label>Ordenar la lista<select id="fSort"><option value="fecha">Más recientes</option><option value="precio">Más baratas</option></select></label>
+  </div>
+  <div class="chips" id="fType" role="group" aria-label="Tipo de oferta"></div>
+
+  <div class="subh"><h3>Comparativa por destino</h3>
+   <div class="opts"><label><input type="checkbox" id="cMulti" checked> Solo destinos con ofertas de varias webs</label><label>Noches para estimar vuelo + hotel <input type="number" id="cN" min="1" max="30" value="3"></label></div></div>
+  <p class="note" style="margin-top:0">Para cada destino, la oferta más barata de cada tipo entre todas las webs. Vuelo: ida y vuelta por persona. Hotel: noche en habitación doble. Vuelo + hotel: precio por persona del paquete. Abre un destino para ver todas sus ofertas ordenadas por precio.</p>
+  <div class="cmp" id="cmp"></div>
+  <button class="ghost more" id="cMore" hidden>Ver más destinos</button>
+
+  <div class="subh"><h3>Todas las ofertas</h3></div>
+  <div class="deals" id="deals"></div>
+  <button class="ghost more" id="more" hidden>Ver más ofertas</button>
+  <p class="note" id="srcs"></p>
+ </div>
+</section>
+
+<section class="band alt" id="webs">
+ <div class="wrap">
+  <h2>Tu búsqueda en cada web</h2>
+  <p class="sec-intro" id="sum">Elige un destino arriba para preparar los enlaces.</p>
+  <div class="cols" id="cols"></div>
+  <p class="note">Cada enlace abre la web original con tu búsqueda; los precios los pone cada web y cambian a diario. Las agencias de paquetes marcadas «portada» no admiten búsquedas por enlace: abren su sección de vuelo + hotel y tendrás que escribir el destino allí.</p>
+ </div>
+</section>
+
+<section class="band" id="tablero">
+ <div class="wrap">
+  <h2>Tablero de ofertas: ¿dónde sale más barato?</h2>
+  <p class="sec-intro">Apunta el precio total que veas en cada web (vuelo + hotel, para todo el grupo). Se ordenan solas y te digo cuánto te ahorras frente a la más cara. Se guardan en este navegador.</p>
+  <div class="board">
+   <form class="addf" id="af">
+    <label>Web<select id="aSite"></select></label>
+    <div class="row2">
+     <label>Tipo<select id="aType"><option value="paq">Paquete vuelo + hotel</option><option value="sep">Vuelo y hotel por separado</option></select></label>
+     <label>Destino<input id="aDest" required></label>
+    </div>
+    <div class="row2" id="sepRow" hidden>
+     <label>Vuelo (€)<input type="number" min="0" step="1" id="aFl" inputmode="decimal"></label>
+     <label>Hotel (€)<input type="number" min="0" step="1" id="aHo" inputmode="decimal"></label>
+    </div>
+    <label id="totRow">Precio total (€)<input type="number" min="0" step="1" id="aTot" inputmode="decimal"></label>
+    <label>Nota (hotel, horario, equipaje…)<input id="aNote" maxlength="80"></label>
+    <button type="submit">Añadir oferta</button>
+   </form>
+   <div>
+    <div id="saveBox"></div>
+    <div id="tbl"></div>
+    <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap"><button class="ghost" id="undo" hidden>Deshacer borrado</button><button class="ghost" id="clr">Vaciar tablero</button></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="ideas">
+ <div class="wrap">
+  <h2>¿Sin destino? Prueba una escapada que suele salir barata</h2>
+  <p class="sec-intro">Destinos con muchas rutas low-cost desde España. Pulsa uno para cargarlo en el buscador.</p>
+  <div class="ideas" id="ideaList"></div>
+  <div class="tips">
+   <div class="tip"><h3>Mira «Cualquier lugar»</h3><p>Skyscanner y Kayak te enseñan los destinos más baratos desde tu aeropuerto. Ideal si te da igual a dónde ir.</p></div>
+   <div class="tip"><h3>Mueve un día las fechas</h3><p>Volar martes o miércoles y evitar puentes suele bajar mucho el precio. Activa «fechas flexibles».</p></div>
+   <div class="tip"><h3>Paquete contra separado</h3><p>A veces el paquete sale más barato que sumar vuelo y hotel. Apunta ambas cosas en el tablero y compara.</p></div>
+   <div class="tip"><h3>Revisa el precio final</h3><p>Equipaje de mano, asiento y tasas del hotel cambian el total. Apunta siempre el precio final de pago.</p></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer class="band"><div class="wrap">Esta página no vende nada ni guarda tus datos fuera de tu navegador: lee las ofertas públicas de otras webs, las compara y te enlaza a la original. Comprueba condiciones y precio final en la web antes de pagar. Código en <a href="https://github.com/ismaelconejo2004-wq/Comparador-viajes">GitHub</a>.</div></footer>
+
+<script type="module">
+import { compararPorDestino, ranking } from "./comparar.js";
+{
+const ORIG=[["MAD","Madrid"],["BCN","Barcelona"],["VLC","Valencia"],["AGP","Málaga"],["SVQ","Sevilla"],["BIO","Bilbao"],["ALC","Alicante"],["PMI","Palma de Mallorca"],["IBZ","Ibiza"],["LPA","Gran Canaria"],["TFN","Tenerife Norte"],["TFS","Tenerife Sur"],["SCQ","Santiago de Compostela"],["VGO","Vigo"],["OVD","Asturias"],["SDR","Santander"],["ZAZ","Zaragoza"],["GRX","Granada"],["MJV","Murcia"],["XRY","Jerez"],["VLL","Valladolid"],["REU","Reus"],["GRO","Girona"],["MAH","Menorca"],["ACE","Lanzarote"],["FUE","Fuerteventura"]];
+const DEST=[["LIS","Lisboa"],["OPO","Oporto"],["ROM","Roma"],["MIL","Milán"],["NAP","Nápoles"],["VCE","Venecia"],["PAR","París"],["LON","Londres"],["DUB","Dublín"],["EDI","Edimburgo"],["AMS","Ámsterdam"],["BRU","Bruselas"],["BER","Berlín"],["MUC","Múnich"],["PRG","Praga"],["BUD","Budapest"],["VIE","Viena"],["KRK","Cracovia"],["WAW","Varsovia"],["ATH","Atenas"],["IST","Estambul"],["RAK","Marrakech"],["TNG","Tánger"],["CPH","Copenhague"],["OSL","Oslo"],["ZRH","Zúrich"],["MLA","Malta"],["NYC","Nueva York"],["MEX","Ciudad de México"],["CUN","Cancún"],["PUJ","Punta Cana"],["HAV","La Habana"],["BKK","Bangkok"],["TYO","Tokio"],["DXB","Dubái"],...ORIG];
+const IDEAS=["Oporto","Lisboa","Marrakech","Budapest","Cracovia","Nápoles","Praga","Bruselas","Tenerife Sur","Palma de Mallorca","Malta","Berlín"];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ANY="Cualquier lugar";
+const ls={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+const pad=n=>String(n).padStart(2,"0");
+const iso=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const parse=s=>{const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
+const fmt=s=>s?parse(s).toLocaleDateString("es-ES",{day:"numeric",month:"short"}):"—";
+const eur=n=>n.toLocaleString("es-ES",{style:"currency",currency:"EUR",maximumFractionDigits:0});
+
+$("from").innerHTML=ORIG.map(([c,n])=>`<option value="${c}">${n} (${c})</option>`).join("");
+$("dests").innerHTML=[ANY,...DEST.map(d=>d[1])].map(n=>`<option value="${esc(n)}">`).join("");
+$("ad").innerHTML=[1,2,3,4,5,6].map(n=>`<option>${n}</option>`).join("");
+$("rm").innerHTML=[1,2,3].map(n=>`<option>${n}</option>`).join("");
+$("ideaList").innerHTML=IDEAS.map(n=>`<button type="button" class="idea" data-c="${esc(n)}">${esc(n)}</button>`).join("");
+
+const now=new Date();const a=new Date(now.getFullYear(),now.getMonth(),now.getDate()+30),b=new Date(a.getFullYear(),a.getMonth(),a.getDate()+4);
+const saved=ls.get("viaje-busqueda",{});
+$("from").value=saved.from||"MAD";$("to").value=saved.to||"";$("ad").value=saved.ad||"2";$("rm").value=saved.rm||"1";$("flex").checked=!!saved.flex;
+$("d1").value=saved.d1&&saved.d1>=iso(now)?saved.d1:iso(a);$("d2").value=saved.d2&&saved.d2>$("d1").value?saved.d2:iso(b);
+$("d1").min=iso(now);
+
+function state(){
+ const from=$("from").value,fromN=ORIG.find(o=>o[0]===from)[1];
+ const toRaw=$("to").value.trim();const any=!toRaw||toRaw.toLowerCase()===ANY.toLowerCase();
+ const hit=DEST.find(d=>d[1].toLowerCase()===toRaw.toLowerCase()||d[0]===toRaw.toUpperCase());
+ const to=any?null:(hit?hit[0]:null),toN=any?ANY:(hit?hit[1]:toRaw);
+ const d1=$("d1").value,d2=$("d2").value;
+ const nights=d1&&d2?Math.round((parse(d2)-parse(d1))/864e5):0;
+ return{from,fromN,to,toN,any,d1,d2,nights,ad:+$("ad").value,rm:+$("rm").value,flex:$("flex").checked};
+}
+const yymmdd=s=>s.slice(2).replace(/-/g,"");
+const enc=encodeURIComponent;
+
+function sites(s){
+ const F=s.from,T=s.to,city=s.any?"":s.toN,q=enc(city);
+ const fl=[
+  ["Skyscanner","El más completo en low-cost",s.any?`https://www.skyscanner.es/transporte/vuelos-desde/${F.toLowerCase()}/${s.flex?"":`?outboundDate=${s.d1}&inboundDate=${s.d2}`}`:T?`https://www.skyscanner.es/transporte/vuelos/${F.toLowerCase()}/${T.toLowerCase()}/${s.flex?yymmdd(s.d1).slice(0,4):yymmdd(s.d1)}/${s.flex?yymmdd(s.d2).slice(0,4):yymmdd(s.d2)}/?adultsv2=${s.ad}&sortby=price`:"https://www.skyscanner.es/"],
+  ["Google Flights","Calendario y gráfico de precios",`https://www.google.com/travel/flights?hl=es&curr=EUR&q=${enc(`vuelos de ${s.fromN} a ${s.any?"cualquier lugar":city} ida ${s.d1} vuelta ${s.d2} ${s.ad} adultos`)}`],
+  ["Kayak","Alertas de precio",s.any?`https://www.kayak.es/explore/${F}-anywhere/${s.d1.replace(/-/g,"")},${s.d2.replace(/-/g,"")}`:`https://www.kayak.es/flights/${F}-${T||q}/${s.d1}${s.flex?"-flexible-3days":""}/${s.d2}${s.flex?"-flexible-3days":""}/${s.ad}adults?sort=price_a`],
+  ["Momondo","Mezcla aerolíneas en ida y vuelta",`https://www.momondo.es/flight-search/${F}-${T||"anywhere"}/${s.d1}/${s.d2}/${s.ad}adults?sort=price_a`],
+ ];
+ const ho=[
+  ["Booking","Ordenado por precio",`https://www.booking.com/searchresults.es.html?ss=${q}&checkin=${s.d1}&checkout=${s.d2}&group_adults=${s.ad}&no_rooms=${s.rm}&group_children=0&order=price`],
+  ["Hotels.com","Noches gratis con su programa",`https://es.hotels.com/Hotel-Search?destination=${q}&startDate=${s.d1}&endDate=${s.d2}&adults=${s.ad}&rooms=${s.rm}&sort=PRICE_LOW_TO_HIGH`],
+  ["Kayak Hoteles","Compara varias agencias",`https://www.kayak.es/hotels/${q}/${s.d1}/${s.d2}/${s.ad}adults/${s.rm}rooms?sort=price_a`],
+  ["Google Hoteles","Precios de muchas webs juntas",`https://www.google.com/travel/search?hl=es&curr=EUR&q=${enc(`hoteles baratos en ${city} del ${s.d1} al ${s.d2}`)}`],
+  ["Trivago","Metabuscador de hoteles",`https://www.trivago.es/es/srl?search=${q}`],
+ ];
+ const pk=[
+  ["eDreams","Vuelo + hotel","https://www.edreams.es/viajes/",1],
+  ["Expedia","Descuento al juntar vuelo y hotel","https://www.expedia.es/Vacation-Packages",1],
+  ["Logitravel","Paquetes y escapadas","https://www.logitravel.com/vuelo-y-hotel/",1],
+  ["lastminute.com","Ofertas de última hora","https://www.es.lastminute.com/vuelo-hotel/",1],
+  ["Atrápalo","Viajes y escapadas","https://www.atrapalo.com/viajes/",1],
+  ["Rumbo","Vuelo + hotel","https://www.rumbo.es/viajes/",1],
+ ];
+ return[["Vuelos",fl],["Hoteles",ho],["Vuelo + hotel",pk]];
+}
+
+function render(){
+ const s=state();
+ ls.set("viaje-busqueda",{from:s.from,to:$("to").value,d1:s.d1,d2:s.d2,ad:s.ad,rm:s.rm,flex:s.flex});
+ $("pFrom").textContent=s.from;$("pFromC").textContent=s.fromN;
+ $("pTo").textContent=s.any?"★★★":(s.to||s.toN.slice(0,3).toUpperCase()||"???");$("pToC").textContent=s.toN||"Elige destino";
+ $("pD1").textContent=fmt(s.d1);$("pD2").textContent=fmt(s.d2);$("pN").textContent=s.nights>0?s.nights:"—";
+ $("pAd").textContent=s.ad;$("pRm").textContent=s.rm;
+ if(s.nights<=0){$("sum").textContent="La vuelta tiene que ser después de la ida.";$("cols").innerHTML="";return}
+ $("sum").textContent=`${s.fromN} → ${s.toN} · ${fmt(s.d1)} – ${fmt(s.d2)} · ${s.nights} noches · ${s.ad} adulto${s.ad>1?"s":""}, ${s.rm} hab.`+(s.any?" · Con «Cualquier lugar» los hoteles necesitan un destino: elige uno cuando veas el vuelo más barato.":"");
+ const groups=sites(s);
+ $("cols").innerHTML=groups.map(([t,list])=>`<div class="col"><h3><span class="dot"></span>${t}</h3>${list.filter(x=>!(s.any&&t==="Hoteles")).map(([n,d,u,home])=>`<a class="site" href="${esc(u)}" target="_blank" rel="noopener"><span><b>${n}</b><small>${d}</small></span><span class="go">${home?"Portada ↗":"Ver precios ↗"}</span></a>`).join("")||`<p class="note">Elige un destino concreto para buscar hotel.</p>`}</div>`).join("");
+ $("aSite").innerHTML=groups.flatMap(g=>g[1].map(x=>x[0])).concat("Otra web").map(n=>`<option>${esc(n)}</option>`).join("");
+ if(!$("aDest").value||$("aDest").dataset.auto)$("aDest").value=s.any?"":s.toN,$("aDest").dataset.auto="1";
+}
+["from","to","d1","d2","ad","rm","flex"].forEach(id=>$(id).addEventListener("input",render));
+$("d1").addEventListener("change",()=>{if($("d2").value<=$("d1").value){const d=parse($("d1").value);d.setDate(d.getDate()+4);$("d2").value=iso(d)}$("d2").min=$("d1").value;render()});
+$("f").addEventListener("submit",e=>{e.preventDefault();render();$("hoy").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})});
+$("ideaList").addEventListener("click",e=>{const b=e.target.closest(".idea");if(!b)return;$("to").value=b.dataset.c;render();$("webs").scrollIntoView({behavior:"smooth"})});
+$("aDest").addEventListener("input",()=>delete $("aDest").dataset.auto);
+
+/* tablero */
+let offers=ls.get("viaje-ofertas",[]),lastDel=null;
+$("aType").addEventListener("change",()=>{const sep=$("aType").value==="sep";$("sepRow").hidden=!sep;$("totRow").hidden=sep});
+function board(){
+ ls.set("viaje-ofertas",offers);
+ const o=[...offers].sort((x,y)=>x.total-y.total);
+ if(!o.length){$("tbl").innerHTML=`<div class="empty">Aún no hay ofertas. Abre las webs de arriba y apunta aquí el precio total que te den.</div>`;$("saveBox").innerHTML="";$("clr").hidden=true;return}
+ $("clr").hidden=false;
+ const ad=+$("ad").value,max=o[o.length-1].total;
+ $("saveBox").innerHTML=o.length>1?`<p style="margin:0 0 12px">Mejor precio: <b>${esc(o[0].site)}</b> · te ahorras <span class="save">${eur(max-o[0].total)}</span> frente a la opción más cara</p>`:"";
+ $("tbl").innerHTML=`<div class="scroll"><table class="stack"><thead><tr><th>Web</th><th>Destino</th><th>Detalle</th><th class="n">Total</th><th class="n">Por persona</th><th></th></tr></thead><tbody>${o.map((x,i)=>`<tr class="${i===0?"best":""}"><td><b>${esc(x.site)}</b> ${i===0?'<span class="tag">Más barato</span>':""}</td><td>${esc(x.dest)}</td><td>${x.type==="sep"?`Vuelo ${eur(x.fl)} + hotel ${eur(x.ho)}`:"Paquete"}${x.note?" · "+esc(x.note):""}</td><td class="n"><b>${eur(x.total)}</b></td><td class="n">${eur(x.total/(x.ad||ad))}</td><td><button data-id="${esc(x.id)}" aria-label="Borrar">Borrar</button></td></tr>`).join("")}</tbody></table></div>`;
+}
+$("af").addEventListener("submit",e=>{e.preventDefault();
+ const sep=$("aType").value==="sep",fl=+$("aFl").value||0,ho=+$("aHo").value||0,total=sep?fl+ho:+$("aTot").value||0;
+ if(total<=0){(sep?$("aFl"):$("aTot")).focus();return}
+ offers.push({id:Date.now()+"",site:$("aSite").value,dest:$("aDest").value.trim(),type:sep?"sep":"paq",fl,ho,total,note:$("aNote").value.trim(),ad:+$("ad").value});
+ ["aFl","aHo","aTot","aNote"].forEach(i=>$(i).value="");board()});
+$("tbl").addEventListener("click",e=>{const b=e.target.closest("button[data-id]");if(!b)return;const i=offers.findIndex(o=>o.id===b.dataset.id);lastDel=[offers[i]];offers.splice(i,1);$("undo").hidden=false;board()});
+$("clr").addEventListener("click",()=>{lastDel=offers;offers=[];$("undo").hidden=false;board()});
+$("undo").addEventListener("click",()=>{if(lastDel)offers=offers.concat(lastDel);lastDel=null;$("undo").hidden=true;board()});
+
+/* ofertas de hoy + comparativa */
+const SALIDA_DE={MAD:"Madrid",BCN:"Barcelona",VLC:"Valencia",AGP:"Málaga",SVQ:"Sevilla",BIO:"Bilbao",ALC:"Alicante",PMI:"Palma de Mallorca",IBZ:"Ibiza",LPA:"Gran Canaria",TFN:"Tenerife",TFS:"Tenerife",SCQ:"Santiago de Compostela",VGO:"Vigo",OVD:"Asturias",SDR:"Santander",ZAZ:"Zaragoza",GRX:"Granada",MJV:"Murcia",XRY:"Cádiz",VLL:"Valladolid",REU:"Tarragona",GRO:"Girona",MAH:"Menorca",ACE:"Lanzarote",FUE:"Fuerteventura"};
+const TYPES=[["todas","Todas"],["vuelo","Vuelos"],["hotel","Hoteles"],["paquete","Vuelo + hotel y escapadas"]];
+const KIND={vuelo:"Vuelo",hotel:"Hotel",paquete:"Vuelo + hotel / escapada"};
+let deals=[],dType="todas",shown=24,cShown=12;
+const ESP=new Set(Object.values(SALIDA_DE));
+$("fType").innerHTML=TYPES.map(([v,n])=>`<button type="button" class="chip" data-v="${v}" aria-pressed="${v===dType}">${n}</button>`).join("");
+$("fType").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;dType=b.dataset.v;for(const c of $("fType").children)c.setAttribute("aria-pressed",c===b);shown=24;cShown=12;drawDeals()});
+["fCity","fMax","fQ","fSort","cMulti","cN"].forEach(id=>$(id).addEventListener("input",()=>{shown=24;cShown=12;drawDeals()}));
+$("from").addEventListener("input",()=>{const c=SALIDA_DE[$("from").value];if([...$("fCity").options].some(o=>o.value===c))$("fCity").value=c;drawDeals()});
+$("to").addEventListener("input",()=>drawDeals());
+["d1","d2"].forEach(id=>$(id).addEventListener("change",()=>{const n=state().nights;if(n>0){$("cN").value=n;drawDeals()}}));
+$("more").addEventListener("click",()=>{shown+=24;drawDeals()});
+$("cMore").addEventListener("click",()=>{cShown+=12;drawDeals()});
+const ago=iso=>{if(!iso)return"";const h=Math.round((Date.now()-Date.parse(iso))/36e5);return h<1?"hace un momento":h<24?`hace ${h} h`:`hace ${Math.round(h/24)} d`};
+const norm=t=>String(t).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+const money=d=>d.precioEUR==null?"":eur(d.precioEUR)+(d.moneda&&d.moneda!=="EUR"?` <small>(${d.moneda==="GBP"?"£":""}${esc(d.precio)}${d.moneda==="GBP"?"":" "+esc(d.moneda)})</small>`:"");
+// ¿Sirve esta oferta saliendo desde la ciudad elegida? (las que no dicen salida valen para todos)
+const saleDe=(d,city)=>!city||!d.salida.length||d.salida.includes(city)||(ESP.has(city)&&d.salida.includes("Toda España"))||(city==="Toda España"&&d.salida.some(x=>ESP.has(x)));
+function filtradas(conTipo=true){
+ const city=$("fCity").value,max=+$("fMax").value||0,q=norm($("fQ").value.trim());
+ return deals.filter(d=>(!conTipo||dType==="todas"||d.tipo===dType)&&saleDe(d,city)&&(!max||(d.precioEUR!=null&&d.precioEUR<=max))&&(!q||norm(d.titulo+" "+d.destinos.join(" ")+" "+d.paises.join(" ")+" "+d.etiquetas.join(" ")+" "+d.resumen).includes(q)));
+}
+function cell(o,unit){
+ if(!o)return`<span class="bp"><span>${unit}</span><span class="none">—</span></span>`;
+ return`<span class="bp win"><span>${unit}</span><span class="p">${eur(o.precioEUR)}</span><span>en ${esc(o.fuente)}</span></span>`;
+}
+function drawCmp(){
+ const n=Math.max(1,+$("cN").value||3);
+ const tipos=dType==="todas"?["vuelo","hotel","paquete"]:[dType];
+ const base=filtradas();
+ let filas=compararPorDestino(base,{noches:n});
+ if($("cMulti").checked)filas=filas.filter(f=>f.fuentes.length>1);
+ const mine=norm(state().toN);
+ const iMine=filas.findIndex(f=>norm(f.destino)===mine);
+ if(iMine>0)filas.unshift(...filas.splice(iMine,1));
+ if(!filas.length){$("cmp").innerHTML=`<div class="empty">No hay destinos ${$("cMulti").checked?"con ofertas de varias webs ":""}con estos filtros. Desmarca «Solo destinos con ofertas de varias webs» o quita filtros.</div>`;$("cMore").hidden=true;return}
+ const L={vuelo:"✈ Vuelo",hotel:"🏨 Hotel / noche",paquete:"🧳 Vuelo + hotel"};
+ $("cmp").innerHTML=filas.slice(0,cShown).map((f,k)=>{
+  const yo=k===0&&iMine>-1;
+  const all=ranking(base,f.destino);
+  const est=f.separado!=null?`<p class="est">Por separado, el vuelo más barato (${esc(f.mejor.vuelo.fuente)}) + ${n} noche${n>1?"s":""} del hotel más barato (${esc(f.mejor.hotel.fuente)}) compartiendo habitación doble salen por unos <b>${eur(f.separado)}</b> por persona${f.paqueteAhorra!=null?(f.paqueteAhorra>0?`; el paquete más barato te ahorra <b>${eur(f.paqueteAhorra)}</b>.`:`; el paquete más barato cuesta <b>${eur(-f.paqueteAhorra)}</b> más.`):"."} Es una estimación: comprueba fechas y ciudad de salida en cada oferta.</p>`:"";
+  return`<details class="dest${yo?" mine":""}"><summary><span class="dname"><b>${esc(f.destino)}</b><small>${yo?"Tu destino · ":""}${f.total} oferta${f.total>1?"s":""} en ${f.fuentes.length} web${f.fuentes.length>1?"s":""}: ${esc(f.fuentes.join(", "))}</small></span>${["vuelo","hotel","paquete"].map(t=>tipos.includes(t)?cell(f.mejor[t],L[t]):"<span></span>").join("")}<span class="arrow" aria-hidden="true">▾</span></summary><div class="body">${est}<table class="stack rank"><thead><tr><th>Oferta</th><th>Web</th><th>Tipo</th><th>Sale desde</th><th class="n">Precio</th></tr></thead><tbody>${all.map((d,i)=>`<tr class="${i===0?"best":""}"><td><a href="${esc(d.enlace)}" target="_blank" rel="noopener">${esc(d.titulo)}</a></td><td>${esc(d.fuente)}</td><td>${KIND[d.tipo]}</td><td>${esc(d.salida.join(", ")||"—")}</td><td class="n"><b>${money(d)}</b><br><small>${esc(d.unidad)}</small></td></tr>`).join("")}</tbody></table></div></details>`;
+ }).join("");
+ $("cMore").hidden=filas.length<=cShown;
+}
+function drawDeals(){
+ if(!deals.length)return;
+ drawCmp();
+ let list=filtradas();
+ if($("fSort").value==="precio")list=[...list].sort((a,b)=>(a.precioEUR??1e9)-(b.precioEUR??1e9));
+ const city=$("fCity").value;
+ if(!list.length){$("deals").innerHTML=`<div class="empty" style="grid-column:1/-1">No hay ofertas con estos filtros${city?` saliendo desde ${esc(city)}`:""}. Prueba «Desde cualquier sitio» o sube el precio máximo.</div>`;$("more").hidden=true;return}
+ $("deals").innerHTML=list.slice(0,shown).map(d=>`<a class="deal" href="${esc(d.enlace)}" target="_blank" rel="noopener"><div class="top"><span>${esc(d.fuente)} · ${ago(d.fecha)}</span><span class="kind">${KIND[d.tipo]||"Oferta"}</span></div><h3>${esc(d.titulo)}</h3><div class="bot"><span class="price">${d.precioEUR!=null?`${money(d)} <small>${esc(d.unidad||"desde")}</small>`:`<small>Ver precio</small>`}</span>${d.destinos.length||d.salida.length?`<span class="cities">${d.salida.length?"Desde "+esc(d.salida.join(", ")):""}${d.salida.length&&d.destinos.length?" → ":""}${esc(d.destinos.join(", "))}</span>`:""}</div></a>`).join("");
+ $("more").hidden=list.length<=shown;
+}
+fetch("data/ofertas.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{
+ deals=(j.ofertas||[]).map(d=>({...d,salida:d.salida||[],destinos:d.destinos||[],paises:d.paises||[],etiquetas:d.etiquetas||[],resumen:d.resumen||""}));
+ const salidas=[...new Set(deals.flatMap(d=>d.salida))].filter(c=>c!=="Toda España");
+ const resto=salidas.filter(c=>!ESP.has(c)).sort((a,b)=>a.localeCompare(b,"es"));
+ const opt=c=>`<option>${esc(c)}</option>`;
+ $("fCity").innerHTML=`<option value="">Desde cualquier sitio</option><optgroup label="España"><option>Toda España</option>${[...ESP].sort((a,b)=>a.localeCompare(b,"es")).map(opt).join("")}</optgroup>${resto.length?`<optgroup label="Otras salidas">${resto.map(opt).join("")}</optgroup>`:""}`;
+ $("fCity").value=SALIDA_DE[$("from").value]||"";
+ const t=new Date(j.actualizado);$("upd").textContent=`${deals.length} ofertas de ${(j.fuentes||[]).filter(f=>f.ok&&f.ofertas).length} webs · actualizado ${t.toLocaleString("es-ES",{day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"})}`;
+ $("srcs").innerHTML="Fuentes: "+(j.fuentes||[]).map(f=>`<a href="${esc(f.web||"#")}" target="_blank" rel="noopener">${esc(f.fuente)}</a> ${f.ok?`(${f.ofertas})`:"(sin respuesta hoy)"}`).join(" · ")+(j.cambio?.GBP?` · Cambio usado: 1 € = ${esc(j.cambio.GBP)} £ (${esc(j.cambio.origen)})`:"")+". Los precios y la disponibilidad los fija cada web; comprueba siempre la oferta original.";
+ drawDeals();
+}).catch(()=>{$("upd").textContent="No se pudieron cargar las ofertas";$("deals").innerHTML=`<div class="empty" style="grid-column:1/-1">No hay datos de ofertas todavía. Ejecuta <code>npm run ofertas</code> o espera a la tarea diaria del repositorio.</div>`});
+
+render();board();
+}
+</script>
+</body>
+</html>
