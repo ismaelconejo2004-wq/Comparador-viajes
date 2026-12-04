@@ -11,10 +11,12 @@ La web (carpeta `docs/`) además prepara tu búsqueda en Skyscanner, Google Flig
 | [ViajerosPiratas](https://www.viajerospiratas.es) | es | vuelos, hoteles y escapadas desde España |
 | [Fly4free](https://www.fly4free.com) | en | vuelos y hoteles baratos desde Europa |
 | [HolidayPirates](https://www.holidaypirates.com) | en | paquetes y hoteles (precios en £, se pasan a €) |
+| [PiratinViaggio](https://www.piratinviaggio.it) | it | vuelos, hoteles y paquetes desde Italia |
+| [TravelPirates](https://www.travelpirates.com) | en | vuelos, hoteles y paquetes desde EE. UU. (precios en $, se pasan a €) |
 | [Secret Flying](https://www.secretflying.com) | en | tarifas de error y vuelos baratos |
 | [Travel-Dealz](https://travel-dealz.com) | en | vuelos y hoteles |
 
-Todas se leen por su feed RSS público. Si una no responde, se marca como «sin respuesta hoy» y el resto sigue funcionando. Para añadir otra web, añade una entrada en [`scraper/fuentes.js`](scraper/fuentes.js).
+Todas se leen por su feed RSS público. **Booking, Trivago, Airbnb, Vrbo, Expedia, Hotels.com, Agoda, Hostelworld y Google Hoteles** no publican sus ofertas en abierto (sus precios dependen de tus fechas y bloquean la lectura automática), así que la web las usa de otra forma: en cada destino de la comparativa, y en «Tu búsqueda en cada web», abre esas webs con el destino, las fechas y las personas ya puestos, para comparar el alojamiento en un clic. Si una no responde, se marca como «sin respuesta hoy» y el resto sigue funcionando. Para añadir otra web, añade una entrada en [`scraper/fuentes.js`](scraper/fuentes.js).
 
 ## Cómo funciona
 
@@ -28,7 +30,7 @@ scraper/index.js     junta todo y escribe docs/data/ofertas.json
 docs/index.html      la web
 ```
 
-Los precios en libras se convierten con el cambio diario del Banco Central Europeo.
+Los precios en libras y dólares se convierten con el cambio diario del Banco Central Europeo.
 
 ## Uso
 

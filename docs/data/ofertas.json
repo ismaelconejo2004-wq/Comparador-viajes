@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T21:42:19.766Z",
+ "actualizado": "2026-12-04T22:11:00.819Z",
  "cambio": {
   "GBP": 0.86,
   "USD": 1.08,
@@ -16,13 +16,25 @@
    "fuente": "Fly4free",
    "web": "https://www.fly4free.com",
    "ok": true,
-   "ofertas": 47
+   "ofertas": 45
   },
   {
    "fuente": "HolidayPirates",
    "web": "https://www.holidaypirates.com",
    "ok": true,
    "ofertas": 58
+  },
+  {
+   "fuente": "PiratinViaggio",
+   "web": "https://www.piratinviaggio.it",
+   "ok": true,
+   "ofertas": 32
+  },
+  {
+   "fuente": "TravelPirates",
+   "web": "https://www.travelpirates.com",
+   "ok": true,
+   "ofertas": 23
   }
  ],
  "ofertas": [
@@ -123,6 +135,30 @@
    "precioEUR": 1848.84
   },
   {
+   "id": "https://www.travelpirates.com/flights/our-roundup-of-the-cheapest-flights-to-asia",
+   "titulo": "Our Roundup of The Cheapest Flights to Asia! ✈️ 🌏",
+   "enlace": "https://www.travelpirates.com/flights/our-roundup-of-the-cheapest-flights-to-asia",
+   "fuente": "TravelPirates",
+   "idioma": "en",
+   "fecha": "2026-12-04T18:07:35.000Z",
+   "tipo": "vuelo",
+   "precio": 273,
+   "moneda": "USD",
+   "unidad": "solo ida, por persona",
+   "destinos": [
+    "Singapur"
+   ],
+   "paises": [
+    "Singapur"
+   ],
+   "salida": [
+    "Estados Unidos"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirates, is it time to make that Asia dream trip a reality? We’ve found incredible deals to top Asian destinations—so many, in fact, that we couldn’t pick just one! From Japan to Thailand, Singapore, and beyond, fly to some of our favorite spots with prices st",
+   "precioEUR": 252.78
+  },
+  {
    "id": "https://www.holidaypirates.com/packages/hotel-705-porto-prime-home-porto",
    "titulo": "4⭐ Porto break with flights, balcony room & breakfast ☕🇵🇹",
    "enlace": "https://www.holidaypirates.com/packages/hotel-705-porto-prime-home-porto",
@@ -145,6 +181,32 @@
    "etiquetas": [],
    "resumen": "A two-night trip to Porto sounds short until you realise it is just long enough to do everything you could want to in the city -- wine tasting at port wine cellars, a mini-Douro cruise, a taste of custard tarts for breakfast.This last-minute break has flights ",
    "precioEUR": null
+  },
+  {
+   "id": "https://www.travelpirates.com/hotels/jackson-hole-wyoming-gravity-haus",
+   "titulo": "This Isn't the Swiss Alps ❌ It's Jackson Hole, Wyoming 😍❄️",
+   "enlace": "https://www.travelpirates.com/hotels/jackson-hole-wyoming-gravity-haus",
+   "fuente": "TravelPirates",
+   "idioma": "en",
+   "fecha": "2026-12-04T18:04:36.000Z",
+   "tipo": "hotel",
+   "precio": 500,
+   "moneda": "USD",
+   "unidad": "noche, hab. doble",
+   "destinos": [
+    "Zúrich",
+    "Estados Unidos"
+   ],
+   "paises": [
+    "Suiza",
+    "Estados Unidos"
+   ],
+   "salida": [
+    "Estados Unidos"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirates, you'd swear this hotel is in the Swiss Alps, but you don't need the passport or long flight! Stay at the 3-star , a trendy boutique hotel perfectly located in Teton Village that features a year-round heated outdoor swimming pool, hot tubs, cold plunge",
+   "precioEUR": 462.96
   },
   {
    "id": "https://www.holidaypirates.com/packages/damare-resort-spa-malta",
@@ -395,6 +457,30 @@
    "precioEUR": 412.79
   },
   {
+   "id": "https://www.travelpirates.com/packages/aruba-getaway-with-private-pool",
+   "titulo": "Enjoy Your Own Private Pool on This Chic Aruba Getaway 🦩🌞",
+   "enlace": "https://www.travelpirates.com/packages/aruba-getaway-with-private-pool",
+   "fuente": "TravelPirates",
+   "idioma": "en",
+   "fecha": "2026-12-04T15:53:18.000Z",
+   "tipo": "paquete",
+   "precio": 1000,
+   "moneda": "USD",
+   "unidad": "por persona",
+   "destinos": [
+    "Caribe"
+   ],
+   "paises": [
+    "Caribe"
+   ],
+   "salida": [
+    "Estados Unidos"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirates, Aruba has become one of the trendiest Caribbean destinations this year, but is still notoriously expensive. Luckily, we've found an affordable getaway for you that doesn't sacrifice an ounce of style! Fly out and spend four nights at the 3-star Privad",
+   "precioEUR": 925.93
+  },
+  {
    "id": "https://www.holidaypirates.com/packages/krakow-central-apartments-krakow",
    "titulo": "Kraków break with central apartment, flights & thermal bath entry 💦🧖‍♀️🇵🇱",
    "enlace": "https://www.holidaypirates.com/packages/krakow-central-apartments-krakow",
@@ -417,6 +503,30 @@
    "etiquetas": [],
    "resumen": "Pirates, this winter spa break for under £100 shouldn't take much convincing.You'll be off for two nights, with a highly rated central apartment stay, flights and fast-track entry to the Gorący Potok Thermal Baths.Spend your days wandering Kraków's charming ol",
    "precioEUR": 116.28
+  },
+  {
+   "id": "https://www.travelpirates.com/packages/hotel-cabin-iceland-vacation-package-northern-lights-deal",
+   "titulo": "This Iceland Vacation Package Includes Flights During Northern Lights Season 🌌🇮🇸",
+   "enlace": "https://www.travelpirates.com/packages/hotel-cabin-iceland-vacation-package-northern-lights-deal",
+   "fuente": "TravelPirates",
+   "idioma": "en",
+   "fecha": "2026-12-04T15:45:34.000Z",
+   "tipo": "paquete",
+   "precio": 624,
+   "moneda": "USD",
+   "unidad": "por persona",
+   "destinos": [
+    "Islandia"
+   ],
+   "paises": [
+    "Islandia"
+   ],
+   "salida": [
+    "Estados Unidos"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirates, Iceland flights have been on the expensive side lately, so when we found a 6-night vacation package at Hotel Cabin with flights included starting from $624 per person, we had to share it.What really caught our attention is the timing. Fall marks the s",
+   "precioEUR": 577.78
   },
   {
    "id": "https://www.holidaypirates.com/packages/blau-apartments-lloret-de-mar",
@@ -642,6 +752,78 @@
    "precioEUR": 501
   },
   {
+   "id": "https://www.piratinviaggio.it/hotel/praga-hotel-incredibile-prezzi-top-centro-benessere",
+   "titulo": "Fuga a Praga 😍 Super Hotel & Spa 4 stelle ⭐️",
+   "enlace": "https://www.piratinviaggio.it/hotel/praga-hotel-incredibile-prezzi-top-centro-benessere",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-04T14:30:00.000Z",
+   "tipo": "hotel",
+   "precio": null,
+   "moneda": null,
+   "unidad": "",
+   "destinos": [
+    "Praga"
+   ],
+   "paises": [
+    "Chequia"
+   ],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Cari Pirati, vi portiamo nella magica Praga per una fuga rigenerante a prezzi davvero imperdibili! Abbiamo selezionato il Wellness Hotel Step 4*, a soli 5 km dal cuore cittadino e a 300 metri dal tram, ideale per muoversi comodamente.La struttura offre camere ",
+   "precioEUR": null
+  },
+  {
+   "id": "https://www.travelpirates.com/flights/amazing-rates-on-flights-to-yellowknife-canada",
+   "titulo": "Amazing Rates on Flights to Yellowknife, Canada 💛 🐻‍❄️",
+   "enlace": "https://www.travelpirates.com/flights/amazing-rates-on-flights-to-yellowknife-canada",
+   "fuente": "TravelPirates",
+   "idioma": "en",
+   "fecha": "2026-12-04T14:25:36.000Z",
+   "tipo": "vuelo",
+   "precio": 199,
+   "moneda": "USD",
+   "unidad": "ida y vuelta, por persona",
+   "destinos": [
+    "Canadá"
+   ],
+   "paises": [
+    "Canadá"
+   ],
+   "salida": [
+    "Estados Unidos"
+   ],
+   "etiquetas": [],
+   "resumen": "Today we've found amazing deals on flights to one of the top locations in the world to view the , Yellowknife in the Northwest Territories of . Given its remote proximity, flights here are usually long and quite expensive. Normal round-trip fares can cost upwa",
+   "precioEUR": 184.26
+  },
+  {
+   "id": "https://www.travelpirates.com/hotels/sleep-in-a-fairmont-castle-above-the-st-lawrence",
+   "titulo": "Sleep in a Fairmont Castle Above the St. Lawrence River 🏰❄️",
+   "enlace": "https://www.travelpirates.com/hotels/sleep-in-a-fairmont-castle-above-the-st-lawrence",
+   "fuente": "TravelPirates",
+   "idioma": "en",
+   "fecha": "2026-12-04T14:22:42.000Z",
+   "tipo": "hotel",
+   "precio": 152,
+   "moneda": "USD",
+   "unidad": "noche, hab. doble",
+   "destinos": [
+    "Canadá"
+   ],
+   "paises": [
+    "Canadá"
+   ],
+   "salida": [
+    "Estados Unidos"
+   ],
+   "etiquetas": [],
+   "resumen": "Set high above the St. Lawrence River, () is a grand château-style hotel surrounded by mountains, forest, and water. Built in 1929, this beautiful Quebec landmark looks like something straight out of a European fairytale, with sweeping river views and plenty o",
+   "precioEUR": 140.74
+  },
+  {
    "id": "https://www.holidaypirates.com/packages/stella-blue-seaside-resort-crete",
    "titulo": "LUSH 4⭐ all-inclusive Crete break with 2 pools and spa 💦🇬🇷",
    "enlace": "https://www.holidaypirates.com/packages/stella-blue-seaside-resort-crete",
@@ -743,6 +925,30 @@
    "precioEUR": 107
   },
   {
+   "id": "https://www.piratinviaggio.it/pacchetti/capodanno-3-stelle-barcellona",
+   "titulo": "Capodanno a Barcellona: volo + 4 notti da 489€ 🎆",
+   "enlace": "https://www.piratinviaggio.it/pacchetti/capodanno-3-stelle-barcellona",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-04T14:00:00.000Z",
+   "tipo": "paquete",
+   "precio": 489,
+   "moneda": "EUR",
+   "unidad": "por persona",
+   "destinos": [
+    "Barcelona"
+   ],
+   "paises": [
+    "España"
+   ],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirati, approfittate subito di questa offerta per trascorrere un Capodanno indimenticabile a Barcellona, una delle città europee più amate da tutti voi! Avrete nei pacchetti:Alloggerete all'NH Collection Barcelona Constanza 4*, un hotel elegante e moderno nel ",
+   "precioEUR": 489
+  },
+  {
    "id": "https://www.holidaypirates.com/packages/kiani-beach-resort-crete",
    "titulo": "Crete: 5⭐ all-inclusive spring holiday with top-rated resort 💦🇬🇷",
    "enlace": "https://www.holidaypirates.com/packages/kiani-beach-resort-crete",
@@ -764,6 +970,30 @@
    ],
    "etiquetas": [],
    "resumen": "Fancy five nights where nobody has to cook, pour or wash up?That's the appeal of all-inclusive at this 5-star resort on Crete, rated 4.5/5 by past guests who clearly left happy.Early spring is a smart time to go too -- the crowds haven't arrived yet, but the s",
+   "precioEUR": null
+  },
+  {
+   "id": "https://www.piratinviaggio.it/voli/brasile-voli-varie-citta-fortaleza",
+   "titulo": "Brasile 🇧🇷 Voli a/r da 5 città italiane 🥳 a tariffe super❗️",
+   "enlace": "https://www.piratinviaggio.it/voli/brasile-voli-varie-citta-fortaleza",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-04T13:45:00.000Z",
+   "tipo": "vuelo",
+   "precio": null,
+   "moneda": null,
+   "unidad": "",
+   "destinos": [
+    "Brasil"
+   ],
+   "paises": [
+    "Brasil"
+   ],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Muito gostoso, Pirati!Sognate un viaggio in Brasile!? Ecco dei voli a/r a prezzi eccellenti, visti i prezzi che ci sono in giro soprattutto per raggiungere l'America Latina, partendo da 5 città italiane per la sempre assolata Fortaleza!Abbiamo visitato in pass",
    "precioEUR": null
   },
   {
@@ -789,6 +1019,54 @@
    "etiquetas": [],
    "resumen": "World Star Beach Resort and Spa is brand new, which means five nights all-inclusive here comes with none of the wear and tear you'd expect from an older resort.The private beach is the headline feature -- no jostling for a patch of sand, just your own stretch ",
    "precioEUR": null
+  },
+  {
+   "id": "https://www.travelpirates.com/hotels/omni-orlando-resort-championsgate-hotel-deal",
+   "titulo": "Orlando's Only Resort Wave Pool + 850-Foot Lazy River 🌊 🏄",
+   "enlace": "https://www.travelpirates.com/hotels/omni-orlando-resort-championsgate-hotel-deal",
+   "fuente": "TravelPirates",
+   "idioma": "en",
+   "fecha": "2026-12-04T13:42:36.000Z",
+   "tipo": "hotel",
+   "precio": 193,
+   "moneda": "USD",
+   "unidad": "noche, hab. doble",
+   "destinos": [
+    "Miami"
+   ],
+   "paises": [
+    "Estados Unidos"
+   ],
+   "salida": [
+    "Estados Unidos"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirates, we've found stays at Omni Orlando Resort at ChampionsGate () from $193 per night, and this place has something pretty unique! According to Omni, it's home to Orlando's ONLY resort wave pool, with a beach-style entry and waves you can float on an infla",
+   "precioEUR": 178.7
+  },
+  {
+   "id": "https://www.piratinviaggio.it/hotel/natale-sulla-neve-livigno",
+   "titulo": "NATALE 🎄 Settimana bianca a Livigno ⛷ SKIPASS INCLUSO",
+   "enlace": "https://www.piratinviaggio.it/hotel/natale-sulla-neve-livigno",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-04T13:30:00.000Z",
+   "tipo": "hotel",
+   "precio": 374,
+   "moneda": "EUR",
+   "unidad": "noche, hab. doble",
+   "destinos": [
+    "Dolomitas"
+   ],
+   "paises": [
+    "Italia"
+   ],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirati, partiamo per una magica settimana bianca a Livigno, perla della Valtellina! Viaggiare in pieno inverno durante le feste natalizie è il momento più suggestivo per vivere l’atmosfera incantata e le nevi perfette di questa celebre località. Soggiornerete ",
+   "precioEUR": 374
   },
   {
    "id": "https://www.holidaypirates.com/packages/the-bay-an-uga-experience-sri-lanka",
@@ -944,6 +1222,30 @@
    "precioEUR": 136
   },
   {
+   "id": "https://www.piratinviaggio.it/pacchetti/weekend-londra-waterloo",
+   "titulo": "Londra 🇬🇧 Pacchetti volo + hotel per un weekend in città ✨",
+   "enlace": "https://www.piratinviaggio.it/pacchetti/weekend-londra-waterloo",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-04T12:45:00.000Z",
+   "tipo": "paquete",
+   "precio": null,
+   "moneda": null,
+   "unidad": "",
+   "destinos": [
+    "Londres"
+   ],
+   "paises": [
+    "Reino Unido"
+   ],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirati, let's go! Pronti a vivere la magia di Londra con un super weekend? Fatelo con i nostri pacchetti, che prevedono:Alloggerete presso il NOX Waterloo (8,6/10 su Booking.com) in pieno centro a Londra, nel raggio di 1 km da Big Ben e 1,6 km da Trafalgar Squ",
+   "precioEUR": null
+  },
+  {
    "id": "https://www.viajerospiratas.es/vacaciones/canarias-lanzarote-todo-incluido-traventia",
    "titulo": "🌋 Vacaciones 4* con Todo Incluido en Lanzarote",
    "enlace": "https://www.viajerospiratas.es/vacaciones/canarias-lanzarote-todo-incluido-traventia",
@@ -966,6 +1268,30 @@
    "etiquetas": [],
    "resumen": "¡Rumbo a Lanzarote, pirata! Si quieres visitar la isla en los próximos meses te traemos una oferta que incluye vuelos, de 3 a 7 noches en un hotel 4* con Todo Incluido desde 366€. Tienes fechas desde ya mismo hasta abril de 2027, desde varios aeropuertos españ",
    "precioEUR": 366
+  },
+  {
+   "id": "https://www.travelpirates.com/flights/eat-at-the-worlds-oldest-restaurant-flight-deals-to-madrid",
+   "titulo": "Eat at the World’s Oldest Restaurant - Flight Deals to Madrid ✈️🥘",
+   "enlace": "https://www.travelpirates.com/flights/eat-at-the-worlds-oldest-restaurant-flight-deals-to-madrid",
+   "fuente": "TravelPirates",
+   "idioma": "en",
+   "fecha": "2026-12-04T12:16:49.000Z",
+   "tipo": "vuelo",
+   "precio": 415,
+   "moneda": "USD",
+   "unidad": "ida y vuelta, por persona",
+   "destinos": [
+    "Madrid"
+   ],
+   "paises": [
+    "España"
+   ],
+   "salida": [
+    "Estados Unidos"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirates! We found flights to Madrid starting from $415, which is a solid deal considering flights right now are usually $900+. It’s a great time to plan a trip across the pond. Madrid, the vibrant capital of Spain, is full of lively plazas and neighborhoods, a",
+   "precioEUR": 384.26
   },
   {
    "id": "https://www.holidaypirates.com/packages/tromso-lodge-camping-tromso",
@@ -1069,6 +1395,54 @@
    "precioEUR": 51
   },
   {
+   "id": "https://www.piratinviaggio.it/pacchetti/capo-verde-offerta-vacanze-all-inclusive",
+   "titulo": "Offerta Capo Verde🏝️ Pacchetti vacanze All Inclusive🧡",
+   "enlace": "https://www.piratinviaggio.it/pacchetti/capo-verde-offerta-vacanze-all-inclusive",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-04T12:00:00.000Z",
+   "tipo": "paquete",
+   "precio": 1073,
+   "moneda": "EUR",
+   "unidad": "por persona",
+   "destinos": [
+    "Cabo Verde"
+   ],
+   "paises": [
+    "Cabo Verde"
+   ],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirati, che ne dite di una settimana a Capo Verde da 1.073€ a persona, con volo diretto A/R e 7 notti All Inclusive in un resort a 5 stelle? Le partenze vanno da dicembre a marzo, con date anche per Natale, Capodanno e Pasqua, da Milano Malpensa.Il pacchetto c",
+   "precioEUR": 1073
+  },
+  {
+   "id": "https://www.travelpirates.com/hotels/north-carolina-airbnb-has-a-cave-bar-and-grotto-pool",
+   "titulo": "This North Carolina Stay Has a Cave Bar & Grotto Pool🍹 🪨",
+   "enlace": "https://www.travelpirates.com/hotels/north-carolina-airbnb-has-a-cave-bar-and-grotto-pool",
+   "fuente": "TravelPirates",
+   "idioma": "en",
+   "fecha": "2026-12-04T11:55:12.000Z",
+   "tipo": "hotel",
+   "precio": 85,
+   "moneda": "USD",
+   "unidad": "por persona",
+   "destinos": [
+    "Estados Unidos"
+   ],
+   "paises": [
+    "Estados Unidos"
+   ],
+   "salida": [
+    "Estados Unidos"
+   ],
+   "etiquetas": [],
+   "resumen": "We discovered a breathtaking lakeside Airbnb in North Carolina, featuring a grotto cave pool and an underground cave wine bar for guests to enjoy. The property can host up to 12 guests, offering a three-bedroom house and an additional apartment with a bed and ",
+   "precioEUR": 78.7
+  },
+  {
    "id": "https://www.viajerospiratas.es/vacaciones/escapada-paris-londres-hotel-airhopping-diciembre",
    "titulo": "Escapada a París y Londres 🗼",
    "enlace": "https://www.viajerospiratas.es/vacaciones/escapada-paris-londres-hotel-airhopping-diciembre",
@@ -1141,6 +1515,30 @@
    "etiquetas": [],
    "resumen": "Fancy swapping the usual New Year's Eve on the sofa for one of Europe's biggest street parties?Berlin pulls huge crowds for NYE, and this three-night stay at Hotel Estrel Berlin puts you close to the action without the stress of last-minute planning.Days are f",
    "precioEUR": null
+  },
+  {
+   "id": "https://www.travelpirates.com/packages/eight-night-south-africa-safari-getaway",
+   "titulo": "One of Our Favorite South Africa Getaway Deals! 🐘 🦒",
+   "enlace": "https://www.travelpirates.com/packages/eight-night-south-africa-safari-getaway",
+   "fuente": "TravelPirates",
+   "idioma": "en",
+   "fecha": "2026-12-04T11:30:00.000Z",
+   "tipo": "paquete",
+   "precio": 1999,
+   "moneda": "USD",
+   "unidad": "por persona",
+   "destinos": [
+    "Sudáfrica"
+   ],
+   "paises": [
+    "Sudáfrica"
+   ],
+   "salida": [
+    "Estados Unidos"
+   ],
+   "etiquetas": [],
+   "resumen": "Dream of going on an epic African safari? Or relaxing beachside in Cape Town with penguins? Now's your chance, because offers a thrilling getaway that crosses through South Africa on an 8-night journey. Explore Johannesburg, Kruger, Pretoria, Blyde River Canyo",
+   "precioEUR": 1850.93
   },
   {
    "id": "https://www.viajerospiratas.es/vacaciones/viaje-weroad-indonesia-bali",
@@ -1224,6 +1622,30 @@
    ],
    "resumen": "Discover two of Southeast Asia’s most fascinating destinations with full-service flights to Bangkok, Ho Chi Minh, or Hanoi from just €490 return. This incredible travel deal gives you the opportunity to experience vibrant cities, tropical beaches, rich cultura",
    "precioEUR": 490
+  },
+  {
+   "id": "https://www.piratinviaggio.it/pacchetti/repubblica-dominicana-all-inclusive-extralusso",
+   "titulo": "🇩🇴 Punta Cana ALL INCLUSIVE da dicembre a Pasqua! 🍹",
+   "enlace": "https://www.piratinviaggio.it/pacchetti/repubblica-dominicana-all-inclusive-extralusso",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-04T11:00:00.000Z",
+   "tipo": "paquete",
+   "precio": null,
+   "moneda": null,
+   "unidad": "",
+   "destinos": [
+    "Punta Cana"
+   ],
+   "paises": [
+    "República Dominicana"
+   ],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirati, se l'inverno vi sta già stretto, ecco come scappare ai Caraibi grazie a questi pacchetti super, che includono:Il Bahia Principe Explore Punta Cana fa parte della Hyatt Inclusive Collection e si trova a Playa Bávaro, a due passi dalla spiaggia. Le junio",
+   "precioEUR": null
   },
   {
    "id": "https://www.viajerospiratas.es/vacaciones/viaje-semana-santa-mallorca-lujo",
@@ -1322,6 +1744,70 @@
    "precioEUR": 1162.79
   },
   {
+   "id": "https://www.travelpirates.com/hotels/tired-of-workin-9-to-5-grab-the-girls-and-escape-to-this-dolly-inspired-stay-the-graduate",
+   "titulo": "Tired of Working 9-5? Grab The Girls for This Dolly Inspired Nashville Stay 💕 🎤 🎀",
+   "enlace": "https://www.travelpirates.com/hotels/tired-of-workin-9-to-5-grab-the-girls-and-escape-to-this-dolly-inspired-stay-the-graduate",
+   "fuente": "TravelPirates",
+   "idioma": "en",
+   "fecha": "2026-12-04T10:31:16.000Z",
+   "tipo": "hotel",
+   "precio": null,
+   "moneda": null,
+   "unidad": "",
+   "destinos": [],
+   "paises": [],
+   "salida": [
+    "Estados Unidos"
+   ],
+   "etiquetas": [],
+   "resumen": "Grab the girls and head to Nashville for a stay at the Dolly Parton-inspired Graduate by Hilton, highly rated on , one of the city’s most colorful and Instagrammable hotels. Beyond the vibrant pink aesthetic, the hotel feels like an authentic love letter to Do",
+   "precioEUR": null
+  },
+  {
+   "id": "https://www.piratinviaggio.it/pacchetti/pacchetto-madeira-colazione-voli-hotel",
+   "titulo": "Vacanza a Madeira 🌸 Volo diretto + Hotel 4* con colazione ☀️",
+   "enlace": "https://www.piratinviaggio.it/pacchetti/pacchetto-madeira-colazione-voli-hotel",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-04T10:30:00.000Z",
+   "tipo": "paquete",
+   "precio": null,
+   "moneda": null,
+   "unidad": "",
+   "destinos": [
+    "Madeira"
+   ],
+   "paises": [
+    "Portugal"
+   ],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Cari Pirati, oggi voliamo nella splendida isola di Madeira! I pacchetti sono composti da:Il Pestana Quinta do Arco Nature & Rose Garden Hotel 4* (8,8/10 Booking.com) sorge sulla costa nord ad Arco de São Jorge. Circondato da un immenso roseto e dalla foresta, ",
+   "precioEUR": null
+  },
+  {
+   "id": "https://www.piratinviaggio.it/voli/promo-black-friday-vueling-vamos",
+   "titulo": "Promo Vueling💛 voli da SOLI 10€/tratta 😍 VAMOS❗️",
+   "enlace": "https://www.piratinviaggio.it/voli/promo-black-friday-vueling-vamos",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-04T10:15:00.000Z",
+   "tipo": "vuelo",
+   "precio": 10,
+   "moneda": "EUR",
+   "unidad": "solo ida, por persona",
+   "destinos": [],
+   "paises": [],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirati, grazie a questa promo, non perdetevi le tariffe scontate di Vueling per volare last minute e nei prossimi mesi!Ci sono voli a prezzi ridottissimi per la vostra prossima vacanza verso varie mete.Vueling non ha tantissime rotte ed aeroporti serviti come ",
+   "precioEUR": 10
+  },
+  {
    "id": "https://www.viajerospiratas.es/hoteles/asturias-zen-balagares-con-spa-buc",
    "titulo": "!Escapada a Asturias! 2 noches con desayunos y spa incluido 💛",
    "enlace": "https://www.viajerospiratas.es/hoteles/asturias-zen-balagares-con-spa-buc",
@@ -1377,6 +1863,118 @@
    ],
    "resumen": "Dreaming of white-sand beaches, turquoise waters, and lush island escapes? Now’s the perfect time to turn that dream into reality with this amazing flight deal! Fly Etihad Airways to Mahe for just €518 round-trip.",
    "precioEUR": 518
+  },
+  {
+   "id": "https://www.piratinviaggio.it/pacchetti/transilvania-tour",
+   "titulo": "🚗 Road trip in Transilvania a meno di 200€ a persona 😮",
+   "enlace": "https://www.piratinviaggio.it/pacchetti/transilvania-tour",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-04T10:00:00.000Z",
+   "tipo": "paquete",
+   "precio": 200,
+   "moneda": "EUR",
+   "unidad": "por persona",
+   "destinos": [
+    "Bucarest"
+   ],
+   "paises": [
+    "Rumanía"
+   ],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirati, all'arrembaggio!Chi pensa subito a storie dell'orrore e castelli tenebrosi quando sente parlare di Transilvania, non ha ancora visto il vero volto di questa regione. Al posto dei soliti cliché polverosi sui vampiri, nel cuore della Romania vi aspetta u",
+   "precioEUR": 200
+  },
+  {
+   "id": "https://www.piratinviaggio.it/pacchetti/maldive-pensione-completa-ari-nord",
+   "titulo": "🏝️ Maldive pensione completa nell'Atollo di Ari Nord 💎 + CODICE SCONTO",
+   "enlace": "https://www.piratinviaggio.it/pacchetti/maldive-pensione-completa-ari-nord",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-04T10:00:00.000Z",
+   "tipo": "paquete",
+   "precio": null,
+   "moneda": null,
+   "unidad": "",
+   "destinos": [
+    "Maldivas"
+   ],
+   "paises": [
+    "Maldivas"
+   ],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirati, oggi vi proponiamo di realizzare il sogno di una vita con i nostri lussuosi pacchetti per le Maldive, a prezzi da prendere al volo! Sono composti da:Soggiornerete presso il Ellaidhoo Maldives by Cinnamon 4*, situato nell'Atollo di Ari Nord, questo reso",
+   "precioEUR": null
+  },
+  {
+   "id": "https://www.travelpirates.com/hotels/sleep-inside-a-cave-in-moab",
+   "titulo": "Sleep Inside a Cave in Moab, Utah’s Red Rock Country 🏜️",
+   "enlace": "https://www.travelpirates.com/hotels/sleep-inside-a-cave-in-moab",
+   "fuente": "TravelPirates",
+   "idioma": "en",
+   "fecha": "2026-12-04T09:42:59.000Z",
+   "tipo": "hotel",
+   "precio": 179,
+   "moneda": "USD",
+   "unidad": "noche, hab. doble",
+   "destinos": [
+    "Estados Unidos"
+   ],
+   "paises": [
+    "Estados Unidos"
+   ],
+   "salida": [
+    "Estados Unidos"
+   ],
+   "etiquetas": [],
+   "resumen": "Yes, you read that right! You can actually sleep in a cave built directly into Moab’s stunning red rock formations. 😍Set on a remote ranch along the Colorado River, this one-of-a-kind stay comes with incredible desert views, hiking right outside your door, an",
+   "precioEUR": 165.74
+  },
+  {
+   "id": "https://www.travelpirates.com/hotels/this-historic-georgia-resort-is-a-secret-wildlife-haven",
+   "titulo": "This Historic Georgia Resort is a Secret Wildlife Haven✨ 🌊 🐢",
+   "enlace": "https://www.travelpirates.com/hotels/this-historic-georgia-resort-is-a-secret-wildlife-haven",
+   "fuente": "TravelPirates",
+   "idioma": "en",
+   "fecha": "2026-12-04T09:28:24.000Z",
+   "tipo": "hotel",
+   "precio": 312,
+   "moneda": "USD",
+   "unidad": "noche, hab. doble",
+   "destinos": [],
+   "paises": [],
+   "salida": [
+    "Estados Unidos"
+   ],
+   "etiquetas": [],
+   "resumen": "The historic Jekyll Island Club Resort (rated 4.4/5 on ) feels like a step back into Gilded Age elegance. The property is situated on a strictly protected Georgia barrier island where over 65% of the land remains an untouched state park. You can grab a cruiser",
+   "precioEUR": 288.89
+  },
+  {
+   "id": "https://www.piratinviaggio.it/pacchetti/america-latina-weroad",
+   "titulo": "Top 5 viaggi di gruppo WeRoad in America Latina 🌎 + CODICI SCONTO",
+   "enlace": "https://www.piratinviaggio.it/pacchetti/america-latina-weroad",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-04T09:15:00.000Z",
+   "tipo": "paquete",
+   "precio": null,
+   "moneda": null,
+   "unidad": "",
+   "destinos": [],
+   "paises": [],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirati, avete sempre sognato viaggiare in America Latina? Abbiamo selezionati per voi 5 incredibili tour di WeRoad che vi permetteranno di visitare questa incredibile parte di mondo! 🌎E non è tutto! Con i nostri CODICI SCONTO esclusivi risparmiate sul vostro ",
+   "precioEUR": null
   },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-czechia-romania-to-dubai-e301/",
@@ -1482,6 +2080,30 @@
    "etiquetas": [],
    "resumen": "At £259 per person, the math on this April 2027 Costa Dorada trip is hard to beat: you are paying £37 a day for direct flights, a Double Studio with a balcony, and all-inclusive board.Your base? Set roughly a 10-minute downhill walk from the beach and within e",
    "precioEUR": 301.16
+  },
+  {
+   "id": "https://www.piratinviaggio.it/pacchetti/weekend-parigi",
+   "titulo": "Pronti a fare le valigie? Parigi vi aspetta questo weekend 🥐❤️",
+   "enlace": "https://www.piratinviaggio.it/pacchetti/weekend-parigi",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-04T08:40:00.000Z",
+   "tipo": "paquete",
+   "precio": null,
+   "moneda": null,
+   "unidad": "",
+   "destinos": [
+    "París"
+   ],
+   "paises": [
+    "Francia"
+   ],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirati, approfittate subito di questi pacchetti per visitare la sempre romantica Parigi! Sono composti da:Soggiornerete presso l'eccellente Hotel Paris Louis Blanc (8.5/10 Booking.com), situato nel cuore di Parigi, a soli 2 minuti a piedi dal Canal Saint Marti",
+   "precioEUR": null
   },
   {
    "id": "https://www.holidaypirates.com/packages/zante-park-resort-spa-zante-family",
@@ -1613,6 +2235,74 @@
    "precioEUR": 98
   },
   {
+   "id": "https://www.piratinviaggio.it/pacchetti/sharm-lusso-con-escursioni",
+   "titulo": "Sharm el-Sheikh 5* All Inclusive con upgrade 🐠 guarda 👀",
+   "enlace": "https://www.piratinviaggio.it/pacchetti/sharm-lusso-con-escursioni",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-04T08:00:00.000Z",
+   "tipo": "paquete",
+   "precio": null,
+   "moneda": null,
+   "unidad": "",
+   "destinos": [
+    "Egipto"
+   ],
+   "paises": [
+    "Egipto"
+   ],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirati, si torna sul Mar Rosso, a Sharm el-Sheikh, con un resort 5 stelle affacciato sul mare e con vista sulle montagne del Sinai.L'offerta è un pacchetto con voli A/R, transfer privati, assistenza in loco, una eSIM con 2 GB di dati per ogni adulto e notti in",
+   "precioEUR": null
+  },
+  {
+   "id": "https://www.piratinviaggio.it/pacchetti/favolosa-edimburgo-hotel-low-cost-centrale",
+   "titulo": "Edimburgo ti aspetta, a questi prezzi come dire di no! 🎁💸",
+   "enlace": "https://www.piratinviaggio.it/pacchetti/favolosa-edimburgo-hotel-low-cost-centrale",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-04T07:45:00.000Z",
+   "tipo": "paquete",
+   "precio": null,
+   "moneda": null,
+   "unidad": "",
+   "destinos": [
+    "Edimburgo"
+   ],
+   "paises": [
+    "Reino Unido"
+   ],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirati, oggi vi proponiamo un soggiorno davvero low cost per visitare una delle più affascinanti città del Regno Unito, la splendida Edimburgo. Città associata a storie e leggende, vale assolutamente la pena essere visitata almeno una volta! Il pacchetto inclu",
+   "precioEUR": null
+  },
+  {
+   "id": "https://www.piratinviaggio.it/hotel/abano-terme-lusso-e-relax-con-colazione-inclusa",
+   "titulo": "Abano Terme lusso e relax💖 Con colazione inclusa 🥐",
+   "enlace": "https://www.piratinviaggio.it/hotel/abano-terme-lusso-e-relax-con-colazione-inclusa",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-04T07:30:00.000Z",
+   "tipo": "hotel",
+   "precio": null,
+   "moneda": null,
+   "unidad": "",
+   "destinos": [],
+   "paises": [],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Ciao Pirati, anche voi alla ricerca di relax? Per chi desidera ricaricare le energie coccolandosi un po', abbiamo pensato a quest'offerta ideale per questi mesi invernali... e non solo!Vi proponiamo infatti di soggiornare presso il Panoramic Hotel Plaza 4*, un",
+   "precioEUR": null
+  },
+  {
    "id": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-south-korea-china-e563/",
    "titulo": "Turkish Airlines flights from Prague to South Korea & China 🍜 from €563. Open-jaw from €577",
    "enlace": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-south-korea-china-e563/",
@@ -1646,6 +2336,26 @@
    ],
    "resumen": "Discounted Turkish Airlines flights to Seoul, Beijing, and Shanghai starting at only €563 round-trip! This deal gets you there in comfort-meals, checked baggage, and onboard service included.",
    "precioEUR": 563
+  },
+  {
+   "id": "https://www.piratinviaggio.it/hotel/trentino-super-low-cost-con-spa",
+   "titulo": "Trentino LOW COST☃️ Hotel&Spa con colazione da 42€/notte😱",
+   "enlace": "https://www.piratinviaggio.it/hotel/trentino-super-low-cost-con-spa",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-04T07:00:00.000Z",
+   "tipo": "hotel",
+   "precio": 42,
+   "moneda": "EUR",
+   "unidad": "noche, hab. doble",
+   "destinos": [],
+   "paises": [],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirati, vi proponiamo un soggiorno a base di benessere e relax sull'Alpe di Trento, in uno splendido hotel con area benessere circondato da boschi con colazione inclusa (con l'opzione di MEZZA PENSIONE disponibile)!Tra le montagne trentine e a due passi dalle ",
+   "precioEUR": 42
   },
   {
    "id": "https://www.holidaypirates.com/packages/algarve-muthu-clube-praia-da-oura",
@@ -1897,6 +2607,30 @@
    "precioEUR": 382.56
   },
   {
+   "id": "https://www.travelpirates.com/flights/dam-good-flights-to-amsterdam",
+   "titulo": "‘Dam Good Flights to Amsterdam 🌷🍟",
+   "enlace": "https://www.travelpirates.com/flights/dam-good-flights-to-amsterdam",
+   "fuente": "TravelPirates",
+   "idioma": "en",
+   "fecha": "2026-12-03T20:09:21.000Z",
+   "tipo": "vuelo",
+   "precio": 450,
+   "moneda": "USD",
+   "unidad": "ida y vuelta, por persona",
+   "destinos": [
+    "Ámsterdam"
+   ],
+   "paises": [
+    "Países Bajos"
+   ],
+   "salida": [
+    "Estados Unidos"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirates, Amsterdam is the perfect destination for every season, and we've got budget-friendly flights to give you that dose of Dutch you are looking for. These tulip season flights start from $450 round-trip with airlines like SAS, Icelandair & JetBlue & Virgi",
+   "precioEUR": 416.67
+  },
+  {
    "id": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-thailand-e559/",
    "titulo": "HIGH SEASON ☀️ Full-service flights from Frankfurt to major Thailand’s cities from €553",
    "enlace": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-thailand-e559/",
@@ -1985,6 +2719,50 @@
    "etiquetas": [],
    "resumen": "¡Planazo, pirata! Una ruta de 9 días por la Toscana con vuelos, hoteles, coche de alquiler y seguro desde 347€. ¿Hace falta decir más? Además de su buen precio, merece la pena porque recorrerás esta popular región italiana visitando lugares tan populares como ",
    "precioEUR": 347
+  },
+  {
+   "id": "https://www.travelpirates.com/packages/coachman-south-lake-tahoe-getaway-deal",
+   "titulo": "This Lake Tahoe Hotel Has a Heated Outdoor Pool! 🏔️ 🚠",
+   "enlace": "https://www.travelpirates.com/packages/coachman-south-lake-tahoe-getaway-deal",
+   "fuente": "TravelPirates",
+   "idioma": "en",
+   "fecha": "2026-12-03T18:42:52.000Z",
+   "tipo": "paquete",
+   "precio": null,
+   "moneda": null,
+   "unidad": "",
+   "destinos": [],
+   "paises": [],
+   "salida": [
+    "Estados Unidos"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirates, we've found 4-night stays at The Coachman Hotel () in South Lake Tahoe from $XXX per person, and this hotel has a few perks we had to share with you! For starters, its outdoor pool stays heated to 85°F year-round, so you can enjoy a swim even when the",
+   "precioEUR": null
+  },
+  {
+   "id": "https://www.travelpirates.com/hotels/florida-keys-tranquility-bay-beachfront-resort",
+   "titulo": "This Resort in the Florida Keys Is a Tropical Oasis 🌺🌴",
+   "enlace": "https://www.travelpirates.com/hotels/florida-keys-tranquility-bay-beachfront-resort",
+   "fuente": "TravelPirates",
+   "idioma": "en",
+   "fecha": "2026-12-03T18:05:13.000Z",
+   "tipo": "hotel",
+   "precio": 241,
+   "moneda": "USD",
+   "unidad": "noche, hab. doble",
+   "destinos": [
+    "Miami"
+   ],
+   "paises": [
+    "Estados Unidos"
+   ],
+   "salida": [
+    "Estados Unidos"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirates, escape to a sprawling tropical oasis at the 4-star Tranquility Bay Beachfront Resort () in the sunny Florida Keys. Whether you're grabbing cocktails at the Tiki Bar, splashing in one of three pools (including an adults-only pool), relaxing on the priv",
+   "precioEUR": 223.15
   },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-the-philippines-e457/",
@@ -2096,6 +2874,50 @@
    "etiquetas": [],
    "resumen": "Dicen que Tromsø, ciudad ubicada al norte de Noruega y conocida como la puerta del Ártico, es uno de los mejores lugares del mundo para ver auroras boreales. Así que te hemos preparado una escapada para que vayas en su busca con amigos o en familia. Incluyendo",
    "precioEUR": 448
+  },
+  {
+   "id": "https://www.travelpirates.com/packages/tokyo-japan-vacation-apa-hotel-ningyocho-ekikita",
+   "titulo": "We've Found a Tokyo Vacation That Won't Break The Bank ⛩️😍",
+   "enlace": "https://www.travelpirates.com/packages/tokyo-japan-vacation-apa-hotel-ningyocho-ekikita",
+   "fuente": "TravelPirates",
+   "idioma": "en",
+   "fecha": "2026-12-03T16:54:30.000Z",
+   "tipo": "paquete",
+   "precio": 690,
+   "moneda": "USD",
+   "unidad": "por persona",
+   "destinos": [
+    "Japón"
+   ],
+   "paises": [
+    "Japón"
+   ],
+   "salida": [
+    "Estados Unidos"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirates, we know many of you are dreaming of a trip to Japan, and today we've found the perfect budget-friendly Tokyo vacation to get you there! From $690 per person, you can fly to Tokyo and spend six nights in the central name-brand .We've found the best rat",
+   "precioEUR": 638.89
+  },
+  {
+   "id": "https://www.travelpirates.com/hotels/this-hotel-in-the-town-of-hot-springs-is-an-american-icon",
+   "titulo": "This Hotel in the Town of Hot Springs is an American Icon 🇺🇸 🩵",
+   "enlace": "https://www.travelpirates.com/hotels/this-hotel-in-the-town-of-hot-springs-is-an-american-icon",
+   "fuente": "TravelPirates",
+   "idioma": "en",
+   "fecha": "2026-12-03T16:53:18.000Z",
+   "tipo": "hotel",
+   "precio": null,
+   "moneda": null,
+   "unidad": "",
+   "destinos": [],
+   "paises": [],
+   "salida": [
+    "Estados Unidos"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirates, I’ve stumbled upon something special. You know I can’t resist a good hot spring, and in the town of Hot Springs, Virginia? I was sold before I even arrived.The Omni Homestead Resort () has these geothermal pools with crystal-clear water at the perfect",
+   "precioEUR": null
   },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/holiday-in-zanzibar-from-prague-vienna-e779/",
@@ -2254,6 +3076,30 @@
    "precioEUR": 545.35
   },
   {
+   "id": "https://www.piratinviaggio.it/pacchetti/capodanno-colazione-cracovia",
+   "titulo": "Capodanno a Cracovia tra castelli e pierogi 🥟 Partiamo?",
+   "enlace": "https://www.piratinviaggio.it/pacchetti/capodanno-colazione-cracovia",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-03T14:30:00.000Z",
+   "tipo": "paquete",
+   "precio": null,
+   "moneda": null,
+   "unidad": "",
+   "destinos": [
+    "Cracovia"
+   ],
+   "paises": [
+    "Polonia"
+   ],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirati, se per Capodanno cercate una città con atmosfera, ottimo cibo e prezzi che non vi rovinano gennaio, Cracovia è una scommessa sicura. Con un solo clic avete inclusi nel pacchetto:Abbiamo selezionato il Vienna House Easy by Wyndham Cracow 3* (8,8/10 Book",
+   "precioEUR": null
+  },
+  {
    "id": "https://www.viajerospiratas.es/vacaciones/viaje-de-nochevieja-en-nueva-york-en-hotel-4",
    "titulo": "🎆 Fin de Año en NUEVA YORK con hotel en Manhattan",
    "enlace": "https://www.viajerospiratas.es/vacaciones/viaje-de-nochevieja-en-nueva-york-en-hotel-4",
@@ -2276,6 +3122,30 @@
    "etiquetas": [],
    "resumen": "¿Vamos preparando la maleta para celebrar Fin de Año en Nueva York? Sí, tal y como lees. Hoy os traemos una oferta para despedir el 2025 en la Gran Manzana: vuelos y de 4 a 7 noches en un hotel 4* con desayunos (ubicado en Manhattan) desde 1598€. De todas form",
    "precioEUR": 1598
+  },
+  {
+   "id": "https://www.piratinviaggio.it/pacchetti/islanda-aurora-boreale-weroad",
+   "titulo": "Islanda a caccia dell'aurora boreale con WeRoad + CODICI SCONTO",
+   "enlace": "https://www.piratinviaggio.it/pacchetti/islanda-aurora-boreale-weroad",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-03T14:25:00.000Z",
+   "tipo": "paquete",
+   "precio": null,
+   "moneda": null,
+   "unidad": "",
+   "destinos": [
+    "Islandia"
+   ],
+   "paises": [
+    "Islandia"
+   ],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirata, hai sempre sognato un viaggio in Islanda a caccia dell'Aurora? Questa è la tua occasione!Approfitta dei nostri CODICI SCONTO esclusivi per massimizzare il risparmio ⬇️Che aspetti Pirata? Approfitta subito dei codici sconto attivi e prenota il tuo viagg",
+   "precioEUR": null
   },
   {
    "id": "https://www.viajerospiratas.es/vacaciones/viaje-combinado-edimburgo-dublin",
@@ -2416,6 +3286,54 @@
    "precioEUR": null
   },
   {
+   "id": "https://www.piratinviaggio.it/pacchetti/malta-volo-hotel-low-cost-weekend",
+   "titulo": "Weekend a Malta: volo + hotel con colazione, da SOLI 92€! 🤩",
+   "enlace": "https://www.piratinviaggio.it/pacchetti/malta-volo-hotel-low-cost-weekend",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-03T13:45:00.000Z",
+   "tipo": "paquete",
+   "precio": 92,
+   "moneda": "EUR",
+   "unidad": "por persona",
+   "destinos": [
+    "Malta"
+   ],
+   "paises": [
+    "Malta"
+   ],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirati, si parte per un weekend alla ricerca di sole nel cuore del Mediterraneo, soggiornando in un eccellente hotel 3* a Malta, fronte mare a prezzi favolosi! I pacchetti includono:Il Mayflower Hotel 3* (8,4/10 Booking.com) vanta ottime recensioni, posizione ",
+   "precioEUR": 92
+  },
+  {
+   "id": "https://www.piratinviaggio.it/pacchetti/volo-piu-hotel-barcellona",
+   "titulo": "Hotel Barcellona 🇪🇸 Volo + Hotel 4* in centro da 196€ 🤯",
+   "enlace": "https://www.piratinviaggio.it/pacchetti/volo-piu-hotel-barcellona",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-03T13:45:00.000Z",
+   "tipo": "paquete",
+   "precio": 196,
+   "moneda": "EUR",
+   "unidad": "por persona",
+   "destinos": [
+    "Barcelona"
+   ],
+   "paises": [
+    "España"
+   ],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Cari Pirati, oggi vi portiamo nel cuore vivace della Catalogna con una super offerta volo più hotel a Barcellona! I nostri pacchetti per un weekend in città includono:Per questo viaggio abbiamo selezionato il Barceló Raval 4* (valutato 4,3/5 su TripAdvisor), u",
+   "precioEUR": 196
+  },
+  {
    "id": "https://www.viajerospiratas.es/hoteles/hotel-spa-aranda-del-duero",
    "titulo": "🍇 Escapada 4* en finde o festivo a Aranda de Duero",
    "enlace": "https://www.viajerospiratas.es/hoteles/hotel-spa-aranda-del-duero",
@@ -2460,6 +3378,30 @@
    "precioEUR": 348.84
   },
   {
+   "id": "https://www.piratinviaggio.it/voli/voli-per-lanzarote-offerte-diretti",
+   "titulo": "Lanzarote 🇪🇸 voli a/r diretti dall'Italia da SOLI 31€! 😎",
+   "enlace": "https://www.piratinviaggio.it/voli/voli-per-lanzarote-offerte-diretti",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-03T13:30:00.000Z",
+   "tipo": "vuelo",
+   "precio": 31,
+   "moneda": "EUR",
+   "unidad": "ida y vuelta, por persona",
+   "destinos": [
+    "Lanzarote"
+   ],
+   "paises": [
+    "España"
+   ],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Sognate dune di sabbia dorata e onde perfette 365 giorni l'anno? Trovare i migliori voli per Lanzarote è il primo passo per vivere una vacanza al sole delle Canarie.Grazie all'ampia disponibilità di voli diretti per Lanzarote dall'Italia, raggiungere l'isola d",
+   "precioEUR": 31
+  },
+  {
    "id": "https://www.viajerospiratas.es/hoteles/hotel-castillo-con-spa-cueva",
    "titulo": "Hotel 🏰 con SPA CUEVA 🧖🏻‍♀️🥂",
    "enlace": "https://www.viajerospiratas.es/hoteles/hotel-castillo-con-spa-cueva",
@@ -2497,7 +3439,8 @@
     "Indonesia"
    ],
    "salida": [
-    "Toda España"
+    "Toda España",
+    "Italia"
    ],
    "etiquetas": [
     "Europe",
@@ -2829,6 +3772,30 @@
    "precioEUR": 84
   },
   {
+   "id": "https://www.travelpirates.com/flights/cheap-flights-to-milan-italy",
+   "titulo": "Fly to Milan This Fall for Pasta, Fashion, & a Little Dolce Vita 🇮🇹✈️",
+   "enlace": "https://www.travelpirates.com/flights/cheap-flights-to-milan-italy",
+   "fuente": "TravelPirates",
+   "idioma": "en",
+   "fecha": "2026-12-03T11:46:43.000Z",
+   "tipo": "vuelo",
+   "precio": 355,
+   "moneda": "USD",
+   "unidad": "ida y vuelta, por persona",
+   "destinos": [
+    "Milán"
+   ],
+   "paises": [
+    "Italia"
+   ],
+   "salida": [
+    "Estados Unidos"
+   ],
+   "etiquetas": [],
+   "resumen": "Milan in the fall is a whole mood, and with flights from $355, it's a lot easier to justify. 😉🍂 Spend your days admiring the incredible Duomo, wandering through the gorgeous , and treating yourself to plenty of pasta, gelato, and afternoon aperitivos. Fall i",
+   "precioEUR": 328.7
+  },
+  {
    "id": "https://www.viajerospiratas.es/hoteles/hotel-con-spa-y-desayuno-incluido-en-alcala-del-jucar",
    "titulo": "⛰️ Hotel con spa y desayuno en Alcalá del Júcar 🧘🏻‍♀️",
    "enlace": "https://www.viajerospiratas.es/hoteles/hotel-con-spa-y-desayuno-incluido-en-alcala-del-jucar",
@@ -2927,6 +3894,30 @@
    "precioEUR": 577
   },
   {
+   "id": "https://www.piratinviaggio.it/pacchetti/tenerife-hotel-sul-mare",
+   "titulo": "Fuga al sole di Tenerife in magnifico Hotel&Spa 4★ vista mare 🌴",
+   "enlace": "https://www.piratinviaggio.it/pacchetti/tenerife-hotel-sul-mare",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-03T11:00:00.000Z",
+   "tipo": "paquete",
+   "precio": null,
+   "moneda": null,
+   "unidad": "",
+   "destinos": [
+    "Tenerife"
+   ],
+   "paises": [
+    "España"
+   ],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Cari Pirati, vi portiamo nella splendida Tenerife per una fuga al caldo! I pacchetti includono:Alloggerete presso il Silken Saaj Maar - Adults Only, meraviglioso 4 stelle situato a Puerto de la Cruz, con viste spettacolari sul mare. La struttura vanta un centr",
+   "precioEUR": null
+  },
+  {
    "id": "https://www.viajerospiratas.es/hoteles/habitacion-con-vistas-a-la-fontana-di-trevi",
    "titulo": "¿Habitación con vistas a la Fontana di Trevi? 🇮🇹 😍",
    "enlace": "https://www.viajerospiratas.es/hoteles/habitacion-con-vistas-a-la-fontana-di-trevi",
@@ -2949,6 +3940,94 @@
    "etiquetas": [],
    "resumen": "Hoy te traemos una idea para que tu viaje a Roma se convierta en una experiencia inolvidable. Un hotel con una ubicación perfecta y con habitaciones que tienen vistas a la mismísima Fontana de Trevi desde 140€ noche, unos 70€ por persona, con desayuno incluido",
    "precioEUR": 140
+  },
+  {
+   "id": "https://www.piratinviaggio.it/pacchetti/scopri-istanbul-pacchetti-con-colazione-codice-sconto",
+   "titulo": "Scopri Istanbul! 💛 Pacchetti con colazione + CODICI SCONTO 😱",
+   "enlace": "https://www.piratinviaggio.it/pacchetti/scopri-istanbul-pacchetti-con-colazione-codice-sconto",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-03T10:45:00.000Z",
+   "tipo": "paquete",
+   "precio": null,
+   "moneda": null,
+   "unidad": "",
+   "destinos": [
+    "Estambul"
+   ],
+   "paises": [
+    "Turquía"
+   ],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirati, approfittate subito di questa offerta favolosa per partire alla scoperta di Istanbul, una delle città più affascinanti di sempre!Questi pacchetti sono composti da voli A/R da 5 città italiane + 4 (o più/meno) notti con colazione in posizione strategica",
+   "precioEUR": null
+  },
+  {
+   "id": "https://www.piratinviaggio.it/pacchetti/marrakech-riad-mongolfiera-deserto-agafay",
+   "titulo": "Marrakech con volo, riad e mongolfiera all'alba 🎈 guarda 👀",
+   "enlace": "https://www.piratinviaggio.it/pacchetti/marrakech-riad-mongolfiera-deserto-agafay",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-03T10:30:00.000Z",
+   "tipo": "paquete",
+   "precio": null,
+   "moneda": null,
+   "unidad": "",
+   "destinos": [
+    "Marrakech"
+   ],
+   "paises": [
+    "Marruecos"
+   ],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirati, questa volta si parte per Marrakech, con un viaggio che unisce la città rossa e il deserto di Agafay, a circa 35 km dalla medina.Il pacchetto comprende voli A/R, transfer, assistenza in loco 24 ore su 24, una eSIM con 2 GB di dati per ogni adulto e il ",
+   "precioEUR": null
+  },
+  {
+   "id": "https://www.travelpirates.com/hotels/visit-vieques-with-beachfront-hotel",
+   "titulo": "Hotel Stay on a Small Island Off Puerto Rico Where Wild Horses Roam 🐎🏝️",
+   "enlace": "https://www.travelpirates.com/hotels/visit-vieques-with-beachfront-hotel",
+   "fuente": "TravelPirates",
+   "idioma": "en",
+   "fecha": "2026-12-03T10:26:47.000Z",
+   "tipo": "hotel",
+   "precio": 152,
+   "moneda": "USD",
+   "unidad": "noche, hab. doble",
+   "destinos": [],
+   "paises": [],
+   "salida": [
+    "Estados Unidos"
+   ],
+   "etiquetas": [],
+   "resumen": "This smaller island off the East Coast of Puerto Rico has free-roaming horses, a black sand beach, and the brightest bioluminescent bay on Earth! It also has stunning beachfront hotels like the one we linked below and is quite easy to access. You'll first want",
+   "precioEUR": 140.74
+  },
+  {
+   "id": "https://www.piratinviaggio.it/pacchetti/viaggi-gruppo-weroad-scappa-al-sole",
+   "titulo": "5 viaggi di gruppo WeRoad 🌞 Per scappare al sole questo inverno!",
+   "enlace": "https://www.piratinviaggio.it/pacchetti/viaggi-gruppo-weroad-scappa-al-sole",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-03T10:05:00.000Z",
+   "tipo": "paquete",
+   "precio": null,
+   "moneda": null,
+   "unidad": "",
+   "destinos": [],
+   "paises": [],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirati, primo giorno di autunno e vi manca già l'estate? Niente paura. Abbiamo selezionati per voi 5 incredibili tour di WeRoad che vi permetteranno di scappare al caldo e al sole nei mesi invernali! 🏝️E non è tutto! Con i nostri CODICI SCONTO esclusivi rispa",
+   "precioEUR": null
   },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-fortaleza-e486/",
@@ -2982,6 +4061,30 @@
    ],
    "resumen": "Escape the European cold with these cheap Iberia flights to Fortaleza, one of Brazil’s most exciting beach destinations, from just €486 return. Fortaleza is famous for its long sandy beaches, warm temperatures, lively waterfront and vibrant Brazilian atmospher",
    "precioEUR": 486
+  },
+  {
+   "id": "https://www.piratinviaggio.it/pacchetti/fuga-low-cost-a-porto-volo-hotel",
+   "titulo": "💰 RE-GA-LA-TO‼️ Weekend a Porto da SOLI 96€!🥂 Prenota ora!",
+   "enlace": "https://www.piratinviaggio.it/pacchetti/fuga-low-cost-a-porto-volo-hotel",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-03T10:00:00.000Z",
+   "tipo": "paquete",
+   "precio": 96,
+   "moneda": "EUR",
+   "unidad": "por persona",
+   "destinos": [
+    "Oporto"
+   ],
+   "paises": [
+    "Portugal"
+   ],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirati, che ne dite di concedervi un weekend tra i vicoli pittoreschi rivestiti di azulejos, le cantine storiche di vino sul fiume Douro e tramonti mozzafiato sull'oceano? Abbiamo assemblato per voi una toccata e fuga low cost a Porto a prezzi davvero imbattib",
+   "precioEUR": 96
   },
   {
    "id": "https://www.holidaypirates.com/hotels/inn-collection-group-winter-breaks-uk",
@@ -3028,6 +4131,30 @@
    "etiquetas": [],
    "resumen": "Algunos paisajes de Austria parecen sacados de una postal y con esta oferta puedes verlos en persona: una ruta de 10 días conocida como Ruta del Danubio con la que recorrerás Viena, Hallstat, el Tirol, Salzburgo, etc. Si estos lugares te parecen atractivos, su",
    "precioEUR": 648
+  },
+  {
+   "id": "https://www.travelpirates.com/packages/hola-mallorca-your-mediterranean-spring-break-awaits",
+   "titulo": "Hola, Mallorca! 🇪🇸 Your Mediterranean Spring Break Awaits! 🩵☀️",
+   "enlace": "https://www.travelpirates.com/packages/hola-mallorca-your-mediterranean-spring-break-awaits",
+   "fuente": "TravelPirates",
+   "idioma": "en",
+   "fecha": "2026-12-03T09:40:20.000Z",
+   "tipo": "paquete",
+   "precio": 747.75,
+   "moneda": "USD",
+   "unidad": "por persona",
+   "destinos": [
+    "Palma de Mallorca"
+   ],
+   "paises": [
+    "España"
+   ],
+   "salida": [
+    "Estados Unidos"
+   ],
+   "etiquetas": [],
+   "resumen": "Enjoy 8 nights in Mallorca this April with return flights included from $747.75 per person, a really solid deal, considering airfare alone is over $1,000 typically. Spend your days wandering through Palma’s old town, checking out spots like La Seu Cathedral, r",
+   "precioEUR": 692.36
   },
   {
    "id": "https://www.holidaypirates.com/packages/park-inn-radisson-riga-valdemara-riga",
@@ -3159,6 +4286,30 @@
    "precioEUR": 565
   },
   {
+   "id": "https://www.piratinviaggio.it/pacchetti/praga-pacchetti-4-stelle-colazione",
+   "titulo": "Praga: weekend volo+hotel 4 stelle con colazione 🥞 Da 136€",
+   "enlace": "https://www.piratinviaggio.it/pacchetti/praga-pacchetti-4-stelle-colazione",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-03T09:00:00.000Z",
+   "tipo": "paquete",
+   "precio": 136,
+   "moneda": "EUR",
+   "unidad": "por persona",
+   "destinos": [
+    "Praga"
+   ],
+   "paises": [
+    "Chequia"
+   ],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirati, weekend a Praga da 141€ a persona con volo diretto A/R e 3 notti in hotel 4 stelle con colazione inclusa? Che ne dite? Le partenze vanno da dicembre a marzo, con date anche per i , e , da diversi aeroporti italiani. Il pacchetto comprende:Soggiornerete",
+   "precioEUR": 136
+  },
+  {
    "id": "https://www.viajerospiratas.es/vacaciones/ruta-66-estados-unidos",
    "titulo": "🇺🇸 Ruta 66: de Chicago a Los Ángeles ¡15 días!",
    "enlace": "https://www.viajerospiratas.es/vacaciones/ruta-66-estados-unidos",
@@ -3184,6 +4335,26 @@
    "precioEUR": 1498
   },
   {
+   "id": "https://www.piratinviaggio.it/voli/voli-a-tratta-low-cost",
+   "titulo": "❌ Voli da SOLI 9€/tratta❗️🥳",
+   "enlace": "https://www.piratinviaggio.it/voli/voli-a-tratta-low-cost",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-03T08:45:00.000Z",
+   "tipo": "vuelo",
+   "precio": 9,
+   "moneda": "EUR",
+   "unidad": "solo ida, por persona",
+   "destinos": [],
+   "paises": [],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Hey Pirati, prezzi incredibili in arrivo per volare last minute o nelle prossime settimane e mesi verso tantissime destinazioni in Italia e in Europa! Si parte da SOLI 9€/tratta da tantissime città italiane.Fate in fretta a prenotare, i prezzi non dureranno a ",
+   "precioEUR": 9
+  },
+  {
    "id": "https://www.holidaypirates.com/cruises/barbados-caribbean-fly-cruise",
    "titulo": "Full board cruise from Barbados 👉 Caribbean and Spain with flights 🚢🌴",
    "enlace": "https://www.holidaypirates.com/cruises/barbados-caribbean-fly-cruise",
@@ -3202,6 +4373,76 @@
    "etiquetas": [],
    "resumen": "Ever fancied swapping the flight home for a few weeks at sea instead? That's exactly what's on offer here: flights out to Barbados, then a full-board voyage back that calls at Martinique, Saint Kitts and Nevis, St.Maarten, Tenerife and La Coruna before you're ",
    "precioEUR": null
+  },
+  {
+   "id": "https://www.piratinviaggio.it/pacchetti/seychelles-pacchetto-colazione-inclusa",
+   "titulo": "🥁 Seychelles 🌺 voli+resort sulla spiaggia con colazione 🌴",
+   "enlace": "https://www.piratinviaggio.it/pacchetti/seychelles-pacchetto-colazione-inclusa",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-03T08:30:00.000Z",
+   "tipo": "paquete",
+   "precio": null,
+   "moneda": null,
+   "unidad": "",
+   "destinos": [
+    "Seychelles"
+   ],
+   "paises": [
+    "Seychelles"
+   ],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirati, vi portiamo alle Seychelles con un pacchetto pensato per chi vuole godersi il mare e anche scoprire l'anima creola dell'arcipelago. Nel prezzo sono inclusi:Alloggerete al laïla, Seychelles, a Tribute Portfolio Resort, sulla costa est di Mahé. È un reso",
+   "precioEUR": null
+  },
+  {
+   "id": "https://www.travelpirates.com/hotels/a-hotel-stay-with-unbeatable-views-near-zion",
+   "titulo": "A Hotel Stay With Unbeatable Views Near Zion National Park🤩",
+   "enlace": "https://www.travelpirates.com/hotels/a-hotel-stay-with-unbeatable-views-near-zion",
+   "fuente": "TravelPirates",
+   "idioma": "en",
+   "fecha": "2026-12-03T08:14:04.000Z",
+   "tipo": "hotel",
+   "precio": 76,
+   "moneda": "USD",
+   "unidad": "noche, hab. doble",
+   "destinos": [],
+   "paises": [],
+   "salida": [
+    "Estados Unidos"
+   ],
+   "etiquetas": [],
+   "resumen": "We’ve spotted great fall rates at Red Cliffs Lodge Zion in Springdale (), with January stays from just $76 a night for up to four guests. Winter is an underrated time to visit Zion National Park, with fewer crowds, peaceful hiking trails, and the chance to see",
+   "precioEUR": 70.37
+  },
+  {
+   "id": "https://www.travelpirates.com/hotels/hyatt-regency-hill-country-resort-and-villas",
+   "titulo": "This San Antonio Hotel Has a Vibrant 2-Acre Blue Lagoon 💙",
+   "enlace": "https://www.travelpirates.com/hotels/hyatt-regency-hill-country-resort-and-villas",
+   "fuente": "TravelPirates",
+   "idioma": "en",
+   "fecha": "2026-12-03T08:13:08.000Z",
+   "tipo": "hotel",
+   "precio": 388,
+   "moneda": "USD",
+   "unidad": "noche, hab. doble",
+   "destinos": [
+    "Caribe",
+    "Estados Unidos"
+   ],
+   "paises": [
+    "Caribe",
+    "Estados Unidos"
+   ],
+   "salida": [
+    "Estados Unidos"
+   ],
+   "etiquetas": [],
+   "resumen": "San Antonio has \"a new sheriff in town\" and it's this iconic 2-acre crystal-clear lagoon at the luxury Hyatt Regency Hill Country Resort and Villa. This lagoon looks something out of the Caribbean or Mediterranean, not something you'd expect in central Texas! ",
+   "precioEUR": 359.26
   },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-barbados-p439/",
@@ -3281,6 +4522,30 @@
    "precioEUR": null
   },
   {
+   "id": "https://www.piratinviaggio.it/hotel/toscana-5-stelle-hai-mai-visto-una-spa-come-questa",
+   "titulo": "Weekend in Toscana 5* con Spa da sogno 💎 Ne hai mai vista una così? 😍",
+   "enlace": "https://www.piratinviaggio.it/hotel/toscana-5-stelle-hai-mai-visto-una-spa-come-questa",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-03T07:30:00.000Z",
+   "tipo": "hotel",
+   "precio": null,
+   "moneda": null,
+   "unidad": "",
+   "destinos": [
+    "Florencia"
+   ],
+   "paises": [
+    "Italia"
+   ],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Se cercavate un break per un weekend da ricordare per sempre, lo avete trovato in questa pagina!Abbiamo preparato per voi una lista delle migliori date per soggiornare in un hotel davvero molto speciale, per una o due notti, nel weekend, per i ponti d'autunno ",
+   "precioEUR": null
+  },
+  {
    "id": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-sri-lanka-e464/",
    "titulo": "Last-minute fares just got cheaper! 🤩 Full-service direct flights from Poland to Sri Lanka🌴 from €464",
    "enlace": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-sri-lanka-e464/",
@@ -3310,6 +4575,26 @@
    ],
    "resumen": "Enter Air is offering discounted flights to Colombo from just €464 return , making Sri Lanka an easy last-minute option for anyone craving beaches, jungle, tea country and a completely different climate.",
    "precioEUR": 464
+  },
+  {
+   "id": "https://www.piratinviaggio.it/hotel/capodanno-in-montagna-i-migliori-hotel-disponibili",
+   "titulo": "Capodanno in montagna🏂☃️ I migliori hotel ancora disponibili",
+   "enlace": "https://www.piratinviaggio.it/hotel/capodanno-in-montagna-i-migliori-hotel-disponibili",
+   "fuente": "PiratinViaggio",
+   "idioma": "it",
+   "fecha": "2026-12-03T07:00:00.000Z",
+   "tipo": "hotel",
+   "precio": null,
+   "moneda": null,
+   "unidad": "",
+   "destinos": [],
+   "paises": [],
+   "salida": [
+    "Italia"
+   ],
+   "etiquetas": [],
+   "resumen": "Ciao Pirati, Capodanno in montagna? È un classico, ma non passa mai di moda. Se l'idea vi piace, continuate a leggere, perché abbiamo selezionato le migliori strutture ancora disponibili nelle più affascinanti e gettonate località montane del nostro Paese in c",
+   "precioEUR": null
   },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-lisbon-to-brazil-from-e491/",
@@ -3523,31 +4808,6 @@
    ],
    "etiquetas": [],
    "resumen": "¿Te apetece visitar uno de los pueblos más fotogénico de Europa? ¡Pon rumbo a Costa Nova, muy cerca de Aveiro, en Portugal! Este antiguo pueblo de pescadores es famoso en todo el mundo por sus encantadores palheiros, las casas tradicionales de madera pintadas ",
-   "precioEUR": null
-  },
-  {
-   "id": "https://www.fly4free.com/news/renting-apartments-in-spain-the-price-may-have-just-gone-up-by-10/",
-   "titulo": "Renting apartments in Spain? The price may have just gone up by 10%",
-   "enlace": "https://www.fly4free.com/news/renting-apartments-in-spain-the-price-may-have-just-gone-up-by-10/",
-   "fuente": "Fly4free",
-   "idioma": "en",
-   "fecha": "2026-12-02T16:23:13.000Z",
-   "tipo": "hotel",
-   "precio": null,
-   "moneda": null,
-   "unidad": "",
-   "destinos": [],
-   "paises": [],
-   "salida": [],
-   "etiquetas": [
-    "News",
-    "apartments in Spain",
-    "spain",
-    "Spain airbnb",
-    "Spain rentals",
-    "travel news"
-   ],
-   "resumen": "Renting holiday apartments in Spain could become more expensive. On 1 December 2026, the country extended 10% VAT to previously exempt short-term rentals.",
    "precioEUR": null
   },
   {
@@ -3894,7 +5154,9 @@
     "Malasia",
     "Tailandia"
    ],
-   "salida": [],
+   "salida": [
+    "Italia"
+   ],
    "etiquetas": [
     "Europe",
     "asia deal",
@@ -3940,35 +5202,6 @@
    ],
    "resumen": "If the Maldives is on your travel bucket list, this is a fantastic opportunity to make it happen! Fly directly to this tropical paradise for just €571 return with HiSky Europe, meaning you can enjoy the convenience of a non-stop journey without the hassle of c",
    "precioEUR": 571
-  },
-  {
-   "id": "https://www.fly4free.com/news/enter-air-to-open-new-bases-in-poland-and-spain-and-expand-its-fleet/",
-   "titulo": "Enter Air to open new bases in Poland and Spain and expand its fleet",
-   "enlace": "https://www.fly4free.com/news/enter-air-to-open-new-bases-in-poland-and-spain-and-expand-its-fleet/",
-   "fuente": "Fly4free",
-   "idioma": "en",
-   "fecha": "2026-12-01T17:34:48.000Z",
-   "tipo": "vuelo",
-   "precio": null,
-   "moneda": null,
-   "unidad": "",
-   "destinos": [
-    "Cracovia",
-    "Madrid"
-   ],
-   "paises": [
-    "Polonia",
-    "España"
-   ],
-   "salida": [],
-   "etiquetas": [
-    "News",
-    "Cheap flights from Poland",
-    "Enter Air",
-    "travel news"
-   ],
-   "resumen": "Polish charter airline Enter Air plans to open operating bases in Krakow and Madrid in 2027, while expanding its operations in Romania and Northern Europe. As part of its fleet expansion programme for the coming season, the carrier intends to add seven aircraf",
-   "precioEUR": null
   },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-dubai-e47/",

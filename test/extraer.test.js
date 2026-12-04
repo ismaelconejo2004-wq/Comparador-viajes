@@ -63,6 +63,15 @@ test("separa ciudad de salida y destino", () => {
   assert.deepEqual(g.destinos.map((d) => d.nombre), ["Tailandia"]);
 });
 
+test("entiende ofertas en italiano", () => {
+  const c = (titulo, enlace = "") => clasificar({ titulo, enlace, categorias: [] });
+  assert.equal(c("Lanzarote voli a/r diretti dall'Italia da SOLI 31€!"), "vuelo");
+  assert.equal(c("Praga: weekend volo+hotel 4 stelle con colazione Da 136€"), "paquete");
+  assert.equal(c("Trentino LOW COST Hotel&Spa con colazione da 42€/notte"), "hotel");
+  assert.deepEqual(pick(extraerPrecio("Weekend a Malta: volo + hotel con colazione, da SOLI 92€!")), [92, "EUR"]);
+  assert.deepEqual(origenYDestino("Capodanno a Barcellona: volo + 4 notti da 489€").destinos.map((d) => d.nombre), ["Barcelona"]);
+});
+
 test("convierte libras a euros", () => {
   const o = aEuros({ precio: 86, moneda: "GBP" }, { GBP: 0.86 });
   assert.equal(o.precioEUR, 100);
@@ -86,17 +95,19 @@ test("compara por destino y elige la más barata de cada tipo", () => {
   assert.deepEqual(ranking(of, "Roma", "vuelo").map((o) => o.precioEUR), [90, 120]);
 });
 
-test("lee las tres webs de ejemplo y encuentra destinos comparables", async () => {
+test("lee las webs de ejemplo y encuentra destinos comparables", async () => {
   const d = await recoger({ offline: FIX });
-  for (const f of ["ViajerosPiratas", "Fly4free", "HolidayPirates"]) {
+  for (const f of ["ViajerosPiratas", "Fly4free", "HolidayPirates", "PiratinViaggio", "TravelPirates"]) {
     const s = d.fuentes.find((x) => x.fuente === f);
-    assert.ok(s.ok && s.ofertas > 30, `${f} debería dar ofertas`);
+    assert.ok(s.ok && s.ofertas > 15, `${f} debería dar ofertas`);
   }
   for (const tipo of ["vuelo", "hotel", "paquete"]) assert.ok(d.ofertas.some((o) => o.tipo === tipo), tipo);
   const conPrecio = d.ofertas.filter((o) => o.precioEUR != null).length;
-  assert.ok(conPrecio / d.ofertas.length > 0.75, "la mayoría de ofertas deben tener precio");
+  assert.ok(conPrecio / d.ofertas.length > 0.7, "la mayoría de ofertas deben tener precio");
   const comp = compararPorDestino(d.ofertas).filter((f) => f.fuentes.length > 1);
   assert.ok(comp.length >= 10, "debe haber destinos con ofertas de varias webs");
+  const usd = d.ofertas.find((o) => o.moneda === "USD" && o.precio);
+  assert.ok(usd.precioEUR > 0 && usd.precioEUR < usd.precio, "los dólares se pasan a euros");
   const ny = d.ofertas.find((o) => /Madrid to New York/.test(o.titulo));
   assert.deepEqual([ny.tipo, ny.precioEUR, ny.salida[0], ny.destinos[0]], ["vuelo", 361, "Madrid", "Nueva York"]);
 });

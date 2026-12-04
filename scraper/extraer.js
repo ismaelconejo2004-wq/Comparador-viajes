@@ -9,8 +9,8 @@ const PRECIO_RES = [
 ];
 const MONEDA = { "€": "EUR", eur: "EUR", euro: "EUR", euros: "EUR", "£": "GBP", gbp: "GBP", libra: "GBP", libras: "GBP", $: "USD", usd: "USD" };
 // Precios que no son el de la oferta: suplementos, descuentos, depósitos, tasas...
-const RE_NO = /^\s*(more|extra|deposit|off\b|discount|surcharge|supplement|cheaper|less|de descuento|de dto|mas\b|menos\b|adicional|suplemento|de deposito|de tasa)/;
-const RE_SI = /(from|desde|for|only|solo|just|por|under|por menos de|price of|precio de|a partir de)\s*(about|around|unos|solo)?\s*$/;
+const RE_NO = /^\s*(more|extra|deposit|off\b|discount|surcharge|supplement|cheaper|less|de descuento|de dto|mas\b|menos\b|adicional|suplemento|de deposito|de tasa|in piu|di sconto)/;
+const RE_SI = /(from|desde|for|only|solo|soli|just|por|under|por menos de|price of|precio de|a partir de|\bda|a partire da|a soli|a meno di)\s*(about|around|unos|solo|soli)?\s*$/;
 
 function aNumero(entero, dec) {
   const n = Number(entero.replace(/[.,\s]/g, "")) + (dec ? Number(`0.${dec}`) : 0);
@@ -32,7 +32,7 @@ function candidatos(texto) {
       if (RE_NO.test(despues)) continue;
       const antes = norm(texto.slice(Math.max(0, m.index - 25), m.index));
       if (/(extra|additional|supplement of|surcharge of|plus|\+|suplemento de|por solo otros|deposit of)\s*(of)?\s*$/.test(antes)) continue;
-      out.push({ precio, moneda: MONEDA[m[simb].toLowerCase()] || "EUR", pos: m.index, fin, bueno: RE_SI.test(antes), noche: /^\s*(\/|per |por |a )\s*(night|noche)/.test(despues) });
+      out.push({ precio, moneda: MONEDA[m[simb].toLowerCase()] || "EUR", pos: m.index, fin, bueno: RE_SI.test(antes), noche: /^\s*(\/|per |por |a )\s*(night|noche|notte)/.test(despues) });
     }
   }
   return out.sort((a, b) => a.pos - b.pos);
@@ -52,27 +52,29 @@ export function extraerPrecio(texto, { titulo = true, tipo = "" } = {}) {
 function unidadDe(texto, fin, tipo) {
   const after = norm(texto.slice(fin, fin + 30));
   if (/^\s*(\/|per |por )?\s*(double|doble|room|habitacion)/.test(after)) return "noche, hab. doble";
-  if (/^\s*(\/|per |por )\s*(night|noche)/.test(after)) return tipo === "hotel" ? "noche, hab. doble" : "por noche";
-  if (/^\s*(p\.?p\.?|pp|each|per person|por persona|\/persona|\/person)/.test(after)) return "por persona";
+  if (/^\s*(\/|per |a )?\s*(tratta|one[- ]way|way\b|solo ida)/.test(after)) return "solo ida, por persona";
+  if (/^\s*(\/|per |por |a )\s*(night|noche|notte)/.test(after)) return tipo === "hotel" ? "noche, hab. doble" : "por noche";
+  if (/^\s*(p\.?p\.?|pp|each|per person|por persona|\/persona|\/person|a persona|per persona|a testa)/.test(after)) return "por persona";
   if (tipo === "vuelo") return "ida y vuelta, por persona";
   if (tipo === "hotel") return "noche, hab. doble";
   if (tipo === "paquete") return "por persona";
   return "";
 }
 
-const RE_VUELO = /\b(vuelos?|flights?|airlines?|airways|fly|ryanair|vueling|iberia|easyjet|open-jaw|ida y vuelta|round[- ]trip|billetes? de avion|error fare)\b|✈/;
-const RE_HOTEL = /\b(hotel(es|s)?|hostal|parador|resort|apartamentos?|apartments?|villa|cabin|cabana|b&b|bed and breakfast|alojamiento|stay|noches?|nights?|spa|balneario|all[- ]inclusive|todo incluido|half[- ]board|media pension|desayunos?|breakfast)\b|⭐|🌟|\d\s?\*/;
-const RE_PAQUETE = /\b(escapadas?|getaway|break|holidays?|vacaciones|viajes?|trip|ruta|circuito|tour|crucero|cruises?|package|paquete|city break|finde|fin de semana|weekend)\b/;
+const RE_VUELO = /\b(vuelos?|voli|volo|a\/r|flights?|airlines?|airways|fly|ryanair|vueling|iberia|easyjet|open-jaw|ida y vuelta|round[- ]trip|billetes? de avion|error fare)\b|✈/;
+const RE_HOTEL = /\b(hotel(es|s)?|albergo|appartament[oi]|notti|notte|colazione|soggiorno|hostal|parador|resort|apartamentos?|apartments?|villa|cabin|cabana|b&b|bed and breakfast|alojamiento|stay|noches?|nights?|spa|balneario|all[- ]inclusive|todo incluido|half[- ]board|media pension|desayunos?|breakfast)\b|⭐|🌟|\d\s?\*/;
+const RE_PAQUETE = /\b(escapadas?|vacanz[ae]|pacchett[oi]|viaggio|settimana bianca|fuga|capodanno|road trip|vacations?|getaway|break|holidays?|vacaciones|viajes?|trip|ruta|circuito|tour|crucero|cruises?|package|paquete|city break|finde|fin de semana|weekend)\b/;
 
 export function clasificar({ titulo, enlace = "", categorias = [], descripcion = "" }) {
   const t = norm(`${titulo} ${categorias.join(" ")}`);
+  if (/\/(news|noticias|blog|travel-magazine|informazioni-generali|captains-log|others|otros)\//.test(norm(enlace))) return "otro";
   const url = norm(enlace);
   const vuelo = RE_VUELO.test(t);
   const hotel = RE_HOTEL.test(t);
   if (vuelo && hotel) return "paquete";
-  if (/\/(vacaciones|packages?|paquetes?|escapadas?|viajes|cruises?|cruceros?)\//.test(url)) return "paquete";
+  if (/\/(vacaciones|pacchetti|packages?|paquetes?|escapadas?|viajes|cruises?|cruceros?)\//.test(url)) return "paquete";
   if (/\/(hoteles|hotels?|hotel-deals)\//.test(url) || (hotel && !RE_PAQUETE.test(norm(titulo)))) return "hotel";
-  if (vuelo || /\/(vuelos|flights?)\//.test(url)) {
+  if (vuelo || /\/(vuelos|voli|flights?)\//.test(url)) {
     // Fly4free mete los hoteles en /flight-deals/: manda el título.
     return hotel ? "paquete" : "vuelo";
   }
@@ -80,7 +82,7 @@ export function clasificar({ titulo, enlace = "", categorias = [], descripcion =
   if (RE_PAQUETE.test(t)) return "paquete";
   const d = norm(descripcion);
   if (RE_VUELO.test(d) && RE_HOTEL.test(d)) return "paquete";
-  if (/\/(news|noticias|blog)\//.test(url)) return "otro";
+  
   return "otro";
 }
 
