@@ -46,7 +46,7 @@ button.ghost{background:transparent;color:var(--sky);border:1.5px solid currentC
 .sec-intro{color:var(--mut);max-width:70ch;margin:0 0 22px}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:22px}
 .col h3{display:flex;align-items:center;gap:10px;margin-bottom:12px}.dot{width:12px;height:12px;border-radius:50%;background:var(--sky);flex:none}
-.col:nth-child(2) .dot{background:var(--coral)}.col:nth-child(3) .dot{background:#8a4dff}.col:nth-child(4) .dot{background:#00a37a}
+.col:nth-child(2) .dot{background:var(--coral)}.col:nth-child(3) .dot{background:#8a4dff}.col:nth-child(4) .dot{background:#00a37a}.col:nth-child(5) .dot{background:#0b1a33}
 .site{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;margin-bottom:10px;background:var(--card);color:var(--ink);text-decoration:none;min-height:56px;transition:border-color .15s,transform .15s}
 .site:hover{border-color:var(--sky);transform:translateY(-2px)}
 .site small{display:block;color:var(--mut);font-size:13px}.site .go{color:var(--sky);font-weight:600;white-space:nowrap}
@@ -216,7 +216,7 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 
 <section class="band alt" id="webs">
  <div class="wrap">
-  <h2>Tu búsqueda en cada web: vuelos, hoteles, apartamentos y paquetes</h2>
+  <h2>Tu búsqueda en cada web: comparadores, aerolíneas, hoteles, apartamentos y paquetes</h2>
   <p class="sec-intro" id="sum">Elige un destino arriba para preparar los enlaces.</p>
   <div class="cols" id="cols"></div>
   <p class="note">Cada enlace abre la web original con tu búsqueda; los precios los pone cada web y cambian a diario. Las agencias de paquetes marcadas «portada» no admiten búsquedas por enlace: abren su sección de vuelo + hotel y tendrás que escribir el destino allí.</p>
@@ -324,7 +324,7 @@ function sites(s){
   ["Atrápalo","Viajes y escapadas","https://www.atrapalo.com/viajes/",1],
   ["Rumbo","Vuelo + hotel","https://www.rumbo.es/viajes/",1],
  ];
- return[["Vuelos",fl],["Hoteles",ho],["Apartamentos y casas",ap],["Vuelo + hotel",pk]];
+ return[["Vuelos",fl],["Aerolíneas",airlineSites(s,s.any?null:T,city)],["Hoteles",ho],["Apartamentos y casas",ap],["Vuelo + hotel",pk]];
 }
 // Webs de alojamiento con la búsqueda ya hecha (destino, fechas, personas, habitaciones).
 function hotelSites(s,city){
@@ -335,6 +335,7 @@ function hotelSites(s,city){
   ["Expedia","Precio de socio con cuenta",`https://www.expedia.es/Hotel-Search?destination=${q}&startDate=${s.d1}&endDate=${s.d2}&adults=${s.ad}&rooms=${s.rm}&sort=PRICE_LOW_TO_HIGH`],
   ["Hotels.com","Noches gratis con su programa",`https://es.hotels.com/Hotel-Search?destination=${q}&startDate=${s.d1}&endDate=${s.d2}&adults=${s.ad}&rooms=${s.rm}&sort=PRICE_LOW_TO_HIGH`],
   ["Kayak Hoteles","Compara varias agencias",`https://www.kayak.es/hotels/${q}/${s.d1}/${s.d2}/${s.ad}adults/${s.rm}rooms?sort=price_a`],
+  ["Eurostars Hotels","Cadena propia, 10 % dto. con Star Traveler","https://www.eurostarshotels.com/",1],
  ];
 }
 function aptSites(s,city){
@@ -353,7 +354,22 @@ function compareLinks(s,dest){
   ["Skyscanner",hit?`https://www.skyscanner.es/transporte/vuelos/${s.from.toLowerCase()}/${hit[0].toLowerCase()}/${yymmdd(s.d1)}/${yymmdd(s.d2)}/?adultsv2=${s.ad}&sortby=price`:`https://www.skyscanner.es/transporte/vuelos-desde/${s.from.toLowerCase()}/`],
   ["Kayak",`https://www.kayak.es/flights/${s.from}-${hit?hit[0]:enc(dest)}/${s.d1}/${s.d2}/${s.ad}adults?sort=price_a`],
  ];
- return{fl,ho:[...hotelSites(s,dest),...aptSites(s,dest)].map(([n,,u])=>[n,u])};
+ return{fl,air:airlineSites(s,hit?hit[0]:null,dest).map(([n,,u])=>[n,u]),ho:[...hotelSites(s,dest),...aptSites(s,dest)].map(([n,,u])=>[n,u])};
+}
+// Aerolíneas: con código de aeropuerto abren la ruta y las fechas; sin él, su página de ofertas.
+// Las aerolíneas buscan por aeropuerto, no por código de ciudad: se usa el principal.
+const AIRPORT={ROM:"FCO",PAR:"CDG",LON:"LGW",MIL:"MXP",NYC:"JFK",TYO:"NRT"};
+const slug=t=>t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/\s+/g,"-");
+function airlineSites(s,code,city){
+ const T=code?(AIRPORT[code]||code):null,F=s.from,dmy=d=>d.split("-").reverse().join("/");
+ return[
+  ["Ryanair","Low cost, muchas rutas desde España",T?`https://www.ryanair.com/es/es/trip/flights/select?adults=${s.ad}&teens=0&children=0&infants=0&dateOut=${s.d1}&dateIn=${s.d2}&isConnectedFlight=false&isReturn=true&discount=0&originIata=${F}&destinationIata=${T}`:"https://www.ryanair.com/es/es",T?0:1],
+  ["Vueling","Calendario de precios por día",T?`https://www.vueling.com/es/calendario-de-precios?originCalendar=${F}&destinationCalendar=${T}&dateComplete=${dmy(s.d1)}`:"https://www.vueling.com/es/ofertas-mapa-destinos",T?0:1],
+  ["easyJet","Low cost europea",T?`https://www.easyjet.com/deeplink?lang=ES&dep=${F}&dest=${T}&dd=${s.d1}&rd=${s.d2}&apax=${s.ad}&cpax=0&ipax=0`:"https://www.easyjet.com/es",T?0:1],
+  ["Iberia","Vuelos baratos a la ciudad",city?`https://www.iberia.com/es/vuelos-baratos/${slug(city)}/`:"https://www.iberia.com/es/vuelos-baratos/",city?0:1],
+  ["Wizz Air","Low cost a Europa del Este",T?`https://wizzair.com/es-es/booking/select-flight/${F}/${T}/${s.d1}/${s.d2}/${s.ad}/0/0/null`:"https://wizzair.com/es-es",T?0:1],
+  ["Volotea","Ofertas en ciudades medianas","https://www.volotea.com/es/ofertas-vuelos/",1],
+ ];
 }
 
 function render(){
@@ -441,7 +457,7 @@ function drawCmp(){
   const all=ranking(base,f.destino);
   const est=f.separado!=null?`<p class="est">Por separado, el vuelo más barato (${esc(f.mejor.vuelo.fuente)}) + ${n} noche${n>1?"s":""} del hotel más barato (${esc(f.mejor.hotel.fuente)}) compartiendo habitación doble salen por unos <b>${eur(f.separado)}</b> por persona${f.paqueteAhorra!=null?(f.paqueteAhorra>0?`; el paquete más barato te ahorra <b>${eur(f.paqueteAhorra)}</b>.`:`; el paquete más barato cuesta <b>${eur(-f.paqueteAhorra)}</b> más.`):"."} Es una estimación: comprueba fechas y ciudad de salida en cada oferta.</p>`:"";
   const L2=compareLinks(st,f.destino),lk=l=>l.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("");
-  const links=`<div class="links"><div><span>Alojamiento ${fmt(st.d1)}–${fmt(st.d2)}</span>${lk(L2.ho)}</div><div><span>Vuelos desde ${esc(st.fromN)}</span>${lk(L2.fl)}</div></div>`;
+  const links=`<div class="links"><div><span>Alojamiento ${fmt(st.d1)}–${fmt(st.d2)}</span>${lk(L2.ho)}</div><div><span>Vuelos desde ${esc(st.fromN)}</span>${lk(L2.fl)}</div><div><span>Aerolíneas</span>${lk(L2.air)}</div></div>`;
   return`<details class="dest${yo?" mine":""}"><summary><span class="dname"><b>${esc(f.destino)}</b><small>${yo?"Tu destino · ":""}${f.total} oferta${f.total>1?"s":""} en ${f.fuentes.length} web${f.fuentes.length>1?"s":""}: ${esc(f.fuentes.join(", "))}</small></span>${["vuelo","hotel","paquete"].map(t=>tipos.includes(t)?cell(f.mejor[t],L[t]):"<span></span>").join("")}<span class="arrow" aria-hidden="true">▾</span></summary><div class="body">${links}${est}<table class="stack rank"><thead><tr><th>Oferta</th><th>Web</th><th>Tipo</th><th>Sale desde</th><th class="n">Precio</th></tr></thead><tbody>${all.map((d,i)=>`<tr class="${i===0?"best":""}"><td><a href="${esc(d.enlace)}" target="_blank" rel="noopener">${esc(d.titulo)}</a></td><td>${esc(d.fuente)}</td><td>${KIND[d.tipo]}</td><td>${esc(d.salida.join(", ")||"—")}</td><td class="n"><b>${money(d)}</b><br><small>${esc(d.unidad)}</small></td></tr>`).join("")}</tbody></table></div></details>`;
  }).join("");
  $("cMore").hidden=filas.length<=cShown;
