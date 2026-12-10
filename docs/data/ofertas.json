@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T19:04:22.902Z",
+ "actualizado": "2026-12-10T08:21:39.386Z",
  "cambio": {
   "origen": "BCE",
   "USD": 1.088,
@@ -37,7 +37,7 @@
    "fuente": "ViajerosPiratas",
    "web": "https://www.viajerospiratas.es",
    "ok": true,
-   "ofertas": 27
+   "ofertas": 26
   },
   {
    "fuente": "Fly4free",
@@ -65,6 +65,102 @@
   }
  ],
  "ofertas": [
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-bucharest-to-new-york-e491/",
+   "titulo": "XMAS & NYE🎄🎉 Air France/KLM flights from Bucharest to New York 🗽 for €491",
+   "enlace": "https://www.fly4free.com/flight-deals/europe/flights-from-bucharest-to-new-york-e491/",
+   "fuente": "Fly4free",
+   "idioma": "en",
+   "fecha": "2026-12-10T07:00:08.000Z",
+   "tipo": "vuelo",
+   "precio": 491,
+   "moneda": "EUR",
+   "unidad": "ida y vuelta, por persona",
+   "destinos": [
+    "Nueva York"
+   ],
+   "paises": [
+    "Estados Unidos"
+   ],
+   "salida": [
+    "Bucarest"
+   ],
+   "etiquetas": [
+    "Europe",
+    "We recommend",
+    "Bucharest",
+    "bucharest to new york",
+    "cheap flights to New York",
+    "cheap flights to united states",
+    "cheap flights to USA",
+    "Romania"
+   ],
+   "resumen": "Now’s your chance to experience the energy of NYC without breaking the bank! Take advantage of these discounted Air France/KLM flights to New York (JFK) starting at only €491 for a round trip.",
+   "precioEUR": 491
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-london-to-calgary-p390/",
+   "titulo": "Cheap non-stop flights from London to Calgary – gateway to amazing Banff National Park in Canada 🍁 for £381",
+   "enlace": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-london-to-calgary-p390/",
+   "fuente": "Fly4free",
+   "idioma": "en",
+   "fecha": "2026-12-09T21:00:37.000Z",
+   "tipo": "vuelo",
+   "precio": 381,
+   "moneda": "GBP",
+   "unidad": "ida y vuelta, por persona",
+   "destinos": [
+    "Canadá"
+   ],
+   "paises": [
+    "Canadá"
+   ],
+   "salida": [
+    "Londres"
+   ],
+   "etiquetas": [
+    "Europe",
+    "cheap flights to Calgary",
+    "cheap flights to Canada",
+    "london",
+    "london to calgary",
+    "london to canada",
+    "uk"
+   ],
+   "resumen": "Admire the scenic landscapes of Western Canada! Air Canada is offering cheap airfares to Calgary starting at only £381 for a round trip.",
+   "precioEUR": 456.89
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-germany-to-malaysia-e559/",
+   "titulo": "PEAK SEASON 🌴 Turkish Airlines flights from major German cities to Malaysia from €559",
+   "enlace": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-germany-to-malaysia-e559/",
+   "fuente": "Fly4free",
+   "idioma": "en",
+   "fecha": "2026-12-09T20:00:48.000Z",
+   "tipo": "vuelo",
+   "precio": 559,
+   "moneda": "EUR",
+   "unidad": "ida y vuelta, por persona",
+   "destinos": [
+    "Malasia"
+   ],
+   "paises": [
+    "Malasia"
+   ],
+   "salida": [],
+   "etiquetas": [
+    "Europe",
+    "Hotspot",
+    "asia deal",
+    "berlin",
+    "cheap flights from cologne",
+    "cheap flights from frankfurt",
+    "cheap flights to Kuala Lumpur",
+    "cheap flights to Malaysia"
+   ],
+   "resumen": "Whether you crave the bustling streets of Kuala Lumpur, the beaches of Langkawi, or the rainforests of Borneo – your Southeast Asian adventure begins now. Turkish Airlines are offering discounted flights to Kuala Lumpur starting at €559 for a round trip.",
+   "precioEUR": 559
+  },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-chongqing-p457/",
    "titulo": "Cheap full-service direct flights from London to Chongqing, China for £457",
@@ -2417,26 +2513,6 @@
    "precioEUR": null
   },
   {
-   "id": "https://www.viajerospiratas.es/vacaciones/escapada-a-carcasona",
-   "titulo": "Escapada a Carcasona 🏰",
-   "enlace": "https://www.viajerospiratas.es/vacaciones/escapada-a-carcasona",
-   "fuente": "ViajerosPiratas",
-   "idioma": "es",
-   "fecha": "2026-12-08T13:00:00.000Z",
-   "tipo": "paquete",
-   "precio": 124,
-   "moneda": "EUR",
-   "unidad": "por persona",
-   "destinos": [],
-   "paises": [],
-   "salida": [
-    "Toda España"
-   ],
-   "etiquetas": [],
-   "resumen": "Si buscas una escapada medieval sin complicarte la vida, Carcasona te está esperando. Desde 124€ por persona tienes vuelos y 2 noches de hotel incluidos, así que lo único que te queda es hacer la maleta y planear la ruta por su famosa ciudadela.Te alojarás en ",
-   "precioEUR": 124
-  },
-  {
    "id": "https://www.holidaypirates.com/packages/tj-boutique-marsaskala-malta",
    "titulo": "Five night 4⭐ Malta break with high rated boutique stay 🌴😍",
    "enlace": "https://www.holidaypirates.com/packages/tj-boutique-marsaskala-malta",
@@ -2459,6 +2535,26 @@
    "etiquetas": [],
    "resumen": "Fancy five nights somewhere smaller and quieter than Malta's main resort strips? Marsaskala is a proper fishing-village-turned-seaside-town, and the TJ Boutique puts you right in it, with flights already sorted so there's one less thing to arrange.Room only he",
    "precioEUR": null
+  },
+  {
+   "id": "https://www.viajerospiratas.es/vacaciones/escapada-a-carcasona",
+   "titulo": "Escapada a Carcasona 🏰",
+   "enlace": "https://www.viajerospiratas.es/vacaciones/escapada-a-carcasona",
+   "fuente": "ViajerosPiratas",
+   "idioma": "es",
+   "fecha": "2026-12-08T13:00:00.000Z",
+   "tipo": "paquete",
+   "precio": 124,
+   "moneda": "EUR",
+   "unidad": "por persona",
+   "destinos": [],
+   "paises": [],
+   "salida": [
+    "Toda España"
+   ],
+   "etiquetas": [],
+   "resumen": "Si buscas una escapada medieval sin complicarte la vida, Carcasona te está esperando. Desde 124€ por persona tienes vuelos y 2 noches de hotel incluidos, así que lo único que te queda es hacer la maleta y planear la ruta por su famosa ciudadela.Te alojarás en ",
+   "precioEUR": 124
   },
   {
    "id": "https://www.holidaypirates.com/packages/pickalbatros-aqua-fun-club-marrakech-morocco",
@@ -3163,30 +3259,6 @@
    ],
    "resumen": "Craving wild landscapes, vibrant culture, and unforgettable safaris? Snag discounted Turkish Airlines flights to Cape Town starting at just €566 for a round trip. Pack your bags — South Africa is calling!",
    "precioEUR": 566
-  },
-  {
-   "id": "https://www.viajerospiratas.es/hoteles/balneario-panticosa-buc-wl",
-   "titulo": "🏔 Relax en el Balneario de Panticosa",
-   "enlace": "https://www.viajerospiratas.es/hoteles/balneario-panticosa-buc-wl",
-   "fuente": "ViajerosPiratas",
-   "idioma": "es",
-   "fecha": "2026-12-08T07:00:00.000Z",
-   "tipo": "hotel",
-   "precio": 65,
-   "moneda": "EUR",
-   "unidad": "por persona",
-   "destinos": [
-    "Pirineos"
-   ],
-   "paises": [
-    "España"
-   ],
-   "salida": [
-    "Toda España"
-   ],
-   "etiquetas": [],
-   "resumen": "¿Te apetece desconectar de verdad? Naturaleza, silencio y aguas termales en pleno Pirineo aragonés. Una escapada para desconectar en plena naturaleza si aprovechas esta escapada al Hotel Continental Balneario de Panticosa 4* con desayuno incluido, desde 65€ po",
-   "precioEUR": 65
   },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-cape-verde-p157/",
@@ -3981,103 +4053,6 @@
    ],
    "resumen": "Billions in liabilities, flight cuts, aircraft returns to lessors and a share price plunge of more than 70% since the beginning of the year – Malaysia’s AirAsia is facing another financial crisis. The aviation group is seeking to raise USD 1 billion in new fin",
    "precioEUR": null
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-zanzibar-e477/",
-   "titulo": "Fantastic last-minute fares 🔥 Full-service direct charter flights from several Polish cities to Zanzibar 🏝️ from €477",
-   "enlace": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-zanzibar-e477/",
-   "fuente": "Fly4free",
-   "idioma": "en",
-   "fecha": "2026-12-06T18:45:01.000Z",
-   "tipo": "vuelo",
-   "precio": 477,
-   "moneda": "EUR",
-   "unidad": "ida y vuelta, por persona",
-   "destinos": [
-    "Zanzíbar"
-   ],
-   "paises": [
-    "Tanzania"
-   ],
-   "salida": [],
-   "etiquetas": [
-    "Europe",
-    "Cheap flights from Katowice",
-    "cheap flights from poznan",
-    "cheap flights from warsaw",
-    "cheap flights from Wroclaw",
-    "cheap flights to Tanzania",
-    "cheap flights to Zanzibar",
-    "Katowice"
-   ],
-   "resumen": "Check out these affordable Enter Air direct flights to the island of Zanzibar, Tanzania. Book tickets starting at €477 for a round trip!",
-   "precioEUR": 477
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-singapore-thailand-e474/",
-   "titulo": "Cheap full-service flights from Vienna to South East Asia from €474",
-   "enlace": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-singapore-thailand-e474/",
-   "fuente": "Fly4free",
-   "idioma": "en",
-   "fecha": "2026-12-06T18:00:20.000Z",
-   "tipo": "vuelo",
-   "precio": 474,
-   "moneda": "EUR",
-   "unidad": "ida y vuelta, por persona",
-   "destinos": [
-    "Tailandia",
-    "Malasia"
-   ],
-   "paises": [
-    "Tailandia",
-    "Malasia"
-   ],
-   "salida": [
-    "Viena"
-   ],
-   "etiquetas": [
-    "Europe",
-    "asia deal",
-    "Austria",
-    "cheap flights from Vienna",
-    "Cheap flights to Bangkok",
-    "cheap flights to Kuala Lumpur",
-    "cheap flights to Malaysia",
-    "cheap flights to Phuket"
-   ],
-   "resumen": "Fantastic chance to fly to Thailand on a budget! Saudia is offering discounted flights to Kuala Lumpur, Singapore, Phuket and Bangkok starting at only €474 for a round trip.",
-   "precioEUR": 474
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-vilnius-e68/",
-   "titulo": "Highly rated 4* Grotthuss Boutique Hotel Vilnius 🫶 for €68/double",
-   "enlace": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-vilnius-e68/",
-   "fuente": "Fly4free",
-   "idioma": "en",
-   "fecha": "2026-12-06T17:00:34.000Z",
-   "tipo": "hotel",
-   "precio": 68,
-   "moneda": "EUR",
-   "unidad": "noche, hab. doble",
-   "destinos": [
-    "Vilna"
-   ],
-   "paises": [
-    "Lituania"
-   ],
-   "salida": [],
-   "etiquetas": [
-    "Europe",
-    "Hotel",
-    "baltics",
-    "cheap hotel deal",
-    "cheap hotels in vilnius",
-    "holidays in vilnius",
-    "hotel deal",
-    "lithuania"
-   ],
-   "resumen": "Experience the magic of a city break in Lithuania's capital! Stay at a centrally located 4-star hotel in the heart of the city for just €68 per double room.",
-   "precioEUR": 68
   }
  ]
 }
