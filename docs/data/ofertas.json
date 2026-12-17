@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T18:29:36.150Z",
+ "actualizado": "2026-12-17T22:52:49.001Z",
  "cambio": {
   "origen": "BCE",
   "USD": 1.0711,
@@ -37,7 +37,7 @@
    "fuente": "ViajerosPiratas",
    "web": "https://www.viajerospiratas.es",
    "ok": true,
-   "ofertas": 36
+   "ofertas": 35
   },
   {
    "fuente": "Fly4free",
@@ -54,9 +54,8 @@
   {
    "fuente": "Secret Flying",
    "web": "https://www.secretflying.com",
-   "ok": false,
-   "ofertas": 0,
-   "error": "HTTP 403"
+   "ok": true,
+   "ofertas": 0
   },
   {
    "fuente": "Travel-Dealz",
@@ -66,6 +65,101 @@
   }
  ],
  "ofertas": [
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/cheap-flights-from-paris-to-reunion-e499/",
+   "titulo": "🇷🇪 Indian Ocean adventure! Cheap non-stop flights from Paris to Réunion for €499",
+   "enlace": "https://www.fly4free.com/flight-deals/europe/cheap-flights-from-paris-to-reunion-e499/",
+   "fuente": "Fly4free",
+   "idioma": "en",
+   "fecha": "2026-12-17T21:00:28.000Z",
+   "tipo": "vuelo",
+   "precio": 499,
+   "moneda": "EUR",
+   "unidad": "ida y vuelta, por persona",
+   "destinos": [],
+   "paises": [],
+   "salida": [
+    "París"
+   ],
+   "etiquetas": [
+    "Europe",
+    "cheap flights from france to reunion",
+    "cheap flights from Paris",
+    "cheap flights from paris to reunion",
+    "cheap flights to Reunion",
+    "france",
+    "France to Reunion",
+    "Paris"
+   ],
+   "resumen": "Corsair is offering direct flights to Saint-Denis from just €499 return — a very attractive fare for one of the most dramatic islands in the Indian Ocean!",
+   "precioEUR": 499
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-korea-e523/",
+   "titulo": "Full-service flights from Budapest to Seoul, South Korea for €523",
+   "enlace": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-korea-e523/",
+   "fuente": "Fly4free",
+   "idioma": "en",
+   "fecha": "2026-12-17T20:00:52.000Z",
+   "tipo": "vuelo",
+   "precio": 523,
+   "moneda": "EUR",
+   "unidad": "ida y vuelta, por persona",
+   "destinos": [
+    "Corea del Sur"
+   ],
+   "paises": [
+    "Corea del Sur"
+   ],
+   "salida": [
+    "Budapest"
+   ],
+   "etiquetas": [
+    "Europe",
+    "asia deal",
+    "Budapest",
+    "budapest to seoul",
+    "budapest to south korea",
+    "cheap flights to Seoul",
+    "cheap flights to South Korea",
+    "Hungary"
+   ],
+   "resumen": "Ready for your next adventure? Discover the vibrant culture, delicious cuisine, and stunning landscapes of South Korea with this excellent Air China!",
+   "precioEUR": 523
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/fligths-from-london-to-xian-p424/",
+   "titulo": "Full-service fligths from London to Xi’an (Terracotta Army), China for £424",
+   "enlace": "https://www.fly4free.com/flight-deals/europe/fligths-from-london-to-xian-p424/",
+   "fuente": "Fly4free",
+   "idioma": "en",
+   "fecha": "2026-12-17T19:00:33.000Z",
+   "tipo": "vuelo",
+   "precio": 424,
+   "moneda": "GBP",
+   "unidad": "ida y vuelta, por persona",
+   "destinos": [
+    "China"
+   ],
+   "paises": [
+    "China"
+   ],
+   "salida": [
+    "Londres"
+   ],
+   "etiquetas": [
+    "Europe",
+    "asia deal",
+    "cheap flights from London",
+    "cheap flights to China",
+    "cheap flights to Xi'an",
+    "london",
+    "london to china",
+    "london to xi'an"
+   ],
+   "resumen": "Fly direct to Xi’an — home of the legendary Terracotta Army — for just £424 return! Enjoy full-service comfort as you journey to one of China’s most breathtaking historic cities.",
+   "precioEUR": 505.68
+  },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-bucharest-e52-2/",
    "titulo": "Bucharest Getaway 💕 Well-rated 4* hotel for €52/double",
@@ -1738,6 +1832,27 @@
    "precioEUR": null
   },
   {
+   "id": "https://travel-dealz.com/ticker/131696/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
+   "titulo": "A-Rosa: 4-Night Danube River Cruise from Passau in January from €248 pp",
+   "enlace": "https://travel-dealz.com/ticker/131696/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
+   "fuente": "Travel-Dealz",
+   "idioma": "en",
+   "fecha": "2026-12-16T17:00:00.000Z",
+   "tipo": "hotel",
+   "precio": 248,
+   "moneda": "EUR",
+   "unidad": "por persona",
+   "destinos": [],
+   "paises": [],
+   "salida": [],
+   "etiquetas": [
+    "Cruises",
+    "River Cruises"
+   ],
+   "resumen": "German river cruise line A-Rosa has a cheap short break on the Danube: on Thursday, January 7, 2027, the A-Rosa Bella sets sail from Passau on a 4-night cruise to Austria and back. A cabin with an outside view costs €248 per person (€62 per day, based on doubl",
+   "precioEUR": 248
+  },
+  {
    "id": "https://www.viajerospiratas.es/vacaciones/viaje-a-chefchaouen-marruecos",
    "titulo": "💙 Viaje de 3 noches a Chefchaouen",
    "enlace": "https://www.viajerospiratas.es/vacaciones/viaje-a-chefchaouen-marruecos",
@@ -1760,27 +1875,6 @@
    "etiquetas": [],
    "resumen": "Seguro que has oído hablar de Chefchaouen, pirata. La perla azul de Marruecos ahora puede ser tu próximo destino. Este viaje incluye vuelos y 3 noches de hotel desde 70€. ¡Un chollo!Volarás a Tánger o Fez y desde allí tendrás que llegar a Chefchaouen. Tienes d",
    "precioEUR": 70
-  },
-  {
-   "id": "https://travel-dealz.com/ticker/131696/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
-   "titulo": "A-Rosa: 4-Night Danube River Cruise from Passau in January from €248 pp",
-   "enlace": "https://travel-dealz.com/ticker/131696/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
-   "fuente": "Travel-Dealz",
-   "idioma": "en",
-   "fecha": "2026-12-16T17:00:00.000Z",
-   "tipo": "hotel",
-   "precio": 248,
-   "moneda": "EUR",
-   "unidad": "por persona",
-   "destinos": [],
-   "paises": [],
-   "salida": [],
-   "etiquetas": [
-    "Cruises",
-    "River Cruises"
-   ],
-   "resumen": "German river cruise line A-Rosa has a cheap short break on the Danube: on Thursday, January 7, 2027, the A-Rosa Bella sets sail from Passau on a 4-night cruise to Austria and back. A cabin with an outside view costs €248 per person (€62 per day, based on doubl",
-   "precioEUR": 248
   },
   {
    "id": "https://travel-dealz.com/deal/msc-fantasia-canary-islands-madeira/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
@@ -3768,30 +3862,6 @@
    "precioEUR": 454
   },
   {
-   "id": "https://www.viajerospiratas.es/hoteles/hotel-en-londres-shoreditch-cerca-catedral-san-pablo",
-   "titulo": "Hotel en Londres cerca de la Catedral de San Pablo ☕️",
-   "enlace": "https://www.viajerospiratas.es/hoteles/hotel-en-londres-shoreditch-cerca-catedral-san-pablo",
-   "fuente": "ViajerosPiratas",
-   "idioma": "es",
-   "fecha": "2026-12-15T20:00:00.000Z",
-   "tipo": "hotel",
-   "precio": 55,
-   "moneda": "EUR",
-   "unidad": "noche, hab. doble",
-   "destinos": [
-    "Londres"
-   ],
-   "paises": [
-    "Reino Unido"
-   ],
-   "salida": [
-    "Toda España"
-   ],
-   "etiquetas": [],
-   "resumen": "Londres siempre es buena idea, y más si lo haces con un chollo como este: hotel muy bien ubicado desde 55€ la noche, 28€ por persona. Una opción económica y muy buena para patearte la ciudad sin gastarte una pasta.Como te decíamos, te alojarás en un hotel muy ",
-   "precioEUR": 55
-  },
-  {
    "id": "https://www.fly4free.com/flight-deals/europe/cheap-flights-from-rome-to-french-polynesia-with-san-francisco/",
    "titulo": "🌴☀️ 2-in-1 trip from Rome to the edge of the world 😍 Mega exotic French Polynesia and San Francisco from €909",
    "enlace": "https://www.fly4free.com/flight-deals/europe/cheap-flights-from-rome-to-french-polynesia-with-san-francisco/",
@@ -4402,96 +4472,6 @@
    ],
    "resumen": "Discover the vibrant culture and stunning landscapes of Brazil! Book discounted flights to Sao Paulo with Iberia or Latam (available only from Madrid) starting at only €565 for a round trip.",
    "precioEUR": 565
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/5-star-hotel-in-nha-trang-e27-2/",
-   "titulo": "HIGH SEASON ☀️ 🏖️ B&B stay at sea view 5* hotel in Nha Trang, Vietnam for €27/double",
-   "enlace": "https://www.fly4free.com/flight-deals/europe/5-star-hotel-in-nha-trang-e27-2/",
-   "fuente": "Fly4free",
-   "idioma": "en",
-   "fecha": "2026-12-14T15:00:35.000Z",
-   "tipo": "hotel",
-   "precio": 27,
-   "moneda": "EUR",
-   "unidad": "noche, hab. doble",
-   "destinos": [
-    "Vietnam"
-   ],
-   "paises": [
-    "Vietnam"
-   ],
-   "salida": [],
-   "etiquetas": [
-    "Europe",
-    "Hotel",
-    "cheap hotels in nha trang",
-    "cheap hotels in vietnam",
-    "holidays in vietnam",
-    "hotel deal",
-    "hotel deals in Vietnam"
-   ],
-   "resumen": "Planning a trip to Vietnam? We've got a great hotel deal for you! Book a double room at the well-rated 5* Green Beach Hotel Nha Trang with an infinity pool for just €27 per night.",
-   "precioEUR": 27
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/it-planned-100-planes-now-it-wants-36-how-airbaltic-ended-up-fighting-for-survival/",
-   "titulo": "It planned 100 planes, now it wants 36: How airBaltic ended up fighting for survival",
-   "enlace": "https://www.fly4free.com/flight-deals/europe/it-planned-100-planes-now-it-wants-36-how-airbaltic-ended-up-fighting-for-survival/",
-   "fuente": "Fly4free",
-   "idioma": "en",
-   "fecha": "2026-12-14T14:16:06.000Z",
-   "tipo": "vuelo",
-   "precio": 155,
-   "moneda": "EUR",
-   "unidad": "ida y vuelta, por persona",
-   "destinos": [],
-   "paises": [],
-   "salida": [],
-   "etiquetas": [
-    "Europe",
-    "News",
-    "Airbaltic",
-    "airBaltic crisis",
-    "Airbus A220",
-    "cheap flights from latvia",
-    "cheap flights from Riga",
-    "latvia"
-   ],
-   "resumen": "As recently as spring 2026, Latvia’s airBaltic was planning to expand its fleet to nearly 100 modern Airbus A220-300 aircraft. Now, the airline intends to reduce its fleet to around 36 aircraft, review its route network and cut its workforce. The carrier’s net",
-   "precioEUR": 155
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-the-philippines-e493/",
-   "titulo": "PEAK SEASON 🌴 🥥 Full-service flights from Frankfurt to the Philippines for €493",
-   "enlace": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-the-philippines-e493/",
-   "fuente": "Fly4free",
-   "idioma": "en",
-   "fecha": "2026-12-14T14:00:58.000Z",
-   "tipo": "vuelo",
-   "precio": 493,
-   "moneda": "EUR",
-   "unidad": "ida y vuelta, por persona",
-   "destinos": [
-    "Filipinas"
-   ],
-   "paises": [
-    "Filipinas"
-   ],
-   "salida": [
-    "Fráncfort"
-   ],
-   "etiquetas": [
-    "Europe",
-    "We recommend",
-    "asia deal",
-    "cheap flights from frankfurt",
-    "cheap flights to Manila",
-    "cheap flights to philippines",
-    "Frankfurt",
-    "Frankfurt to the Philippines"
-   ],
-   "resumen": "A tropical holiday in the Philippines doesn’t have to cost a fortune! Air China & Juneyao Airlines are offering discounted return flights to Manila starting at €493, offering an excellent opportunity to visit one of Asia’s most beautiful destinations for less.",
-   "precioEUR": 493
   }
  ]
 }
