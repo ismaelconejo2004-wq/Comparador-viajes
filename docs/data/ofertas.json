@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T18:11:29.654Z",
+ "actualizado": "2026-12-18T22:51:56.196Z",
  "cambio": {
   "origen": "BCE",
   "USD": 1.0704,
@@ -37,7 +37,7 @@
    "fuente": "ViajerosPiratas",
    "web": "https://www.viajerospiratas.es",
    "ok": true,
-   "ofertas": 43
+   "ofertas": 44
   },
   {
    "fuente": "Fly4free",
@@ -49,7 +49,7 @@
    "fuente": "HolidayPirates",
    "web": "https://www.holidaypirates.com",
    "ok": true,
-   "ofertas": 53
+   "ofertas": 51
   },
   {
    "fuente": "Secret Flying",
@@ -65,6 +65,93 @@
   }
  ],
  "ofertas": [
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-dhiffushi-e101-2/",
+   "titulo": "🏝️ Full Board Maldives stay at a 4-star sea-view hotel on the Dhiffushi island from €106/double",
+   "enlace": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-dhiffushi-e101-2/",
+   "fuente": "Fly4free",
+   "idioma": "en",
+   "fecha": "2026-12-18T21:00:42.000Z",
+   "tipo": "hotel",
+   "precio": 106,
+   "moneda": "EUR",
+   "unidad": "noche, hab. doble",
+   "destinos": [
+    "Maldivas"
+   ],
+   "paises": [
+    "Maldivas"
+   ],
+   "salida": [],
+   "etiquetas": [
+    "Europe",
+    "Hotel",
+    "cheap hotels in the maldives",
+    "holidays in Maldives",
+    "hotel deal",
+    "Maldives",
+    "tropical islands"
+   ],
+   "resumen": "White-sand beaches, turquoise water and the Indian Ocean just steps away — this is a lovely option if you want the Maldives without paying private-island resort prices. For around €106 per night for two people, you get a Full Board stay with breakfast, lunch a",
+   "precioEUR": 106
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/emirates-flights-to-bangkok/",
+   "titulo": "Bargain fares with one of the best airlines in the world! 😎 Full-service Emirates flights from Naples to Bangkok, Thailand from €547",
+   "enlace": "https://www.fly4free.com/flight-deals/europe/emirates-flights-to-bangkok/",
+   "fuente": "Fly4free",
+   "idioma": "en",
+   "fecha": "2026-12-18T20:00:46.000Z",
+   "tipo": "vuelo",
+   "precio": 547,
+   "moneda": "EUR",
+   "unidad": "ida y vuelta, por persona",
+   "destinos": [
+    "Tailandia"
+   ],
+   "paises": [
+    "Tailandia"
+   ],
+   "salida": [
+    "Nápoles"
+   ],
+   "etiquetas": [
+    "Europe",
+    "We recommend",
+    "cheap flights from naples",
+    "Cheap flights to Bangkok",
+    "cheap flights to thailand",
+    "italy",
+    "Naples",
+    "Naples to bangkok"
+   ],
+   "resumen": "Great deal for those who'd like to enjoy premium comfort on long-haul routes! The Naples - Dubai part is operated by Flydubai, while the Dubai - Bangkok leg is operated by Emirates, with their impeccable service on board, tasty meals, and comfortable seas.",
+   "precioEUR": 547
+  },
+  {
+   "id": "https://www.viajerospiratas.es/vacaciones/viaje-lujo-mexico-riviera-maya-flowo-dic-2026",
+   "titulo": "😍 Viaje de LUJO ALL INCLUSIVE a Riviera Maya 🇲🇽",
+   "enlace": "https://www.viajerospiratas.es/vacaciones/viaje-lujo-mexico-riviera-maya-flowo-dic-2026",
+   "fuente": "ViajerosPiratas",
+   "idioma": "es",
+   "fecha": "2026-12-18T20:00:00.000Z",
+   "tipo": "paquete",
+   "precio": 1187,
+   "moneda": "EUR",
+   "unidad": "por persona",
+   "destinos": [
+    "Cancún"
+   ],
+   "paises": [
+    "México"
+   ],
+   "salida": [
+    "Toda España"
+   ],
+   "etiquetas": [],
+   "resumen": "Si te vas al Caribe, ¿por qué no irte por todo lo alto, pirata? Y sin gastarte una fortuna. Porque este ofertón de Flowo para viajar a Riviera Maya incluye vuelos (directos si sales desde Madrid), 7 noches en un resort 5* con Todo Incluido, asistencia y un upg",
+   "precioEUR": 1187
+  },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/flights-from-stockholm-oslo-to-namibia/",
    "titulo": "🇳🇦 Namibia from €561 return with Lufthansa Group flights from Stockholm and Oslo",
@@ -94,6 +181,30 @@
    ],
    "resumen": "If Namibia has been sitting somewhere near the top of your travel wishlist, this is a very good excuse to finally make it happen. Lufthansa Group flights from Stockholm and Oslo to Windhoek start from around €561 return, with the itinerary operated by Edelweis",
    "precioEUR": 561
+  },
+  {
+   "id": "https://www.viajerospiratas.es/hoteles/hotel-4-con-spa-iglesia-en-la-ribera-del-duero",
+   "titulo": "Hotel 4* con SPA iglesia en la Ribera del Duero 🍇🧖🏻‍♀️",
+   "enlace": "https://www.viajerospiratas.es/hoteles/hotel-4-con-spa-iglesia-en-la-ribera-del-duero",
+   "fuente": "ViajerosPiratas",
+   "idioma": "es",
+   "fecha": "2026-12-18T18:00:00.000Z",
+   "tipo": "hotel",
+   "precio": 154,
+   "moneda": "EUR",
+   "unidad": "noche, hab. doble",
+   "destinos": [
+    "Caribe"
+   ],
+   "paises": [
+    "Caribe"
+   ],
+   "salida": [
+    "Toda España"
+   ],
+   "etiquetas": [],
+   "resumen": "Hoy te traemos un hotelazo 4* con desayunos y spa de aguas termales en la Ribera del Duero desde 154€ por noche, ¡77€ por persona! El hotel se sitúa en una antigua universidad renacentista en El Burgo de Osma, un pueblo castellano con mucho encanto. Si reserva",
+   "precioEUR": 154
   },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/7-day-spring-cruise-2/",
@@ -927,30 +1038,6 @@
    ],
    "resumen": "Hilton Honors is running its first global promotion of 2027: members earn 1,000 bonus points on every stay completed between January 15 and April 15, 2027, plus another 5,000 bonus points on every fifth stay, so five stays add up to 10,000 bonus points. You ne",
    "precioEUR": null
-  },
-  {
-   "id": "https://www.viajerospiratas.es/vacaciones/viaje-lujo-mexico-riviera-maya-flowo-dic-2026",
-   "titulo": "😍 Viaje de LUJO ALL INCLUSIVE a Riviera Maya 🇲🇽",
-   "enlace": "https://www.viajerospiratas.es/vacaciones/viaje-lujo-mexico-riviera-maya-flowo-dic-2026",
-   "fuente": "ViajerosPiratas",
-   "idioma": "es",
-   "fecha": "2026-12-18T11:05:01.000Z",
-   "tipo": "paquete",
-   "precio": 1187,
-   "moneda": "EUR",
-   "unidad": "por persona",
-   "destinos": [
-    "Cancún"
-   ],
-   "paises": [
-    "México"
-   ],
-   "salida": [
-    "Toda España"
-   ],
-   "etiquetas": [],
-   "resumen": "Si te vas al Caribe, ¿por qué no irte por todo lo alto, pirata? Y sin gastarte una fortuna. Porque este ofertón de Flowo para viajar a Riviera Maya incluye vuelos (directos si sales desde Madrid), 7 noches en un resort 5* con Todo Incluido, asistencia y un upg",
-   "precioEUR": 1187
   },
   {
    "id": "https://www.holidaypirates.com/packages/v-grand-beach-resort-sahl-hasheesh-hurghada-egypt",
@@ -3515,26 +3602,6 @@
    "precioEUR": 513
   },
   {
-   "id": "https://www.holidaypirates.com/hotels/black-barn-lodge-love2stay-shrewsbury",
-   "titulo": "Long weekend hot tub lodge getaway in Shropshire 🛖",
-   "enlace": "https://www.holidaypirates.com/hotels/black-barn-lodge-love2stay-shrewsbury",
-   "fuente": "HolidayPirates",
-   "idioma": "en",
-   "fecha": "2026-12-16T19:16:54.000Z",
-   "tipo": "hotel",
-   "precio": 489,
-   "moneda": "GBP",
-   "unidad": "noche, hab. doble",
-   "destinos": [],
-   "paises": [],
-   "salida": [
-    "Reino Unido"
-   ],
-   "etiquetas": [],
-   "resumen": "Tucked into the rolling Shropshire countryside at the award-winning Love2Stay resort, the Black Barn Lodge blends rustic farmhouse charm with upscale comfort.Inside, you’ll find an inviting open-plan living space complete with underfloor heating, a real log-bu",
-   "precioEUR": 584.59
-  },
-  {
    "id": "https://www.fly4free.com/flight-deals/europe/budapest-to-kenya-and-hurghada/",
    "titulo": "🌴🦁 Red Sea + African safari in one trip! Hurghada & Kenya from Budapest for €452 with direct flights",
    "enlace": "https://www.fly4free.com/flight-deals/europe/budapest-to-kenya-and-hurghada/",
@@ -3568,30 +3635,6 @@
    ],
    "resumen": "This itinerary combines two completely different holidays: start with a few easy days of Red Sea sunshine in Hurghada, then continue to Kenya for nine nights of city life, wildlife and proper safari experiences.",
    "precioEUR": 452
-  },
-  {
-   "id": "https://www.holidaypirates.com/packages/outrigger-khao-lak-beach-resort-thailand",
-   "titulo": "Thailand 5⭐ 2-week family trip with flights & breakfast 🌴🇹🇭",
-   "enlace": "https://www.holidaypirates.com/packages/outrigger-khao-lak-beach-resort-thailand",
-   "fuente": "HolidayPirates",
-   "idioma": "en",
-   "fecha": "2026-12-16T18:22:55.000Z",
-   "tipo": "paquete",
-   "precio": null,
-   "moneda": null,
-   "unidad": "",
-   "destinos": [
-    "Tailandia"
-   ],
-   "paises": [
-    "Tailandia"
-   ],
-   "salida": [
-    "Reino Unido"
-   ],
-   "etiquetas": [],
-   "resumen": "The top-rated OUTRIGGER Khao Lak Beach Resort does the heavy lifting here: a 5⭐ spot right on one of Thailand's most laid-back stretches of coast, with flights and breakfast already bundled in.Fourteen nights is proper holiday time -- long enough for the kids ",
-   "precioEUR": null
   },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/8-night-holiday-in-doha/",
@@ -4178,70 +4221,6 @@
    ],
    "resumen": "This is a seriously destination-packed Mediterranean cruise for May: six nights, six different ports and not a single sea day. Sailing aboard the recently renovated Costa Serena, the one-way itinerary starts in Savona and finishes in Catania, taking you throug",
    "precioEUR": 439
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/wizz-air-expands-flights-to-georgia/",
-   "titulo": "Wizz Air expands flights to Georgia. New routes from EU cities",
-   "enlace": "https://www.fly4free.com/flight-deals/europe/wizz-air-expands-flights-to-georgia/",
-   "fuente": "Fly4free",
-   "idioma": "en",
-   "fecha": "2026-12-15T13:04:15.000Z",
-   "tipo": "vuelo",
-   "precio": null,
-   "moneda": null,
-   "unidad": "",
-   "destinos": [
-    "Valencia",
-    "Sofía"
-   ],
-   "paises": [
-    "España",
-    "Bulgaria"
-   ],
-   "salida": [],
-   "etiquetas": [
-    "Europe",
-    "News",
-    "cheap flights to Georgia",
-    "cheap flights to kutaisi",
-    "wizz air",
-    "Wizz Air new routes"
-   ],
-   "resumen": "Ancient monasteries, lush green canyons, mountain villages and Georgian cuisine — western Georgia will be easier to reach next spring. Wizz Air has announced flights linking Kutaisi with Valencia, Pisa, Sofia and Gdańsk, alongside an expansion of its base in t",
-   "precioEUR": null
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/trip-from-lisbon-to-cape-verde-and-recife-e567/",
-   "titulo": "🌴🌎 Cape Verde + Brazil in one trip! Two tropical destinations from Lisbon for €567",
-   "enlace": "https://www.fly4free.com/flight-deals/europe/trip-from-lisbon-to-cape-verde-and-recife-e567/",
-   "fuente": "Fly4free",
-   "idioma": "en",
-   "fecha": "2026-12-15T12:00:46.000Z",
-   "tipo": "vuelo",
-   "precio": 567,
-   "moneda": "EUR",
-   "unidad": "ida y vuelta, por persona",
-   "destinos": [
-    "Brasil"
-   ],
-   "paises": [
-    "Brasil"
-   ],
-   "salida": [
-    "Lisboa"
-   ],
-   "etiquetas": [
-    "Europe",
-    "We recommend",
-    "brazil",
-    "cheap flights from lisbon",
-    "cheap flights from lisbon to brazil",
-    "cheap flights to Brazil",
-    "cheap flights to Cape Verde",
-    "lisbon to brazil"
-   ],
-   "resumen": "Why choose just one warm-weather escape when you can combine two completely different sides of the Atlantic in the same trip? This unusual flight combination takes you from Lisbon to Cape Verde, then onward to Recife in northeastern Brazil, with all flights av",
-   "precioEUR": 567
   }
  ]
 }
