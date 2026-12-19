@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T17:41:02.835Z",
+ "actualizado": "2026-12-19T22:16:24.192Z",
  "cambio": {
   "origen": "BCE",
   "USD": 1.0704,
@@ -37,7 +37,7 @@
    "fuente": "ViajerosPiratas",
    "web": "https://www.viajerospiratas.es",
    "ok": true,
-   "ofertas": 26
+   "ofertas": 27
   },
   {
    "fuente": "Fly4free",
@@ -49,7 +49,7 @@
    "fuente": "HolidayPirates",
    "web": "https://www.holidaypirates.com",
    "ok": true,
-   "ofertas": 34
+   "ofertas": 33
   },
   {
    "fuente": "Secret Flying",
@@ -65,6 +65,233 @@
   }
  ],
  "ofertas": [
+  {
+   "id": "https://www.viajerospiratas.es/hoteles/bb-hotel-marne-la-vallee-disney-familias-amimir",
+   "titulo": "Hotel para familias cerca de Disney con desayunos 🪄",
+   "enlace": "https://www.viajerospiratas.es/hoteles/bb-hotel-marne-la-vallee-disney-familias-amimir",
+   "fuente": "ViajerosPiratas",
+   "idioma": "es",
+   "fecha": "2026-12-19T21:00:00.000Z",
+   "tipo": "hotel",
+   "precio": 87,
+   "moneda": "EUR",
+   "unidad": "noche, hab. doble",
+   "destinos": [
+    "París"
+   ],
+   "paises": [
+    "Francia"
+   ],
+   "salida": [
+    "Toda España"
+   ],
+   "etiquetas": [],
+   "resumen": "Si tienes ganas llevar a alguien especial a vivir la magia de Disneyland, atención a este plan para que no se te vaya de presupuesto. Aquí tienes un hotel con desayuno incluido, perfecto para dormir y muy cerca del parque desde 87€ por noche, ¡22€ por persona!",
+   "precioEUR": 87
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-mumbai-e385/",
+   "titulo": "Cheap flights from Vienna to Mumbai, India for €385",
+   "enlace": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-mumbai-e385/",
+   "fuente": "Fly4free",
+   "idioma": "en",
+   "fecha": "2026-12-19T20:53:48.000Z",
+   "tipo": "vuelo",
+   "precio": 385,
+   "moneda": "EUR",
+   "unidad": "ida y vuelta, por persona",
+   "destinos": [
+    "India"
+   ],
+   "paises": [
+    "India"
+   ],
+   "salida": [
+    "Viena"
+   ],
+   "etiquetas": [
+    "Europe",
+    "We recommend",
+    "asia deal",
+    "Austria",
+    "cheap flights from Vienna",
+    "cheap flights to India",
+    "vienna",
+    "vienna to india"
+   ],
+   "resumen": "Discover the vibrant energy of Mumbai with this exceptional AZAL flight deal from Vienna. Travelers can fly to India’s largest city from just €385 return, making it an excellent opportunity to experience one of Asia’s most dynamic destinations at great value.",
+   "precioEUR": 385
+  },
+  {
+   "id": "https://www.viajerospiratas.es/vacaciones/viaje-guiado-transilvania-rumania-exoticca-diciembre",
+   "titulo": "🏰 Ruta guiada por Transilvania: Bucarest, Sibiu, Sighisoara y Brasov",
+   "enlace": "https://www.viajerospiratas.es/vacaciones/viaje-guiado-transilvania-rumania-exoticca-diciembre",
+   "fuente": "ViajerosPiratas",
+   "idioma": "es",
+   "fecha": "2026-12-19T20:00:00.000Z",
+   "tipo": "paquete",
+   "precio": 849,
+   "moneda": "EUR",
+   "unidad": "por persona",
+   "destinos": [
+    "Bucarest"
+   ],
+   "paises": [
+    "Rumanía"
+   ],
+   "salida": [
+    "Toda España"
+   ],
+   "etiquetas": [],
+   "resumen": "Si quieres conocer Rumanía de una forma distinta, este viaje guiado te lleva por cuatro de sus joyas: Bucarest, Sibiu, Sighișoara y Brașov, ciudades llenas de encanto medieval y con mil historias que contar.Todo está incluido: vuelos, hoteles de categoría Supe",
+   "precioEUR": 849
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-toronto-e489/",
+   "titulo": "British Airways & Finnair flights from Warsaw to Toronto, Canada for €489 or €509 over Summer ☀️",
+   "enlace": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-toronto-e489/",
+   "fuente": "Fly4free",
+   "idioma": "en",
+   "fecha": "2026-12-19T19:30:26.000Z",
+   "tipo": "vuelo",
+   "precio": 489,
+   "moneda": "EUR",
+   "unidad": "ida y vuelta, por persona",
+   "destinos": [
+    "Canadá"
+   ],
+   "paises": [
+    "Canadá"
+   ],
+   "salida": [
+    "Varsovia"
+   ],
+   "etiquetas": [
+    "Europe",
+    "Cheap flights from Poland",
+    "cheap flights from warsaw",
+    "cheap flights to Canada",
+    "cheap flights to Toronto",
+    "poland",
+    "warsaw to canada",
+    "warsaw to toronto"
+   ],
+   "resumen": "Ready to experience Canada's incredible natural wonders, vibrant cities, and stunning landscapes? Oneworld partners have launched an amazing sale with flights from Poland's capital at unbeatable prices.",
+   "precioEUR": 489
+  },
+  {
+   "id": "https://www.holidaypirates.com/packages/riad-meski-fez",
+   "titulo": "Morocco getaway for a bonkers price 🌴☀️",
+   "enlace": "https://www.holidaypirates.com/packages/riad-meski-fez",
+   "fuente": "HolidayPirates",
+   "idioma": "en",
+   "fecha": "2026-12-19T19:00:00.000Z",
+   "tipo": "paquete",
+   "precio": 71,
+   "moneda": "GBP",
+   "unidad": "por persona",
+   "destinos": [
+    "Marruecos"
+   ],
+   "paises": [
+    "Marruecos"
+   ],
+   "salida": [
+    "Reino Unido"
+   ],
+   "etiquetas": [],
+   "resumen": "Mateys, we have found a bargain Moroccan getaway staying in the 3⭐️ Riad Meski in Fez. Housed in a beautifully restored, centuries-old traditional Moroccan house, Riad Meski is centered around an open-air courtyard, and has a panoramic rooftop terrace.It is ch",
+   "precioEUR": 84.88
+  },
+  {
+   "id": "https://www.viajerospiratas.es/vacaciones/viaje-brujas",
+   "titulo": "😍 Viaje de 3 o 4 noches a Brujas",
+   "enlace": "https://www.viajerospiratas.es/vacaciones/viaje-brujas",
+   "fuente": "ViajerosPiratas",
+   "idioma": "es",
+   "fecha": "2026-12-19T18:57:00.000Z",
+   "tipo": "paquete",
+   "precio": 157,
+   "moneda": "EUR",
+   "unidad": "por persona",
+   "destinos": [
+    "Bruselas"
+   ],
+   "paises": [
+    "Bélgica"
+   ],
+   "salida": [
+    "Toda España"
+   ],
+   "etiquetas": [],
+   "resumen": "¡Rumbo a Brujas, capitán! Si no conoces todavía esta ciudad belga con tanto encanto, ha llegado el momento. Te traemos un viaje que incluye vuelos y 3 o 4 noches en hotel céntrico desde 157€ por persona. Para llegar volarás a Bruselas y desde allí podrás ir a ",
+   "precioEUR": 157
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-europe-to-south-africa/",
+   "titulo": "Unbeatable fares! 💥 Cheap open-jaw full-service flights from Dublin to South Africa, returning to European cities from €243",
+   "enlace": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-europe-to-south-africa/",
+   "fuente": "Fly4free",
+   "idioma": "en",
+   "fecha": "2026-12-19T18:30:01.000Z",
+   "tipo": "vuelo",
+   "precio": 243,
+   "moneda": "EUR",
+   "unidad": "ida y vuelta, por persona",
+   "destinos": [
+    "Sudáfrica"
+   ],
+   "paises": [
+    "Sudáfrica"
+   ],
+   "salida": [
+    "Dublín"
+   ],
+   "etiquetas": [
+    "Alert",
+    "Europe",
+    "Amsterdam",
+    "belgium",
+    "berlin",
+    "brussels to south africa",
+    "cheap flights from amsterdam",
+    "Cheap flights from Berlin"
+   ],
+   "resumen": "Take advantage of these incredible British Airways, Aer Lingus & Virgin Atlantic deal with fares starting at just €243 return! Fly into South Africa and choose the destination you prefer for your return journey, making it easier to plan a multi-destination adv",
+   "precioEUR": 243
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-china-p393/",
+   "titulo": "Bargain fares 😎 Cheap full-service flights from Manchester to several Chinese cities from £393",
+   "enlace": "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-china-p393/",
+   "fuente": "Fly4free",
+   "idioma": "en",
+   "fecha": "2026-12-19T18:00:47.000Z",
+   "tipo": "vuelo",
+   "precio": 393,
+   "moneda": "GBP",
+   "unidad": "ida y vuelta, por persona",
+   "destinos": [
+    "China"
+   ],
+   "paises": [
+    "China"
+   ],
+   "salida": [
+    "Manchester"
+   ],
+   "etiquetas": [
+    "Europe",
+    "asia deal",
+    "cheap flights from Manchester",
+    "cheap flights to China",
+    "cheap flights to Guangzhou",
+    "Manchester",
+    "Manchester to china"
+   ],
+   "resumen": "Take advantage of these discounted Juneyao Airlines fares to discover Hong Kong's spectacular harbour, famous food markets, the Great Wall near Beijing, or head to Guangzhou for authentic Cantonese cuisine, fascinating temples and a taste of southern China. Gr",
+   "precioEUR": 469.83
+  },
   {
    "id": "https://www.fly4free.com/news/should-ryanair-be-worried%f0%9f%98%81-ikea-has-designed-a-jacket-that-could-replace-your-suitcase/",
    "titulo": "Should Ryanair be worried?😁 IKEA has designed a jacket that could replace your suitcase",
@@ -2002,30 +2229,6 @@
    "precioEUR": 84
   },
   {
-   "id": "https://www.viajerospiratas.es/hoteles/bb-hotel-marne-la-vallee-disney-familias-amimir",
-   "titulo": "Hotel para familias cerca de Disney con desayunos 🪄",
-   "enlace": "https://www.viajerospiratas.es/hoteles/bb-hotel-marne-la-vallee-disney-familias-amimir",
-   "fuente": "ViajerosPiratas",
-   "idioma": "es",
-   "fecha": "2026-12-18T08:56:29.000Z",
-   "tipo": "hotel",
-   "precio": 87,
-   "moneda": "EUR",
-   "unidad": "noche, hab. doble",
-   "destinos": [
-    "París"
-   ],
-   "paises": [
-    "Francia"
-   ],
-   "salida": [
-    "Toda España"
-   ],
-   "etiquetas": [],
-   "resumen": "Si tienes ganas llevar a alguien especial a vivir la magia de Disneyland, atención a este plan para que no se te vaya de presupuesto. Aquí tienes un hotel con desayuno incluido, perfecto para dormir y muy cerca del parque desde 87€ por noche, ¡22€ por persona!",
-   "precioEUR": 87
-  },
-  {
    "id": "https://www.holidaypirates.com/packages/waikiki-malia-honolulu-oahu-hawaii",
    "titulo": "4⭐ Waikiki Beach, Hawaii week with flights included 🌞🏝️",
    "enlace": "https://www.holidaypirates.com/packages/waikiki-malia-honolulu-oahu-hawaii",
@@ -2517,50 +2720,6 @@
    "precioEUR": 52
   },
   {
-   "id": "https://www.viajerospiratas.es/vacaciones/ruta-coche-selva-negra-alemania-alsacia",
-   "titulo": "😍 Ruta de 8 días por la Selva Negra y Alsacia",
-   "enlace": "https://www.viajerospiratas.es/vacaciones/ruta-coche-selva-negra-alemania-alsacia",
-   "fuente": "ViajerosPiratas",
-   "idioma": "es",
-   "fecha": "2026-12-17T17:57:00.000Z",
-   "tipo": "paquete",
-   "precio": 436,
-   "moneda": "EUR",
-   "unidad": "por persona",
-   "destinos": [],
-   "paises": [],
-   "salida": [
-    "Toda España"
-   ],
-   "etiquetas": [],
-   "resumen": "¿Te gustaría visitar la Selva Negra y Alsacia? Cualquier época es buena para ver sus pueblos de cuento, el verde de sus bosques,... Así que, si te animas, te traemos esta ruta de 8 días incluye vuelos, hoteles, coche de alquiler y seguro desde 436€ por persona",
-   "precioEUR": 436
-  },
-  {
-   "id": "https://www.holidaypirates.com/packages/allegro-madeira-hotel-funchal",
-   "titulo": "4⭐️ adults-only getaway in Funchal, Madeira 🌺🌞❣️",
-   "enlace": "https://www.holidaypirates.com/packages/allegro-madeira-hotel-funchal",
-   "fuente": "HolidayPirates",
-   "idioma": "en",
-   "fecha": "2026-12-17T17:34:17.000Z",
-   "tipo": "paquete",
-   "precio": 358,
-   "moneda": "GBP",
-   "unidad": "por persona",
-   "destinos": [
-    "Madeira"
-   ],
-   "paises": [
-    "Portugal"
-   ],
-   "salida": [
-    "Reino Unido"
-   ],
-   "etiquetas": [],
-   "resumen": "Mateys, fancy swapping the UK grey for some Atlantic sunshine? 5 nights in Madeira from £358pp (including resort fees), staying adults-only, with flights and brekkie sorted.The hotel's right in Funchal, a short walk from the Lido and its natural pools, so a se",
-   "precioEUR": 427.98
-  },
-  {
    "id": "https://travel-dealz.com/deal/pegasus-middle-east/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
    "titulo": "10 Destinations in the Middle East & Central Asia: €117 Pegasus Airlines Flights from 11 European Countries (€153 With Luggage)",
    "enlace": "https://travel-dealz.com/deal/pegasus-middle-east/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
@@ -2579,30 +2738,6 @@
    ],
    "resumen": "Pegasus Airlines is offering cheap flights from many European airports to the Middle East and Central Asia, starting at just €117 round-trip. This fare only includes a small personal item. You can upgrade to the Saver fare with 8 kg of cabin baggage and a 20 k",
    "precioEUR": 117
-  },
-  {
-   "id": "https://www.holidaypirates.com/packages/constantinos-the-great-beach-hotel-protaras-cyprus",
-   "titulo": "5🌟 half-board Cyprus early-spring escape under £300 ☀️",
-   "enlace": "https://www.holidaypirates.com/packages/constantinos-the-great-beach-hotel-protaras-cyprus",
-   "fuente": "HolidayPirates",
-   "idioma": "en",
-   "fecha": "2026-12-17T17:21:48.000Z",
-   "tipo": "paquete",
-   "precio": 300,
-   "moneda": "GBP",
-   "unidad": "por persona",
-   "destinos": [
-    "Chipre"
-   ],
-   "paises": [
-    "Chipre"
-   ],
-   "salida": [
-    "Reino Unido"
-   ],
-   "etiquetas": [],
-   "resumen": "Fancy swapping grey skies for a 5-star slice of Cyprus?This Protaras escape pairs five nights of half-board comfort with the kind of sunshine that makes March feel like a different season altogether.Breakfasts and dinners are sorted, so your days are free for ",
-   "precioEUR": 358.65
   },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-toronto-e476/",
@@ -3284,122 +3419,6 @@
    ],
    "resumen": "Central Asia for the price of a short European trip? ✈️Pegasus Airlines is offering very attractive fares from several European cities to Kyrgyzstan from just €110 return — a great opportunity to discover a region that still feels adventurous, spectacular and ",
    "precioEUR": 110
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/mediterranian-cunard-cruise-from-barcelona/",
-   "titulo": "PEAK SUMMER 2027 🛳️ ✨ Elegant 8-day cruise through the Mediterranean aboard Cunard Queen Elizabeth from €950 p.p.",
-   "enlace": "https://www.fly4free.com/flight-deals/europe/mediterranian-cunard-cruise-from-barcelona/",
-   "fuente": "Fly4free",
-   "idioma": "en",
-   "fecha": "2026-12-16T14:30:07.000Z",
-   "tipo": "paquete",
-   "precio": 950,
-   "moneda": "EUR",
-   "unidad": "por persona",
-   "destinos": [],
-   "paises": [],
-   "salida": [],
-   "etiquetas": [
-    "Europe",
-    "Cheap cruise",
-    "cheap cruise from Barcelona",
-    "cruise",
-    "cruise deal",
-    "cruise from barcelona",
-    "cunard",
-    "cunard cruise"
-   ],
-   "resumen": "This is a very different kind of Mediterranean cruise from the typical resort-style MSC or Costa sailing. Queen Elizabeth brings Cunard’s classic ocean-liner atmosphere — Art Deco interiors, afternoon tea, ballroom dancing and elegant evenings — while the itin",
-   "precioEUR": 950
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/wizz-air-launches-two-new-routes-to-one-of-europes-most-picturesque-lakes-ohrid/",
-   "titulo": "Wizz Air launches two new routes to one of Europe’s most picturesque lakes – Ohrid",
-   "enlace": "https://www.fly4free.com/flight-deals/europe/wizz-air-launches-two-new-routes-to-one-of-europes-most-picturesque-lakes-ohrid/",
-   "fuente": "Fly4free",
-   "idioma": "en",
-   "fecha": "2026-12-16T12:58:18.000Z",
-   "tipo": "vuelo",
-   "precio": null,
-   "moneda": null,
-   "unidad": "",
-   "destinos": [],
-   "paises": [],
-   "salida": [],
-   "etiquetas": [
-    "Europe",
-    "News",
-    "cheap flights from Lithuania",
-    "Cheap flights from Poland",
-    "cheap flights from Vilnius",
-    "cheap flights from warsaw",
-    "cheap flights to north macedonia",
-    "cheap flights to ohrid"
-   ],
-   "resumen": "Medieval churches, beaches with crystal-clear waters, mountain scenery and traditional Balkan cuisine – you don’t necessarily have to head to the Mediterranean coast to enjoy this kind of summer holiday. Hungarian low-cost airline Wizz Air is expanding its rou",
-   "precioEUR": null
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/business-class-flights-from-dusseldorf-to-curacao/",
-   "titulo": "Business class deal! 🥂 Non-stop flights from Dusseldorf to Curaçao🦩 for €1582",
-   "enlace": "https://www.fly4free.com/flight-deals/europe/business-class-flights-from-dusseldorf-to-curacao/",
-   "fuente": "Fly4free",
-   "idioma": "en",
-   "fecha": "2026-12-16T12:30:20.000Z",
-   "tipo": "vuelo",
-   "precio": 1582,
-   "moneda": "EUR",
-   "unidad": "ida y vuelta, por persona",
-   "destinos": [
-    "Caribe"
-   ],
-   "paises": [
-    "Caribe"
-   ],
-   "salida": [],
-   "etiquetas": [
-    "Europe",
-    "cheap flights from dusseldorf",
-    "cheap flights to curacao",
-    "cheap flights to the caribbean",
-    "curacao",
-    "dusseldorf to curacao",
-    "germany",
-    "tropical islands"
-   ],
-   "resumen": "If you want to reach the Caribbean in a much more comfortable way, this is an interesting fare: Corendon is offering non-stop Business Class flights from Düsseldorf to Curaçao from €1,592 return, including 30 kg of checked baggage. Availability can be found fo",
-   "precioEUR": 1582
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/cheap-boutique-hotel-edinburgh/",
-   "titulo": "🏛️ Boutique Edinburgh stay with Victorian character and stylish interiors for €66/double",
-   "enlace": "https://www.fly4free.com/flight-deals/europe/cheap-boutique-hotel-edinburgh/",
-   "fuente": "Fly4free",
-   "idioma": "en",
-   "fecha": "2026-12-16T11:00:49.000Z",
-   "tipo": "hotel",
-   "precio": 66,
-   "moneda": "EUR",
-   "unidad": "noche, hab. doble",
-   "destinos": [
-    "Edimburgo"
-   ],
-   "paises": [
-    "Reino Unido"
-   ],
-   "salida": [],
-   "etiquetas": [
-    "Europe",
-    "Hotel",
-    "cheap hotels in edinburgh",
-    "cheap hotels in scotland",
-    "edinburgh",
-    "hotel deal",
-    "scotland",
-    "United Kingdom"
-   ],
-   "resumen": "If you prefer hotels with personality over generic modern rooms, this is a particularly charming Edinburgh option. Set in a handsome Victorian building in the Murrayfield area, it combines period architecture with warm contemporary interiors, individually styl",
-   "precioEUR": 66
   }
  ]
 }
