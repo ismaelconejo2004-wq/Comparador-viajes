@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T22:16:24.192Z",
+ "actualizado": "2026-12-20T10:54:32.904Z",
  "cambio": {
   "origen": "BCE",
   "USD": 1.0704,
@@ -37,7 +37,7 @@
    "fuente": "ViajerosPiratas",
    "web": "https://www.viajerospiratas.es",
    "ok": true,
-   "ofertas": 27
+   "ofertas": 25
   },
   {
    "fuente": "Fly4free",
@@ -49,7 +49,7 @@
    "fuente": "HolidayPirates",
    "web": "https://www.holidaypirates.com",
    "ok": true,
-   "ofertas": 33
+   "ofertas": 18
   },
   {
    "fuente": "Secret Flying",
@@ -65,6 +65,179 @@
   }
  ],
  "ofertas": [
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-mumbai-e491/",
+   "titulo": "Full-service direct flights from Amsterdam to Mumbai, India from €491",
+   "enlace": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-mumbai-e491/",
+   "fuente": "Fly4free",
+   "idioma": "en",
+   "fecha": "2026-12-20T10:00:51.000Z",
+   "tipo": "vuelo",
+   "precio": 491,
+   "moneda": "EUR",
+   "unidad": "ida y vuelta, por persona",
+   "destinos": [
+    "India"
+   ],
+   "paises": [
+    "India"
+   ],
+   "salida": [
+    "Ámsterdam"
+   ],
+   "etiquetas": [
+    "Europe",
+    "We recommend",
+    "Amsterdam",
+    "amsterdam to mumbai",
+    "amsterdam to new delhi",
+    "cheap flights from amsterdam",
+    "cheap flights to India",
+    "cheap flights to Mumbai"
+   ],
+   "resumen": "Discover the vibrant colors and rich culture of India with these discounted Indigo flights to Mumbai from €491 for a round trip!",
+   "precioEUR": 491
+  },
+  {
+   "id": "https://www.viajerospiratas.es/hoteles/hotel-portaventura-proximos-festivos-puentes",
+   "titulo": "Paquete a PortAventura World🎢 para próximos festivos 📅",
+   "enlace": "https://www.viajerospiratas.es/hoteles/hotel-portaventura-proximos-festivos-puentes",
+   "fuente": "ViajerosPiratas",
+   "idioma": "es",
+   "fecha": "2026-12-20T09:57:00.000Z",
+   "tipo": "hotel",
+   "precio": 60,
+   "moneda": "EUR",
+   "unidad": "por persona",
+   "destinos": [
+    "Tarragona"
+   ],
+   "paises": [
+    "España"
+   ],
+   "salida": [
+    "Toda España"
+   ],
+   "etiquetas": [],
+   "resumen": "Descarga tensiones y diviértete con este planazo en tu próximo festivo. Aquí tienes un paquete a PortAventura con hotel 4* del parque, entrada ilimitada a PortAventura Park y una a Ferrari Land desde 60€ por persona. Lo mejor es que todas los ejemplos son en f",
+   "precioEUR": 60
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-europe-to-sri-lanka-e529/",
+   "titulo": "Full-service flights from many European cities to Sri Lanka 🌴 from £480/€529",
+   "enlace": "https://www.fly4free.com/flight-deals/europe/flights-europe-to-sri-lanka-e529/",
+   "fuente": "Fly4free",
+   "idioma": "en",
+   "fecha": "2026-12-20T09:00:47.000Z",
+   "tipo": "vuelo",
+   "precio": 480,
+   "moneda": "GBP",
+   "unidad": "ida y vuelta, por persona",
+   "destinos": [
+    "Sri Lanka"
+   ],
+   "paises": [
+    "Sri Lanka"
+   ],
+   "salida": [
+    "Europa"
+   ],
+   "etiquetas": [
+    "Europe",
+    "asia deal",
+    "cheap flights from Paris",
+    "cheap flights to Colombo",
+    "cheap flights to Sri Lanka",
+    "france",
+    "Frankfurt",
+    "frankfurt to sri lanka"
+   ],
+   "resumen": "It’s your moment to discover paradise! Take advantage of discounted Gulf Air flights to Colombo starting at just €529 return. Step into a world of adventure, history, and natural beauty.",
+   "precioEUR": 573.83
+  },
+  {
+   "id": "https://www.viajerospiratas.es/vacaciones/viaje-all-inclusive-canarias-tenerife",
+   "titulo": "😋 Viaje All Inclusive 5* a Tenerife",
+   "enlace": "https://www.viajerospiratas.es/vacaciones/viaje-all-inclusive-canarias-tenerife",
+   "fuente": "ViajerosPiratas",
+   "idioma": "es",
+   "fecha": "2026-12-20T08:57:00.000Z",
+   "tipo": "paquete",
+   "precio": 318,
+   "moneda": "EUR",
+   "unidad": "por persona",
+   "destinos": [
+    "Tenerife"
+   ],
+   "paises": [
+    "España"
+   ],
+   "salida": [
+    "Toda España"
+   ],
+   "etiquetas": [],
+   "resumen": "¡Ofertón, pirata! Sabes que las Islas Canarias siempre son buena idea. Por eso hemos decidido traerte este viaje a Tenerife con vuelos y 3 a 7 noches en hotel 5* con régimen de Todo Incluido desde 318€. No gastes ni un céntimo más si no quieres. Verás ejemplos",
+   "precioEUR": 318
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-bangkok-e570/",
+   "titulo": "HIGH SEASON ☀️ Full-service flights from Paris to Bangkok, Thailand for €570",
+   "enlace": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-bangkok-e570/",
+   "fuente": "Fly4free",
+   "idioma": "en",
+   "fecha": "2026-12-20T08:00:14.000Z",
+   "tipo": "vuelo",
+   "precio": 570,
+   "moneda": "EUR",
+   "unidad": "ida y vuelta, por persona",
+   "destinos": [
+    "Tailandia"
+   ],
+   "paises": [
+    "Tailandia"
+   ],
+   "salida": [
+    "París"
+   ],
+   "etiquetas": [
+    "Europe",
+    "We recommend",
+    "asia deal",
+    "cheap flights from Paris",
+    "Cheap flights to Bangkok",
+    "cheap flights to thailand",
+    "france",
+    "Paris"
+   ],
+   "resumen": "China Eastern Airlines are offering discounted fares from France to the capital of Thailand! Book tickets starting at only €570 for a round trip.",
+   "precioEUR": 570
+  },
+  {
+   "id": "https://www.viajerospiratas.es/vacaciones/viaje-combinado-estambul-atenas",
+   "titulo": "🧿 Viaje de 8 días a Estambul y Atenas",
+   "enlace": "https://www.viajerospiratas.es/vacaciones/viaje-combinado-estambul-atenas",
+   "fuente": "ViajerosPiratas",
+   "idioma": "es",
+   "fecha": "2026-12-20T07:57:00.000Z",
+   "tipo": "paquete",
+   "precio": 438,
+   "moneda": "EUR",
+   "unidad": "por persona",
+   "destinos": [
+    "Estambul",
+    "Atenas"
+   ],
+   "paises": [
+    "Turquía",
+    "Grecia"
+   ],
+   "salida": [
+    "Toda España"
+   ],
+   "etiquetas": [],
+   "resumen": "Hoy te proponemos visitar dos de las ciudades más importantes del Mediterráneo con este viaje combinado de 8 días a Estambul y Atenas. Un ofertón porque incluye vuelos, hoteles y seguro desde solo 438€. Sí, por el precio de lo que suele costar viajar a una de ",
+   "precioEUR": 438
+  },
   {
    "id": "https://www.viajerospiratas.es/hoteles/bb-hotel-marne-la-vallee-disney-familias-amimir",
    "titulo": "Hotel para familias cerca de Disney con desayunos 🪄",
@@ -964,6 +1137,29 @@
    "precioEUR": 1187
   },
   {
+   "id": "https://travel-dealz.com/deal/radisson-vip-status-club-avolta/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
+   "titulo": "Valid Until December 2028 - Radisson Rewards: Free VIP Status for 2 Years via Club Avolta",
+   "enlace": "https://travel-dealz.com/deal/radisson-vip-status-club-avolta/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
+   "fuente": "Travel-Dealz",
+   "idioma": "en",
+   "fecha": "2026-12-18T18:59:00.000Z",
+   "tipo": "hotel",
+   "precio": null,
+   "moneda": null,
+   "unidad": "",
+   "destinos": [],
+   "paises": [],
+   "salida": [],
+   "etiquetas": [
+    "Miles, Points & Status",
+    "Radisson Hotels",
+    "Radisson Rewards",
+    "Status Match"
+   ],
+   "resumen": "Two years ago, Radisson Rewards ran a special offer that gave away its highest status, VIP, for two years. Now the deal is back, although it’s a bit more roundabout this time. Once again, you get 2 years of VIP status for free. First, you need Platinum status ",
+   "precioEUR": null
+  },
+  {
    "id": "https://www.fly4free.com/flight-deals/europe/flights-from-stockholm-oslo-to-namibia/",
    "titulo": "🇳🇦 Namibia from €561 return with Lufthansa Group flights from Stockholm and Oslo",
    "enlace": "https://www.fly4free.com/flight-deals/europe/flights-from-stockholm-oslo-to-namibia/",
@@ -1630,32 +1826,6 @@
    "precioEUR": 6290
   },
   {
-   "id": "https://www.viajerospiratas.es/vacaciones/viaje-combinado-estambul-atenas",
-   "titulo": "🧿 Viaje de 8 días a Estambul y Atenas",
-   "enlace": "https://www.viajerospiratas.es/vacaciones/viaje-combinado-estambul-atenas",
-   "fuente": "ViajerosPiratas",
-   "idioma": "es",
-   "fecha": "2026-12-18T12:44:11.000Z",
-   "tipo": "paquete",
-   "precio": 438,
-   "moneda": "EUR",
-   "unidad": "por persona",
-   "destinos": [
-    "Estambul",
-    "Atenas"
-   ],
-   "paises": [
-    "Turquía",
-    "Grecia"
-   ],
-   "salida": [
-    "Toda España"
-   ],
-   "etiquetas": [],
-   "resumen": "Hoy te proponemos visitar dos de las ciudades más importantes del Mediterráneo con este viaje combinado de 8 días a Estambul y Atenas. Un ofertón porque incluye vuelos, hoteles y seguro desde solo 438€. Sí, por el precio de lo que suele costar viajar a una de ",
-   "precioEUR": 438
-  },
-  {
    "id": "https://www.viajerospiratas.es/vacaciones/viaje-mallorca-todo-incluido-traventia",
    "titulo": "⚓️ Viaje All Inclusive a MALLORCA",
    "enlace": "https://www.viajerospiratas.es/vacaciones/viaje-mallorca-todo-incluido-traventia",
@@ -2033,74 +2203,6 @@
    "precioEUR": 549
   },
   {
-   "id": "https://www.holidaypirates.com/packages/damare-resort-spa-malta",
-   "titulo": "4⭐ Malta break at Damare Resort & Spa with a cave spa 🧖‍♀️✨",
-   "enlace": "https://www.holidaypirates.com/packages/damare-resort-spa-malta",
-   "fuente": "HolidayPirates",
-   "idioma": "en",
-   "fecha": "2026-12-18T10:09:38.000Z",
-   "tipo": "paquete",
-   "precio": null,
-   "moneda": null,
-   "unidad": "",
-   "destinos": [
-    "Malta"
-   ],
-   "paises": [
-    "Malta"
-   ],
-   "salida": [
-    "Reino Unido"
-   ],
-   "etiquetas": [],
-   "resumen": "The Damare Resort & Spa is the kind of place that makes a short break feel longer than it is. 🌞Three nights here mean time in the indoor pool, a soak in the cave spa with its waterfall feature, and a drink up at the seasonal rooftop bar with views over the co",
-   "precioEUR": null
-  },
-  {
-   "id": "https://www.holidaypirates.com/packages/hotel-lago-di-como-hotel-bellavista-lake-como",
-   "titulo": "Save up to 32% 🔥🚨 Lake Como mini-break 🇮🇹🍕🍷",
-   "enlace": "https://www.holidaypirates.com/packages/hotel-lago-di-como-hotel-bellavista-lake-como",
-   "fuente": "HolidayPirates",
-   "idioma": "en",
-   "fecha": "2026-12-18T10:06:50.000Z",
-   "tipo": "paquete",
-   "precio": 89,
-   "moneda": "GBP",
-   "unidad": "por persona",
-   "destinos": [],
-   "paises": [],
-   "salida": [
-    "Reino Unido"
-   ],
-   "etiquetas": [],
-   "resumen": "Pirates, stop what you are doing and look at this red-hot deal we've found: head to beautiful Lake Como, on an actual plane, and stay for two nights in a hotel inside a real building, all from... £89 per person. 😱This deal saves up to 32%. 🔥 We found availab",
-   "precioEUR": 106.4
-  },
-  {
-   "id": "https://www.holidaypirates.com/packages/iberostar-selection-eolia-djerba-midoun",
-   "titulo": "Tunisia 5⭐ all-inclusive break with top-rated resort stay 🌞🇹🇳",
-   "enlace": "https://www.holidaypirates.com/packages/iberostar-selection-eolia-djerba-midoun",
-   "fuente": "HolidayPirates",
-   "idioma": "en",
-   "fecha": "2026-12-18T09:31:57.000Z",
-   "tipo": "paquete",
-   "precio": null,
-   "moneda": null,
-   "unidad": "",
-   "destinos": [
-    "Túnez"
-   ],
-   "paises": [
-    "Túnez"
-   ],
-   "salida": [
-    "Reino Unido"
-   ],
-   "etiquetas": [],
-   "resumen": "Djerba in March is warm without the peak-season crowds, the Mediterranean light soft over the island's white walls and olive groves.Step into Iberostar Selection Eolia Djerba and the all-inclusive board basis means every meal and drink is already sorted, leavi",
-   "precioEUR": null
-  },
-  {
    "id": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-boa-vista-e283-2/",
    "titulo": "Winter escape to Cape Verde 🏝️ Cheap direct flights from Brussels to the island of Boa Vista for €283",
    "enlace": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-boa-vista-e283-2/",
@@ -2134,30 +2236,6 @@
    "precioEUR": 283
   },
   {
-   "id": "https://www.holidaypirates.com/packages/the-salmar-tenerife-spain",
-   "titulo": "Adults-only 4⭐️ Tenerife break with seafront room☀️",
-   "enlace": "https://www.holidaypirates.com/packages/the-salmar-tenerife-spain",
-   "fuente": "HolidayPirates",
-   "idioma": "en",
-   "fecha": "2026-12-18T09:27:54.000Z",
-   "tipo": "paquete",
-   "precio": 278,
-   "moneda": "GBP",
-   "unidad": "por persona",
-   "destinos": [
-    "Tenerife"
-   ],
-   "paises": [
-    "España"
-   ],
-   "salida": [
-    "Reino Unido"
-   ],
-   "etiquetas": [],
-   "resumen": "Spring Tenerife getaway, yes please! Get three nights in a lush 4-star hotel with rooftop pool overlooking the sea, breakfast and your return flights from £278 per person through Voyage Privé. That's a saving of up to 60%. 🤯🔥For this price, you'll be leaving",
-   "precioEUR": 332.35
-  },
-  {
    "id": "https://travel-dealz.com/deal/ms-europa-2-hong-kong-mauritius/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
    "titulo": "MS Europa 2: 18-Night Luxury Cruise from Hong Kong to Mauritius in June 2027 from €5,688 pp",
    "enlace": "https://travel-dealz.com/deal/ms-europa-2-hong-kong-mauritius/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
@@ -2183,98 +2261,6 @@
    ],
    "resumen": "From June 2 to 20, 2027, the MS Europa 2 from Hapag-Lloyd Cruises sails 18 nights from Hong Kong to Mauritius. The ship stays overnight in both Ho Chi Minh City and Singapore, and also calls at Port Klang (for Kuala Lumpur) and Penang. Setting sail on Wednesda",
    "precioEUR": 5688
-  },
-  {
-   "id": "https://www.holidaypirates.com/packages/monte-carlo-palace-suites-bucharest",
-   "titulo": "4⭐ Bucharest night with ✈️ and a Therme spa day 💦🇷🇴",
-   "enlace": "https://www.holidaypirates.com/packages/monte-carlo-palace-suites-bucharest",
-   "fuente": "HolidayPirates",
-   "idioma": "en",
-   "fecha": "2026-12-18T08:57:16.000Z",
-   "tipo": "paquete",
-   "precio": 110,
-   "moneda": "GBP",
-   "unidad": "por persona",
-   "destinos": [
-    "Bucarest"
-   ],
-   "paises": [
-    "Rumanía"
-   ],
-   "salida": [
-    "Reino Unido"
-   ],
-   "etiquetas": [],
-   "resumen": "From a smidge under £110 per person 🤏, you can get a night at the 4⭐ Monte Carlo Palace Suites in Bucharest, as well as flights AND 3 hours at Therme Bucharest, one of Europe's biggest spa complexes. That's less than a single spa day typically costs in the UK",
-   "precioEUR": 131.5
-  },
-  {
-   "id": "https://www.viajerospiratas.es/hoteles/balneario-termal-de-archena-con-spa-incluido",
-   "titulo": "Balneario termal de Archena con spa incluido 🧖🏻‍♀️",
-   "enlace": "https://www.viajerospiratas.es/hoteles/balneario-termal-de-archena-con-spa-incluido",
-   "fuente": "ViajerosPiratas",
-   "idioma": "es",
-   "fecha": "2026-12-18T08:57:00.000Z",
-   "tipo": "hotel",
-   "precio": 84,
-   "moneda": "EUR",
-   "unidad": "noche, hab. doble",
-   "destinos": [],
-   "paises": [],
-   "salida": [
-    "Toda España"
-   ],
-   "etiquetas": [],
-   "resumen": "El Balneario de Archena es uno de los más importantes y con más historia de España, con agua termal extraída de un manantial de agua mineromedicinal utilizado por Íberos y romanos en su tiempo. Pues hoy te proponemos una escapada relax aquí con alojamiento y s",
-   "precioEUR": 84
-  },
-  {
-   "id": "https://www.holidaypirates.com/packages/waikiki-malia-honolulu-oahu-hawaii",
-   "titulo": "4⭐ Waikiki Beach, Hawaii week with flights included 🌞🏝️",
-   "enlace": "https://www.holidaypirates.com/packages/waikiki-malia-honolulu-oahu-hawaii",
-   "fuente": "HolidayPirates",
-   "idioma": "en",
-   "fecha": "2026-12-18T08:44:57.000Z",
-   "tipo": "paquete",
-   "precio": 440,
-   "moneda": "GBP",
-   "unidad": "por persona",
-   "destinos": [
-    "Hawái"
-   ],
-   "paises": [
-    "Estados Unidos"
-   ],
-   "salida": [
-    "Reino Unido"
-   ],
-   "etiquetas": [],
-   "resumen": "Imagine stepping outside your hotel and being a short stroll from beautiful Waikiki Beach.That's the setting for this spring week at the Waikiki Malia, a well-reviewed 4-star hotel that somehow costs the same as, or sometimes even less than, plenty of worse-ra",
-   "precioEUR": 526.01
-  },
-  {
-   "id": "https://www.viajerospiratas.es/hoteles/balneario-panticosa-buc",
-   "titulo": "🏔 Escapada al Balneario de Panticosa con circuito incluido",
-   "enlace": "https://www.viajerospiratas.es/hoteles/balneario-panticosa-buc",
-   "fuente": "ViajerosPiratas",
-   "idioma": "es",
-   "fecha": "2026-12-18T08:43:59.000Z",
-   "tipo": "hotel",
-   "precio": 75,
-   "moneda": "EUR",
-   "unidad": "por persona",
-   "destinos": [
-    "Pirineos"
-   ],
-   "paises": [
-    "España"
-   ],
-   "salida": [
-    "Toda España"
-   ],
-   "etiquetas": [],
-   "resumen": "¿Te apetece desconectar de verdad? Naturaleza, silencio y aguas termales en pleno Pirineo aragonés. Una escapada para desconectar en plena naturaleza si aprovechas esta escapada al Hotel Continental Balneario de Panticosa 4* con desayuno incluido, desde 75€ po",
-   "precioEUR": 75
   },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-sri-lanka-e541/",
@@ -2310,46 +2296,6 @@
    "precioEUR": 536
   },
   {
-   "id": "https://www.holidaypirates.com/packages/soho-harbor-thessaloniki",
-   "titulo": "📍Greece: 4-night Thessaloniki break with flights ✈️",
-   "enlace": "https://www.holidaypirates.com/packages/soho-harbor-thessaloniki",
-   "fuente": "HolidayPirates",
-   "idioma": "en",
-   "fecha": "2026-12-18T08:01:18.000Z",
-   "tipo": "paquete",
-   "precio": null,
-   "moneda": null,
-   "unidad": "",
-   "destinos": [],
-   "paises": [],
-   "salida": [
-    "Reino Unido"
-   ],
-   "etiquetas": [],
-   "resumen": "What does a four-night break in Thessaloniki actually look like in February?Cooler days made for walking rather than beach lounging, a waterfront strung with cafes, and a food scene -- bougatsa for breakfast, souvlaki for lunch, slow dinners of grilled fish --",
-   "precioEUR": null
-  },
-  {
-   "id": "https://www.viajerospiratas.es/cruceros/chollo-crucero-navidad",
-   "titulo": "🚢¡Crucero de última hora para Navidad y Reyes!🎄👑",
-   "enlace": "https://www.viajerospiratas.es/cruceros/chollo-crucero-navidad",
-   "fuente": "ViajerosPiratas",
-   "idioma": "es",
-   "fecha": "2026-12-18T08:00:00.000Z",
-   "tipo": "paquete",
-   "precio": 249,
-   "moneda": "EUR",
-   "unidad": "por persona",
-   "destinos": [],
-   "paises": [],
-   "salida": [
-    "Toda España"
-   ],
-   "etiquetas": [],
-   "resumen": "¡Atención, pirata! Si aún no tienes plan para estas fiestas, acabamos de cazar una auténtica ganga de última hora: un crucero de 6 días por solo 249€ por persona con salidas en Navidad y Reyes. ¡Y ojo, porque el precio es el mismo camarote con balcón! Una opor",
-   "precioEUR": 249
-  },
-  {
    "id": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-bali-e576/",
    "titulo": "Full-service flights from Paris to Bali, Indonesia 🌴 for €576",
    "enlace": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-bali-e576/",
@@ -2381,218 +2327,6 @@
    ],
    "resumen": "Dreaming of the ultimate tropical getaway? China Southern Airlines are offering discounted flights to Denpasar, with roundtrip fares starting from just €576 - a superb value for travel to Indonesia’s premier island escape!",
    "precioEUR": 576
-  },
-  {
-   "id": "https://www.holidaypirates.com/packages/sunny-days-mirette-family-resort-hurghada-egypt",
-   "titulo": "3⭐ all-inclusive Hurghada family break with kids' Aqua Park 💦🇪🇬",
-   "enlace": "https://www.holidaypirates.com/packages/sunny-days-mirette-family-resort-hurghada-egypt",
-   "fuente": "HolidayPirates",
-   "idioma": "en",
-   "fecha": "2026-12-18T07:41:41.000Z",
-   "tipo": "paquete",
-   "precio": null,
-   "moneda": null,
-   "unidad": "",
-   "destinos": [
-    "Egipto"
-   ],
-   "paises": [
-    "Egipto"
-   ],
-   "salida": [
-    "Reino Unido"
-   ],
-   "etiquetas": [],
-   "resumen": "Ever tried keeping two kids entertained for seven nights without a plan?This family-focused resort does the heavy lifting for you.Based at the Sunny Days Mirette Family Resort in Hurghada, the trip comes with flights from Newcastle, all-inclusive dining across",
-   "precioEUR": null
-  },
-  {
-   "id": "https://www.holidaypirates.com/hotels/calling-all-harry-potter-fans-did-you-know-you-can-stay-at-hogwarts",
-   "titulo": "🚨 Calling all Harry Potter fans 🚨 Did you know you can stay at Hogwarts?! ⚡️ 😱 🦉",
-   "enlace": "https://www.holidaypirates.com/hotels/calling-all-harry-potter-fans-did-you-know-you-can-stay-at-hogwarts",
-   "fuente": "HolidayPirates",
-   "idioma": "en",
-   "fecha": "2026-12-18T07:38:11.000Z",
-   "tipo": "hotel",
-   "precio": 115,
-   "moneda": "GBP",
-   "unidad": "por persona",
-   "destinos": [],
-   "paises": [],
-   "salida": [
-    "Reino Unido"
-   ],
-   "etiquetas": [],
-   "resumen": "Pirates, we've just found out that you can stay in actual HOGWARTS! 🧙‍♀️🪄 Oxford's Christ Church university building is where they shot various scenes from the famous franchise, and you can stay there from £115 per person. Found at 117 St Aldate, an annexe o",
-   "precioEUR": 137.48
-  },
-  {
-   "id": "https://www.viajerospiratas.es/vacaciones/viaje-low-cost-italia-roma-chollometro",
-   "titulo": "🍝 Viaje a ROMA",
-   "enlace": "https://www.viajerospiratas.es/vacaciones/viaje-low-cost-italia-roma-chollometro",
-   "fuente": "ViajerosPiratas",
-   "idioma": "es",
-   "fecha": "2026-12-18T02:11:00.000Z",
-   "tipo": "paquete",
-   "precio": 94,
-   "moneda": "EUR",
-   "unidad": "por persona",
-   "destinos": [
-    "Roma"
-   ],
-   "paises": [
-    "Italia"
-   ],
-   "salida": [
-    "Toda España"
-   ],
-   "etiquetas": [],
-   "resumen": "¡Chollo a la vista, pirata! ¿Nos vamos a Roma? Hoy te proponemos hacer esta escapada a la Ciudad Eterna desde 94€. Incluyendo vuelos directos y 2 noches de hotel cerca del Coliseo. Un ofertón y la oportunidad perfecta para conocerla si aún no la has visitado.E",
-   "precioEUR": 94
-  },
-  {
-   "id": "https://www.holidaypirates.com/packages/grand-muthu-oura-view-beach-club-algarve-portugal",
-   "titulo": "Portugal 🇵🇹 5⭐ Algarve break including flights ✈️",
-   "enlace": "https://www.holidaypirates.com/packages/grand-muthu-oura-view-beach-club-algarve-portugal",
-   "fuente": "HolidayPirates",
-   "idioma": "en",
-   "fecha": "2026-12-18T00:48:59.000Z",
-   "tipo": "paquete",
-   "precio": 209,
-   "moneda": "GBP",
-   "unidad": "por persona",
-   "destinos": [
-    "Algarve"
-   ],
-   "paises": [
-    "Portugal"
-   ],
-   "salida": [
-    "Reino Unido"
-   ],
-   "etiquetas": [],
-   "resumen": "This 4-night Algarve getaway from Lastminute.com offers excellent value, including return flights and a stay at the 5-star Grand Muthu Oura View Beach Club, from £209 for travel in January. It’s a great way to enjoy winter sunshine on Portugal’s southern coast",
-   "precioEUR": 249.86
-  },
-  {
-   "id": "https://www.holidaypirates.com/packages/thb-grand-bahia-majorca-spain",
-   "titulo": "Majorca ☀️🏖️ week at stunning 4⭐ beachfront hotel with ✈️",
-   "enlace": "https://www.holidaypirates.com/packages/thb-grand-bahia-majorca-spain",
-   "fuente": "HolidayPirates",
-   "idioma": "en",
-   "fecha": "2026-12-18T00:29:50.000Z",
-   "tipo": "paquete",
-   "precio": 209,
-   "moneda": "GBP",
-   "unidad": "por persona",
-   "destinos": [
-    "Palma de Mallorca"
-   ],
-   "paises": [
-    "España"
-   ],
-   "salida": [
-    "Reino Unido"
-   ],
-   "etiquetas": [],
-   "resumen": "Seven nights in Majorca with flights from £209? Count us in. This Lastminute.com deal puts you at the 4-star THB Gran Bahia Hotel this March, right on the seafront, about 20m from the beach.March is a lovely time to discover Majorca. The days are mild and sunn",
-   "precioEUR": 249.86
-  },
-  {
-   "id": "https://www.holidaypirates.com/packages/la-boutique-prague-czech-republic",
-   "titulo": "2-night 4⭐️ Prague break for less than £100 🤩🇨🇿",
-   "enlace": "https://www.holidaypirates.com/packages/la-boutique-prague-czech-republic",
-   "fuente": "HolidayPirates",
-   "idioma": "en",
-   "fecha": "2026-12-18T00:02:39.000Z",
-   "tipo": "paquete",
-   "precio": 100,
-   "moneda": "GBP",
-   "unidad": "por persona",
-   "destinos": [
-    "Praga"
-   ],
-   "paises": [
-    "Chequia"
-   ],
-   "salida": [
-    "Reino Unido"
-   ],
-   "etiquetas": [],
-   "resumen": "This 2-night Prague break includes flights and a stay at La Boutique, a stylish 4-star hotel near the city centre, and starts from £79. Rooms are modern and well-equipped, and the location makes it easy to explore Prague’s historic streets, squares and riversi",
-   "precioEUR": 119.55
-  },
-  {
-   "id": "https://www.holidaypirates.com/packages/istay-by-nh-berlin-city-ost-hotel-germany",
-   "titulo": "Amazing price for 4⭐️ summer Berlin 🇩🇪 city break",
-   "enlace": "https://www.holidaypirates.com/packages/istay-by-nh-berlin-city-ost-hotel-germany",
-   "fuente": "HolidayPirates",
-   "idioma": "en",
-   "fecha": "2026-12-17T23:49:31.000Z",
-   "tipo": "paquete",
-   "precio": 101,
-   "moneda": "GBP",
-   "unidad": "por persona",
-   "destinos": [
-    "Berlín"
-   ],
-   "paises": [
-    "Alemania"
-   ],
-   "salida": [
-    "Reino Unido"
-   ],
-   "etiquetas": [],
-   "resumen": "Check out this 2-night Berlin escape, including flights and accommodation at the 4-star iStay by NH Berlin City Ost Hotel from £101. For a city break in a major European capital, that's a hard price to beat.This Lastminute.com flash sale deal makes a 4-star Be",
-   "precioEUR": 120.74
-  },
-  {
-   "id": "https://www.holidaypirates.com/packages/spanish-escape-3-night-bilbao-city-break",
-   "titulo": "🍷 Spanish escape: 2-night Bilbao city break 🇪🇸✨",
-   "enlace": "https://www.holidaypirates.com/packages/spanish-escape-3-night-bilbao-city-break",
-   "fuente": "HolidayPirates",
-   "idioma": "en",
-   "fecha": "2026-12-17T23:35:50.000Z",
-   "tipo": "paquete",
-   "precio": 89,
-   "moneda": "GBP",
-   "unidad": "por persona",
-   "destinos": [
-    "Bilbao"
-   ],
-   "paises": [
-    "España"
-   ],
-   "salida": [
-    "Reino Unido"
-   ],
-   "etiquetas": [],
-   "resumen": "Head to Bilbao for a stylish 2-night escape with prices from £89 on selected dates in January and February – that's a cracking price to discover the largest city in Spain's Basque Country.You’ll stay at the Sercotel Arenal Bilbao, a modern hotel tucked in the ",
-   "precioEUR": 106.4
-  },
-  {
-   "id": "https://www.holidaypirates.com/packages/hu-roma-camping-in-town-rome-italy",
-   "titulo": "Bargain Rome city escape with flights ✈️",
-   "enlace": "https://www.holidaypirates.com/packages/hu-roma-camping-in-town-rome-italy",
-   "fuente": "HolidayPirates",
-   "idioma": "en",
-   "fecha": "2026-12-17T23:17:48.000Z",
-   "tipo": "paquete",
-   "precio": 69,
-   "moneda": "GBP",
-   "unidad": "por persona",
-   "destinos": [
-    "Roma"
-   ],
-   "paises": [
-    "Italia"
-   ],
-   "salida": [
-    "Reino Unido"
-   ],
-   "etiquetas": [],
-   "resumen": "If Rome has been on your travel wish list, this Lastminute.com package is hard to ignore. From £69, you'll get return flights and a 2-night stay at hu Roma Camping In Town – an exceptional price for a city break to one of Europe's most iconic capitals.hu Roma ",
-   "precioEUR": 82.49
   },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/cheap-flights-from-paris-to-reunion-e499/",
@@ -3273,70 +3007,6 @@
    "precioEUR": 513
   },
   {
-   "id": "https://www.fly4free.com/flight-deals/europe/budapest-to-kenya-and-hurghada/",
-   "titulo": "🌴🦁 Red Sea + African safari in one trip! Hurghada & Kenya from Budapest for €452 with direct flights",
-   "enlace": "https://www.fly4free.com/flight-deals/europe/budapest-to-kenya-and-hurghada/",
-   "fuente": "Fly4free",
-   "idioma": "en",
-   "fecha": "2026-12-16T19:00:34.000Z",
-   "tipo": "vuelo",
-   "precio": 452,
-   "moneda": "EUR",
-   "unidad": "ida y vuelta, por persona",
-   "destinos": [
-    "Egipto",
-    "Kenia"
-   ],
-   "paises": [
-    "Egipto",
-    "Kenia"
-   ],
-   "salida": [
-    "Budapest"
-   ],
-   "etiquetas": [
-    "Europe",
-    "Budapest",
-    "budapest to hurghada",
-    "Budapest to kenya",
-    "cheap flights to egypt",
-    "cheap flights to Egypt's Red Sea coast",
-    "cheap flights to hurghada",
-    "cheap flights to Kenya"
-   ],
-   "resumen": "This itinerary combines two completely different holidays: start with a few easy days of Red Sea sunshine in Hurghada, then continue to Kenya for nine nights of city life, wildlife and proper safari experiences.",
-   "precioEUR": 452
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/8-night-holiday-in-doha/",
-   "titulo": "Holiday in exciting Qatar ☪️ 🌴 Flights from several European cities + 8-night stay at the luxurious 5* Dusit hotel from €440 p.p.",
-   "enlace": "https://www.fly4free.com/flight-deals/europe/8-night-holiday-in-doha/",
-   "fuente": "Fly4free",
-   "idioma": "en",
-   "fecha": "2026-12-16T17:30:24.000Z",
-   "tipo": "paquete",
-   "precio": 440,
-   "moneda": "EUR",
-   "unidad": "por persona",
-   "destinos": [],
-   "paises": [],
-   "salida": [
-    "Europa"
-   ],
-   "etiquetas": [
-    "Europe",
-    "cheap flights to Doha",
-    "cheap flights to Qatar",
-    "cheap hotels in doha",
-    "cheap hotels in qatar",
-    "doha",
-    "holiday in qatar",
-    "qatar"
-   ],
-   "resumen": "Enjoy a week of sunshine, warm waters of the Persian Gulf, premium services, and excellent shopping opportunities in Doha with this deal! The package includes return flights from several European cities and 8 nights in a 5-star luxurious hotel with access to t",
-   "precioEUR": 440
-  },
-  {
    "id": "https://travel-dealz.com/deal/explora-ii-aegean-istanbul/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
    "titulo": "Exclusive Special Rate - Explora II: 7-Night Luxury Aegean Cruise with Istanbul & Mykonos in June 2027 (Price on Request)",
    "enlace": "https://travel-dealz.com/deal/explora-ii-aegean-istanbul/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
@@ -3363,62 +3033,6 @@
    ],
    "resumen": "Explora II from luxury cruise line Explora Journeys departs on Monday, June 28, 2027 from Piraeus near Athens for a 7-night round trip through the Aegean. Ports of call are Skiathos, Kuşadası (Ephesus), Mytilene on Lesbos and Mykonos. In Istanbul, the ship sta",
    "precioEUR": null
-  },
-  {
-   "id": "https://travel-dealz.com/ticker/131696/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
-   "titulo": "A-Rosa: 4-Night Danube River Cruise from Passau in January from €248 pp",
-   "enlace": "https://travel-dealz.com/ticker/131696/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
-   "fuente": "Travel-Dealz",
-   "idioma": "en",
-   "fecha": "2026-12-16T17:00:00.000Z",
-   "tipo": "hotel",
-   "precio": 248,
-   "moneda": "EUR",
-   "unidad": "por persona",
-   "destinos": [],
-   "paises": [],
-   "salida": [],
-   "etiquetas": [
-    "Cruises",
-    "River Cruises"
-   ],
-   "resumen": "German river cruise line A-Rosa has a cheap short break on the Danube: on Thursday, January 7, 2027, the A-Rosa Bella sets sail from Passau on a 4-night cruise to Austria and back. A cabin with an outside view costs €248 per person (€62 per day, based on doubl",
-   "precioEUR": 248
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-kyrgyzstan-from-e110/",
-   "titulo": "AMAZING FARES 🤩 Flights from many European cities to picturesque Kyrgyzstan 🏔️ from €110",
-   "enlace": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-kyrgyzstan-from-e110/",
-   "fuente": "Fly4free",
-   "idioma": "en",
-   "fecha": "2026-12-16T16:00:58.000Z",
-   "tipo": "vuelo",
-   "precio": 110,
-   "moneda": "EUR",
-   "unidad": "ida y vuelta, por persona",
-   "destinos": [
-    "Berlín",
-    "Bruselas"
-   ],
-   "paises": [
-    "Alemania",
-    "Bélgica"
-   ],
-   "salida": [
-    "Europa"
-   ],
-   "etiquetas": [
-    "Europe",
-    "asia deal",
-    "Austria",
-    "belgium",
-    "berlin",
-    "brussels",
-    "Bucharest",
-    "cheap flights from Vienna"
-   ],
-   "resumen": "Central Asia for the price of a short European trip? ✈️Pegasus Airlines is offering very attractive fares from several European cities to Kyrgyzstan from just €110 return — a great opportunity to discover a region that still feels adventurous, spectacular and ",
-   "precioEUR": 110
   }
  ]
 }
