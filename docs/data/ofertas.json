@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T17:50:03.359Z",
+ "actualizado": "2026-12-20T22:31:55.961Z",
  "cambio": {
   "origen": "BCE",
   "USD": 1.0704,
@@ -37,19 +37,19 @@
    "fuente": "ViajerosPiratas",
    "web": "https://www.viajerospiratas.es",
    "ok": true,
-   "ofertas": 21
+   "ofertas": 19
   },
   {
    "fuente": "Fly4free",
    "web": "https://www.fly4free.com",
    "ok": true,
-   "ofertas": 49
+   "ofertas": 50
   },
   {
    "fuente": "HolidayPirates",
    "web": "https://www.holidaypirates.com",
    "ok": true,
-   "ofertas": 4
+   "ofertas": 5
   },
   {
    "fuente": "Secret Flying",
@@ -65,6 +65,157 @@
   }
  ],
  "ofertas": [
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/british-airways-flights-from-london-to-saint-lucia-p527/",
+   "titulo": "BEST SEASON 🌴 British Airways direct flights from London to exotic Saint Lucia 🏝️ for £527",
+   "enlace": "https://www.fly4free.com/flight-deals/europe/british-airways-flights-from-london-to-saint-lucia-p527/",
+   "fuente": "Fly4free",
+   "idioma": "en",
+   "fecha": "2026-12-20T21:00:55.000Z",
+   "tipo": "vuelo",
+   "precio": 527,
+   "moneda": "GBP",
+   "unidad": "ida y vuelta, por persona",
+   "destinos": [
+    "Caribe"
+   ],
+   "paises": [
+    "Caribe"
+   ],
+   "salida": [
+    "Londres"
+   ],
+   "etiquetas": [
+    "Europe",
+    "cheap flights from london to caribbean",
+    "cheap flights from uk to caribbean",
+    "cheap flights to Saint Lucia",
+    "london",
+    "london to saint lucia",
+    "tropical islands",
+    "uk"
+   ],
+   "resumen": "A beautiful Caribbean deal for anyone dreaming about something more scenic than a standard beach holiday: British Airways is showing direct flights from London to Saint Lucia from just £527 return.",
+   "precioEUR": 630.02
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-vancouver-e459/",
+   "titulo": "Cheap flights from many European cities to Vancouver, Western Canada 🍁 from €459",
+   "enlace": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-vancouver-e459/",
+   "fuente": "Fly4free",
+   "idioma": "en",
+   "fecha": "2026-12-20T20:00:33.000Z",
+   "tipo": "vuelo",
+   "precio": 459,
+   "moneda": "EUR",
+   "unidad": "ida y vuelta, por persona",
+   "destinos": [
+    "Canadá"
+   ],
+   "paises": [
+    "Canadá"
+   ],
+   "salida": [
+    "Europa"
+   ],
+   "etiquetas": [
+    "Europe",
+    "We recommend",
+    "Barcelona",
+    "barcelona to canada",
+    "barcelona to vancouver",
+    "berlin",
+    "Budapest",
+    "cheap flights to Canada"
+   ],
+   "resumen": "Breathe in the mountain air, stroll through Stanley Park, and soak up the vibes of one of Canada’s coolest cities! Book now discounted Condor flights starting at €459 return and let the journey begin.",
+   "precioEUR": 459
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-astana-e374/",
+   "titulo": "LOT non-stop flights from Warsaw to Kazakhstan for €376",
+   "enlace": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-astana-e374/",
+   "fuente": "Fly4free",
+   "idioma": "en",
+   "fecha": "2026-12-20T19:00:31.000Z",
+   "tipo": "vuelo",
+   "precio": 376,
+   "moneda": "EUR",
+   "unidad": "ida y vuelta, por persona",
+   "destinos": [],
+   "paises": [],
+   "salida": [
+    "Varsovia"
+   ],
+   "etiquetas": [
+    "Europe",
+    "We recommend",
+    "Cheap flights from Poland",
+    "cheap flights from warsaw",
+    "cheap flights to Astana",
+    "cheap flights to Kazakhstan",
+    "poland",
+    "Warsaw"
+   ],
+   "resumen": "Board a comfortable, LOT direct flight and arrive in one of Central Asia’s most captivating destinations. Kazakhstan invites you to discover its dramatic landscapes, from the snow-capped peaks of the Tian Shan mountains to the serene blue of Lake Kaindy and th",
+   "precioEUR": 376
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-cancun-p413/",
+   "titulo": "PEAK SEASON ☀️ 🌊 Direct flights from the UK to Cancun, Mexico from £413",
+   "enlace": "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-cancun-p413/",
+   "fuente": "Fly4free",
+   "idioma": "en",
+   "fecha": "2026-12-20T18:00:16.000Z",
+   "tipo": "vuelo",
+   "precio": 413,
+   "moneda": "GBP",
+   "unidad": "ida y vuelta, por persona",
+   "destinos": [
+    "Cancún",
+    "Ciudad de México"
+   ],
+   "paises": [
+    "México"
+   ],
+   "salida": [],
+   "etiquetas": [
+    "Europe",
+    "We recommend",
+    "Birmingham",
+    "cheap flights from London",
+    "cheap flights from Manchester",
+    "cheap flights to Cancun",
+    "cheap flights to mexico",
+    "london"
+   ],
+   "resumen": "Explore the Yucatan Peninsula with cheap TUI flights for just £413 return! Soak on the white beaches of Cancun, swim in the turquoise waters of the Caribbean sea, and discover the Mayan culture.",
+   "precioEUR": 493.74
+  },
+  {
+   "id": "https://www.holidaypirates.com/packages/ahoy-hoi-an-boutique-resort-spa",
+   "titulo": "5⭐ Hoi An holiday with flights, luggage and breakfast included 🇻🇳",
+   "enlace": "https://www.holidaypirates.com/packages/ahoy-hoi-an-boutique-resort-spa",
+   "fuente": "HolidayPirates",
+   "idioma": "en",
+   "fecha": "2026-12-20T18:00:00.000Z",
+   "tipo": "paquete",
+   "precio": 889,
+   "moneda": "GBP",
+   "unidad": "por persona",
+   "destinos": [
+    "Vietnam"
+   ],
+   "paises": [
+    "Vietnam"
+   ],
+   "salida": [
+    "Reino Unido"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirates, check out this great price for a 10-night holiday to pretty Hoi An in Vietnam.You'll get flights, luggage, and a 10-night stay at the top-rated Ahoy Hoi An Boutique Resort & Spa with breakfast included from £889pp.That's a fab price, considering you'r",
+   "precioEUR": 1062.79
+  },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-lisbon-e64-2/",
    "titulo": "Well-rated 4* Omid Saldanha Hotel in Lisbon 💕 for €64/double",
@@ -1466,53 +1617,6 @@
    "precioEUR": 547
   },
   {
-   "id": "https://www.viajerospiratas.es/vacaciones/viaje-lujo-mexico-riviera-maya-flowo-dic-2026",
-   "titulo": "😍 Viaje de LUJO ALL INCLUSIVE a Riviera Maya 🇲🇽",
-   "enlace": "https://www.viajerospiratas.es/vacaciones/viaje-lujo-mexico-riviera-maya-flowo-dic-2026",
-   "fuente": "ViajerosPiratas",
-   "idioma": "es",
-   "fecha": "2026-12-18T20:00:00.000Z",
-   "tipo": "paquete",
-   "precio": 1187,
-   "moneda": "EUR",
-   "unidad": "por persona",
-   "destinos": [
-    "Cancún"
-   ],
-   "paises": [
-    "México"
-   ],
-   "salida": [
-    "Toda España"
-   ],
-   "etiquetas": [],
-   "resumen": "Si te vas al Caribe, ¿por qué no irte por todo lo alto, pirata? Y sin gastarte una fortuna. Porque este ofertón de Flowo para viajar a Riviera Maya incluye vuelos (directos si sales desde Madrid), 7 noches en un resort 5* con Todo Incluido, asistencia y un upg",
-   "precioEUR": 1187
-  },
-  {
-   "id": "https://travel-dealz.com/deal/radisson-vip-status-club-avolta/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
-   "titulo": "Valid Until December 2028 - Radisson Rewards: Free VIP Status for 2 Years via Club Avolta",
-   "enlace": "https://travel-dealz.com/deal/radisson-vip-status-club-avolta/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
-   "fuente": "Travel-Dealz",
-   "idioma": "en",
-   "fecha": "2026-12-18T18:59:00.000Z",
-   "tipo": "hotel",
-   "precio": null,
-   "moneda": null,
-   "unidad": "",
-   "destinos": [],
-   "paises": [],
-   "salida": [],
-   "etiquetas": [
-    "Miles, Points & Status",
-    "Radisson Hotels",
-    "Radisson Rewards",
-    "Status Match"
-   ],
-   "resumen": "Two years ago, Radisson Rewards ran a special offer that gave away its highest status, VIP, for two years. Now the deal is back, although it’s a bit more roundabout this time. Once again, you get 2 years of VIP status for free. First, you need Platinum status ",
-   "precioEUR": null
-  },
-  {
    "id": "https://www.fly4free.com/flight-deals/europe/flights-from-stockholm-oslo-to-namibia/",
    "titulo": "🇳🇦 Namibia from €561 return with Lufthansa Group flights from Stockholm and Oslo",
    "enlace": "https://www.fly4free.com/flight-deals/europe/flights-from-stockholm-oslo-to-namibia/",
@@ -1541,30 +1645,6 @@
    ],
    "resumen": "If Namibia has been sitting somewhere near the top of your travel wishlist, this is a very good excuse to finally make it happen. Lufthansa Group flights from Stockholm and Oslo to Windhoek start from around €561 return, with the itinerary operated by Edelweis",
    "precioEUR": 561
-  },
-  {
-   "id": "https://www.viajerospiratas.es/hoteles/hotel-4-con-spa-iglesia-en-la-ribera-del-duero",
-   "titulo": "Hotel 4* con SPA iglesia en la Ribera del Duero 🍇🧖🏻‍♀️",
-   "enlace": "https://www.viajerospiratas.es/hoteles/hotel-4-con-spa-iglesia-en-la-ribera-del-duero",
-   "fuente": "ViajerosPiratas",
-   "idioma": "es",
-   "fecha": "2026-12-18T18:00:00.000Z",
-   "tipo": "hotel",
-   "precio": 154,
-   "moneda": "EUR",
-   "unidad": "noche, hab. doble",
-   "destinos": [
-    "Caribe"
-   ],
-   "paises": [
-    "Caribe"
-   ],
-   "salida": [
-    "Toda España"
-   ],
-   "etiquetas": [],
-   "resumen": "Hoy te traemos un hotelazo 4* con desayunos y spa de aguas termales en la Ribera del Duero desde 154€ por noche, ¡77€ por persona! El hotel se sitúa en una antigua universidad renacentista en El Burgo de Osma, un pueblo castellano con mucho encanto. Si reserva",
-   "precioEUR": 154
   },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/7-day-spring-cruise-2/",
@@ -2485,103 +2565,6 @@
    "precioEUR": 462
   },
   {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-rome-vienna-to-abu-dhabi-e281/",
-   "titulo": "Winter escape in the UAE 😎 ☀️ Cheap full-service flights from Rome, Zurich & Vienna to Abu Dhabi from €281",
-   "enlace": "https://www.fly4free.com/flight-deals/europe/flights-from-rome-vienna-to-abu-dhabi-e281/",
-   "fuente": "Fly4free",
-   "idioma": "en",
-   "fecha": "2026-12-17T13:00:05.000Z",
-   "tipo": "vuelo",
-   "precio": 281,
-   "moneda": "EUR",
-   "unidad": "ida y vuelta, por persona",
-   "destinos": [
-    "Dubái"
-   ],
-   "paises": [
-    "Emiratos Árabes"
-   ],
-   "salida": [
-    "Roma",
-    "Zúrich",
-    "Viena"
-   ],
-   "etiquetas": [
-    "Europe",
-    "We recommend",
-    "Austria",
-    "Cheap flight's from Rome",
-    "cheap flights from Vienna",
-    "cheap flights to Abu Dhabi",
-    "cheap flights to UAE",
-    "italy"
-   ],
-   "resumen": "Whether you're craving warm sunshine, luxury shopping, or stunning desert landscapes, Abu Dhabi is the perfect destination for your next adventure. Royal Jordanian is offering discounted flights to the UAE starting at only €281 for a round trip.",
-   "precioEUR": 281
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-vienna-e63-3/",
-   "titulo": "Top-rated 4🌟 Spark by Hilton Vienna Donaustadt for €63/double",
-   "enlace": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-vienna-e63-3/",
-   "fuente": "Fly4free",
-   "idioma": "en",
-   "fecha": "2026-12-17T11:55:15.000Z",
-   "tipo": "hotel",
-   "precio": 63,
-   "moneda": "EUR",
-   "unidad": "noche, hab. doble",
-   "destinos": [
-    "Viena"
-   ],
-   "paises": [
-    "Austria"
-   ],
-   "salida": [],
-   "etiquetas": [
-    "Europe",
-    "Hotel",
-    "Austria",
-    "cheap hotels in austria",
-    "cheap hotels in vienna",
-    "hotel deal",
-    "vienna"
-   ],
-   "resumen": "Check out this bargain offer! If you plan to visit the capital of Austria consider booking a double room at the highly rated 4* hotel at a discounted price of only €63/night.",
-   "precioEUR": 63
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-mombasa-e379/",
-   "titulo": "Tropical Xmas in Kenya 🎅 🌴 Full-service direct charter flights from Warsaw to Mombasa for €331",
-   "enlace": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-mombasa-e379/",
-   "fuente": "Fly4free",
-   "idioma": "en",
-   "fecha": "2026-12-17T10:50:18.000Z",
-   "tipo": "vuelo",
-   "precio": 331,
-   "moneda": "EUR",
-   "unidad": "ida y vuelta, por persona",
-   "destinos": [
-    "Kenia"
-   ],
-   "paises": [
-    "Kenia"
-   ],
-   "salida": [
-    "Varsovia"
-   ],
-   "etiquetas": [
-    "Europe",
-    "We recommend",
-    "cheap flights from warsaw",
-    "cheap flights to Kenya",
-    "Cheap flights to Mombasa",
-    "poland",
-    "Warsaw"
-   ],
-   "resumen": "Swap winter coats for swimsuits with a tropical Christmas escape to Kenya! Enjoy full-service, direct charter flights from Warsaw to Mombasa for just €331 return with Enter Air. Discover Kenya’s beautiful coastline, palm-fringed beaches, warm Indian Ocean wate",
-   "precioEUR": 331
-  },
-  {
    "id": "https://travel-dealz.com/deal/explora-ii-aegean-istanbul/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
    "titulo": "Exclusive Special Rate - Explora II: 7-Night Luxury Aegean Cruise with Istanbul & Mykonos in June 2027 (Price on Request)",
    "enlace": "https://travel-dealz.com/deal/explora-ii-aegean-istanbul/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
@@ -2608,6 +2591,27 @@
    ],
    "resumen": "Explora II from luxury cruise line Explora Journeys departs on Monday, June 28, 2027 from Piraeus near Athens for a 7-night round trip through the Aegean. Ports of call are Skiathos, Kuşadası (Ephesus), Mytilene on Lesbos and Mykonos. In Istanbul, the ship sta",
    "precioEUR": null
+  },
+  {
+   "id": "https://travel-dealz.com/ticker/131696/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
+   "titulo": "A-Rosa: 4-Night Danube River Cruise from Passau in January from €248 pp",
+   "enlace": "https://travel-dealz.com/ticker/131696/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
+   "fuente": "Travel-Dealz",
+   "idioma": "en",
+   "fecha": "2026-12-16T17:00:00.000Z",
+   "tipo": "hotel",
+   "precio": 248,
+   "moneda": "EUR",
+   "unidad": "por persona",
+   "destinos": [],
+   "paises": [],
+   "salida": [],
+   "etiquetas": [
+    "Cruises",
+    "River Cruises"
+   ],
+   "resumen": "German river cruise line A-Rosa has a cheap short break on the Danube: on Thursday, January 7, 2027, the A-Rosa Bella sets sail from Passau on a 4-night cruise to Austria and back. A cabin with an outside view costs €248 per person (€62 per day, based on doubl",
+   "precioEUR": 248
   }
  ]
 }
