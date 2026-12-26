@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T18:10:39.553Z",
+ "actualizado": "2026-12-26T22:51:11.633Z",
  "cambio": {
   "origen": "BCE",
   "USD": 1.0695,
@@ -49,7 +49,7 @@
    "fuente": "HolidayPirates",
    "web": "https://www.holidaypirates.com",
    "ok": true,
-   "ofertas": 2
+   "ofertas": 3
   },
   {
    "fuente": "Secret Flying",
@@ -65,6 +65,105 @@
   }
  ],
  "ofertas": [
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-st-kitts-and-nevis-p449/",
+   "titulo": "HIGH SEASON 🏝️ 🐠 Cheap British Airways flights from London to mega exotic St. Kitts and Nevis for £449",
+   "enlace": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-st-kitts-and-nevis-p449/",
+   "fuente": "Fly4free",
+   "idioma": "en",
+   "fecha": "2026-12-26T21:00:29.000Z",
+   "tipo": "vuelo",
+   "precio": 449,
+   "moneda": "GBP",
+   "unidad": "ida y vuelta, por persona",
+   "destinos": [
+    "Caribe"
+   ],
+   "paises": [
+    "Caribe"
+   ],
+   "salida": [
+    "Londres"
+   ],
+   "etiquetas": [
+    "Europe",
+    "cheap flights to Saint Kitts and Nevis",
+    "cheap flights to the caribbean",
+    "london",
+    "london to saint kitts",
+    "uk"
+   ],
+   "resumen": "Great deal for one of the least visited islands of the Caribbean! Check out these British Airways flights from London to exotic Saint Kitts and Nevis from £449 for a round trip.",
+   "precioEUR": 536.32
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-munich-to-cancun-e486/",
+   "titulo": "PRICE DROP 💥 Cheap High Season flights from Brussels & Munich to Cancun, Mexico 🌊 for €486",
+   "enlace": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-munich-to-cancun-e486/",
+   "fuente": "Fly4free",
+   "idioma": "en",
+   "fecha": "2026-12-26T20:00:50.000Z",
+   "tipo": "vuelo",
+   "precio": 486,
+   "moneda": "EUR",
+   "unidad": "ida y vuelta, por persona",
+   "destinos": [
+    "Cancún",
+    "Ciudad de México"
+   ],
+   "paises": [
+    "México"
+   ],
+   "salida": [
+    "Bruselas",
+    "Múnich"
+   ],
+   "etiquetas": [
+    "Europe",
+    "belgium",
+    "brussels",
+    "brussels to cancun",
+    "brussels to mexico",
+    "cheap flights from brussels",
+    "cheap flights from munich",
+    "cheap flights to Cancun"
+   ],
+   "resumen": "Now’s the time! Enjoy Aer Lingus flights to Cancun starting at €486 for a round trip. Relax on powdery sands, dive into the crystal-clear Caribbean waters, or treat yourself to the comfort of luxury resorts with world-class amenities and entertainment.",
+   "precioEUR": 486
+  },
+  {
+   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-new-zealand-p521/",
+   "titulo": "GREAT DEAL 🤩 Cheap full-service flights from London to New Zealand from £521",
+   "enlace": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-new-zealand-p521/",
+   "fuente": "Fly4free",
+   "idioma": "en",
+   "fecha": "2026-12-26T19:00:46.000Z",
+   "tipo": "vuelo",
+   "precio": 521,
+   "moneda": "GBP",
+   "unidad": "ida y vuelta, por persona",
+   "destinos": [
+    "Nueva Zelanda"
+   ],
+   "paises": [
+    "Nueva Zelanda"
+   ],
+   "salida": [
+    "Londres"
+   ],
+   "etiquetas": [
+    "Europe",
+    "We recommend",
+    "Cheap flights from London to Australia",
+    "cheap flights to Auckland",
+    "cheap flights to Australia",
+    "cheap flights to Brisbane",
+    "cheap flights to Melbourne",
+    "cheap flights to New Zealand"
+   ],
+   "resumen": "Take advantage of these promotional Air China fares and book discounted flights to Auckland starting at only £521 for a round trip.",
+   "precioEUR": 622.33
+  },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-east-asia-e586/",
    "titulo": "HIGH SEASON 😎 Full-service flights from Budapest to South East Asia from €586",
@@ -99,6 +198,46 @@
    ],
    "resumen": "Discover some of Asia’s most fascinating countries with discounted China Eastern Airlines flights from just €586 return. This incredible travel deal gives you the opportunity to experience vibrant cities, tropical beaches, rich cultural heritage, and world-fam",
    "precioEUR": 586
+  },
+  {
+   "id": "https://www.holidaypirates.com/packages/warwick-paradise-island-all-inclusive-bahamas",
+   "titulo": "4⭐ all-inclusive Bahamas escape with a private beach 🌞🏝️",
+   "enlace": "https://www.holidaypirates.com/packages/warwick-paradise-island-all-inclusive-bahamas",
+   "fuente": "HolidayPirates",
+   "idioma": "en",
+   "fecha": "2026-12-26T18:00:00.000Z",
+   "tipo": "paquete",
+   "precio": 1569,
+   "moneda": "GBP",
+   "unidad": "por persona",
+   "destinos": [],
+   "paises": [],
+   "salida": [
+    "Reino Unido"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirates, we’ve found a fab deal for a week in The Bahamas from £1,569! 💞🏝️ You'll stay at the adults-only, 4-star Warwick Paradise Island hotel, which has its own private beach and a stunning pool area, all on an all-inclusive basis, with flights and a King ",
+   "precioEUR": 1874.15
+  },
+  {
+   "id": "https://www.viajerospiratas.es/hoteles/hoteles-espana-nochevieja",
+   "titulo": "🎉 Top hoteles para Fin de Año",
+   "enlace": "https://www.viajerospiratas.es/hoteles/hoteles-espana-nochevieja",
+   "fuente": "ViajerosPiratas",
+   "idioma": "es",
+   "fecha": "2026-12-26T18:00:00.000Z",
+   "tipo": "hotel",
+   "precio": 49,
+   "moneda": "EUR",
+   "unidad": "noche, hab. doble",
+   "destinos": [],
+   "paises": [],
+   "salida": [
+    "Toda España"
+   ],
+   "etiquetas": [],
+   "resumen": "¿Te gustaría hacer una escapada en Fin de Año pero no te quieres ir muy lejos? Pues este listado de hoteles por España y Portugal para Nochevieja te interesa. Se trata de alojamientos repartidos de norte a sur desde solo 49€ por noche, 25€ por persona.Ten en c",
+   "precioEUR": 49
   },
   {
    "id": "https://www.fly4free.com/news/90-days-instead-of-30-saudi-arabia-triples-stay-on-single-entry-tourist-visas/",
@@ -1230,6 +1369,26 @@
    "precioEUR": 593
   },
   {
+   "id": "https://www.holidaypirates.com/packages/mystery-trip-with-accommodation-and-flights",
+   "titulo": "🚨 PRICE DROP ‼️ Mystery trip with accommodation & flights ✈️ Under £90 🤯",
+   "enlace": "https://www.holidaypirates.com/packages/mystery-trip-with-accommodation-and-flights",
+   "fuente": "HolidayPirates",
+   "idioma": "en",
+   "fecha": "2026-12-25T11:00:00.000Z",
+   "tipo": "paquete",
+   "precio": 90,
+   "moneda": "GBP",
+   "unidad": "por persona",
+   "destinos": [],
+   "paises": [],
+   "salida": [
+    "Reino Unido"
+   ],
+   "etiquetas": [],
+   "resumen": "Pirates, if you're someone who loves surprises almost as much as you love a bargain, listen up...👀 ✈️ 💖We've found a mystery holiday that's had a price drop, so you can get away from £89 (instead of £99) each 😮 when you travel as a pair between January and ",
+   "precioEUR": 107.5
+  },
+  {
    "id": "https://www.viajerospiratas.es/hoteles/escapada-sierra-nevada-granada",
    "titulo": "🏔 Escapada a Sierra Nevada 🎿",
    "enlace": "https://www.viajerospiratas.es/hoteles/escapada-sierra-nevada-granada",
@@ -1252,26 +1411,6 @@
    "etiquetas": [],
    "resumen": "Sierra Nevada merece ser visitada todo el año. Pero si te animas a hacerlo en temporada de nieve, te traemos una escapada con la que puedes reservar un apartamento desde solo 82€ noche, ¡41€ por persona!Las pistas de esquí ya están funcionando, así que verás e",
    "precioEUR": 82
-  },
-  {
-   "id": "https://www.holidaypirates.com/packages/mystery-trip-with-accommodation-and-flights",
-   "titulo": "🚨 PRICE DROP ‼️ Mystery trip with accommodation & flights ✈️ Under £90 🤯",
-   "enlace": "https://www.holidaypirates.com/packages/mystery-trip-with-accommodation-and-flights",
-   "fuente": "HolidayPirates",
-   "idioma": "en",
-   "fecha": "2026-12-25T11:00:00.000Z",
-   "tipo": "paquete",
-   "precio": 90,
-   "moneda": "GBP",
-   "unidad": "por persona",
-   "destinos": [],
-   "paises": [],
-   "salida": [
-    "Reino Unido"
-   ],
-   "etiquetas": [],
-   "resumen": "Pirates, if you're someone who loves surprises almost as much as you love a bargain, listen up...👀 ✈️ 💖We've found a mystery holiday that's had a price drop, so you can get away from £89 (instead of £99) each 😮 when you travel as a pair between January and ",
-   "precioEUR": 107.5
   },
   {
    "id": "https://travel-dealz.com/deal/msc-world-europa-yacht-club/?utm_source=feed&utm_medium=rss&utm_campaign=rss-feed",
@@ -1544,30 +1683,6 @@
    ],
    "resumen": "Discover South Korea! Turkish Airlines are offering discounted flights to Seoul starting at €586 for a round trip with checked bags included.",
    "precioEUR": 586
-  },
-  {
-   "id": "https://www.viajerospiratas.es/vacaciones/viaje-todo-incluido-fuerteventura",
-   "titulo": "🌺 Viaje con TODO INCLUIDO 4* a Fuerteventura",
-   "enlace": "https://www.viajerospiratas.es/vacaciones/viaje-todo-incluido-fuerteventura",
-   "fuente": "ViajerosPiratas",
-   "idioma": "es",
-   "fecha": "2026-12-24T17:27:00.000Z",
-   "tipo": "paquete",
-   "precio": 231,
-   "moneda": "EUR",
-   "unidad": "por persona",
-   "destinos": [
-    "Fuerteventura"
-   ],
-   "paises": [
-    "España"
-   ],
-   "salida": [
-    "Toda España"
-   ],
-   "etiquetas": [],
-   "resumen": "Pirata, si estás buscando tu próximo destino de playa y para huir del frío, ¿qué te parecen las Canarias? Precisamente hoy te traemos un viaje a Fuerteventura, que incluye vuelos y de 3 a 7 noches en un hotel 4* con régimen de Todo Incluido desde 231€. Te aloj",
-   "precioEUR": 231
   },
   {
    "id": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-bali-e587/",
@@ -2333,99 +2448,6 @@
    ],
    "resumen": "Looking for a stylish escape without overspending? This deal brings you to Vienna with a stay in a well-rated 4★ hotel for just €54/night per double room. It’s a rare opportunity to experience one of Europe’s most elegant capitals at an unbeatable price.",
    "precioEUR": 54
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-hurghada-dubai-e178/",
-   "titulo": "Cheap non-stop flights from Prague to Egypt’s Red Sea Coast 🐠 and Dubai 🏙️ from €178",
-   "enlace": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-hurghada-dubai-e178/",
-   "fuente": "Fly4free",
-   "idioma": "en",
-   "fecha": "2026-12-23T16:00:06.000Z",
-   "tipo": "vuelo",
-   "precio": 178,
-   "moneda": "EUR",
-   "unidad": "ida y vuelta, por persona",
-   "destinos": [
-    "Egipto",
-    "Dubái"
-   ],
-   "paises": [
-    "Egipto",
-    "Emiratos Árabes"
-   ],
-   "salida": [
-    "Praga"
-   ],
-   "etiquetas": [
-    "Europe",
-    "We recommend",
-    "cheap flights from prague",
-    "Cheap flights from Prague to Dubai",
-    "cheap flights to egypt",
-    "cheap flights to hurghada",
-    "Czech Republic",
-    "Czechia"
-   ],
-   "resumen": "Escape the European winter with discounted Smartwings flights to Hurghada and the dazzling city of Dubai! From just €178 return, you can discover Egypt’s sun-soaked beaches, colourful coral reefs and world-class diving spots, or experience Dubai’s iconic skyli",
-   "precioEUR": 178
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/ryanair-launches-direct-flights-from-krakow-to-karpathos/",
-   "titulo": "Ryanair launches flights from Poland to a lesser-known Greek island",
-   "enlace": "https://www.fly4free.com/flight-deals/europe/ryanair-launches-direct-flights-from-krakow-to-karpathos/",
-   "fuente": "Fly4free",
-   "idioma": "en",
-   "fecha": "2026-12-23T15:34:39.000Z",
-   "tipo": "vuelo",
-   "precio": null,
-   "moneda": null,
-   "unidad": "",
-   "destinos": [],
-   "paises": [],
-   "salida": [],
-   "etiquetas": [
-    "Europe",
-    "News",
-    "cheap flights from Krakow",
-    "Cheap flights from Poland",
-    "cheap flights to Greece",
-    "cheap flights to karpathos",
-    "new routes from Poland",
-    "ryanair"
-   ],
-   "resumen": "Turquoise bays, beaches surrounded by pine forests and mountain villages where age-old traditions live on. In summer 2027, Ryanair will offer travellers another appealing alternative to Greece’s popular holiday resorts. The Irish low-cost carrier is launching ",
-   "precioEUR": null
-  },
-  {
-   "id": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-costa-brava-e50-2/",
-   "titulo": "Well-rated 4* hotel in Costa Brava, Spain ☀️ 🏖️ for €50/double",
-   "enlace": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-costa-brava-e50-2/",
-   "fuente": "Fly4free",
-   "idioma": "en",
-   "fecha": "2026-12-23T15:00:09.000Z",
-   "tipo": "hotel",
-   "precio": 50,
-   "moneda": "EUR",
-   "unidad": "noche, hab. doble",
-   "destinos": [
-    "Girona"
-   ],
-   "paises": [
-    "España"
-   ],
-   "salida": [],
-   "etiquetas": [
-    "Europe",
-    "Hotel",
-    "cheap hotels in costa brava",
-    "cheap hotels in spain",
-    "costa brava",
-    "girona",
-    "holidays in costa brava",
-    "holidays in spain"
-   ],
-   "resumen": "Head to sun-kissed Spain! Book a double room at the well-rated 4* hotel with a swimming pool for just €50 per night.",
-   "precioEUR": 50
   }
  ]
 }
